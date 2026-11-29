@@ -1,6 +1,6 @@
 {
- "built_at": "2026-11-28T12:22:22+09:00",
- "date": "2026-11-28",
+ "built_at": "2026-11-29T11:16:27+09:00",
+ "date": "2026-11-29",
  "site": {
   "title": "모닝브리프",
   "locations": [
@@ -55,7 +55,7 @@
    "count": 7,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-11-28T12:20:59+09:00",
+   "fetched_at": "2026-11-29T11:15:55+09:00",
    "repeat_ratio": 0.857
   },
   "fx": {
@@ -63,7 +63,7 @@
    "count": 3,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-11-28T12:20:59+09:00",
+   "fetched_at": "2026-11-29T11:15:55+09:00",
    "repeat_ratio": 1.0
   },
   "news": {
@@ -71,15 +71,15 @@
    "count": 135,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-11-28T12:21:06+09:00",
-   "repeat_ratio": 0.007
+   "fetched_at": "2026-11-29T11:16:06+09:00",
+   "repeat_ratio": 0.0
   },
   "markets": {
    "level": "ok",
    "count": 5,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-11-28T12:21:07+09:00",
+   "fetched_at": "2026-11-29T11:16:06+09:00",
    "repeat_ratio": 1.0
   },
   "crypto": {
@@ -87,46 +87,46 @@
    "count": 10,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-11-28T12:21:10+09:00",
+   "fetched_at": "2026-11-29T11:16:11+09:00",
    "repeat_ratio": 1.0
   },
   "realestate": {
    "level": "warn",
-   "count": 27,
+   "count": 22,
    "warn": [
     "LH·온비드 공공데이터 API: 키 없음(DATA_GO_KR_KEY) — 뉴스·바로가기만",
-    "어제와 동일 41%"
+    "어제와 동일 68%"
    ],
    "block": [],
-   "fetched_at": "2026-11-28T12:21:13+09:00",
-   "repeat_ratio": 0.407
+   "fetched_at": "2026-11-29T11:16:16+09:00",
+   "repeat_ratio": 0.682
   },
   "it": {
    "level": "warn",
    "count": 60,
    "warn": [
-    "전자신문 실패: URLError"
+    "어제와 동일 25%"
    ],
    "block": [],
-   "fetched_at": "2026-11-28T12:22:15+09:00",
-   "repeat_ratio": 0.067
+   "fetched_at": "2026-11-29T11:16:19+09:00",
+   "repeat_ratio": 0.25
   },
   "auto": {
    "level": "warn",
    "count": 60,
    "warn": [
-    "어제와 동일 77%"
+    "어제와 동일 97%"
    ],
    "block": [],
-   "fetched_at": "2026-11-28T12:22:18+09:00",
-   "repeat_ratio": 0.767
+   "fetched_at": "2026-11-29T11:16:23+09:00",
+   "repeat_ratio": 0.967
   },
   "publicdata": {
    "level": "ok",
    "count": 8,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-11-28T12:22:20+09:00",
+   "fetched_at": "2026-11-29T11:16:24+09:00",
    "repeat_ratio": 1.0
   },
   "leisure": {
@@ -134,52 +134,52 @@
    "count": 30,
    "warn": [
     "고캠핑 API: 키 없음(DATA_GO_KR_KEY)",
-    "어제와 동일 63%"
+    "어제와 동일 93%"
    ],
    "block": [],
-   "fetched_at": "2026-11-28T12:22:22+09:00",
-   "repeat_ratio": 0.633
+   "fetched_at": "2026-11-29T11:16:27+09:00",
+   "repeat_ratio": 0.933
   }
  },
  "must_know": [
   {
    "module": "news",
    "item_ids": [
-    "317a0098289b9845"
+    "5b5b79c104541c4f"
    ],
-   "title": "‘김정은 추가 방중설’에 국정원 “여러 동향 주시 중”",
-   "url": "https://www.hani.co.kr/arti/politics/defense/1289523.html",
-   "why": "매체 5곳 · 국제",
-   "score": 16
+   "title": "“암 아닙니다” 믿었는데 1년 뒤 폐암 4기…의사 3억대 배상 판결 - 매일경제",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5RaG5lMzFKX09YWHVvbDRvMHpYd21EYllMTU9hbE1NUkEyVFp0WUpYOXBVc014MXdxeWJldFpYUEN3U1hvMDNjZ0Rza3J3THEydWdCNQ?oc=5",
+   "why": "매체 2곳 · 경제·사회",
+   "score": 9
   },
   {
    "module": "news",
    "item_ids": [
-    "313b94e1d2ad9375"
+    "4b34f250aebf1d2c"
    ],
-   "title": "“‘젠슨 황 외도 상대’ 연계 중국 업체에 ‘수출 통제’ 엔비디아 AI 칩 설치”",
-   "url": "https://www.hani.co.kr/arti/international/china/1289521.html",
-   "why": "매체 2곳 · AI·IT·경제",
-   "score": 13
-  },
-  {
-   "module": "news",
-   "item_ids": [
-    "3281303128dd4d50"
-   ],
-   "title": "‘수출통제’ 엔비디아 블랙웰, 중국 내 서버 탑재 첫 확인···앨리스 황 연계 의심",
-   "url": "https://www.khan.co.kr/article/202611281034001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "why": "매체 1곳 · AI·IT·경제",
-   "score": 10
-  },
-  {
-   "module": "news",
-   "item_ids": [
-    "b2a0d97377520d3e"
-   ],
-   "title": "반도체 수요 지속?…D램은 공급부족, 낸드는 공급확대",
-   "url": "https://www.hani.co.kr/arti/economy/marketing/1289511.html",
+   "title": "[단독] 삼성전자, 내년 하반기부터 ‘인간형 로봇’ 공장 투입…두뇌는 엔비디아 칩",
+   "url": "https://www.hani.co.kr/arti/economy/marketing/1289561.html",
    "why": "매체 1곳 · IT·신기술",
+   "score": 8
+  },
+  {
+   "module": "news",
+   "item_ids": [
+    "24ce2b00857dbae5"
+   ],
+   "title": "\"수능 끝났으니 괜찮겠지? 오산\"...AI 부정행위 단속 본격화 - YTN",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBFd0RjbUFmNVZySnRidUhYb29fanlOaTluX1RWaVYwLVNJRnlZVlNyM2RFRkZZWUNQOFctak1nMHczakZJX3RKVkEwWXU4MWoxRVo2Zzhub2Q1ZlkxTFE?oc=5",
+   "why": "매체 1곳 · AI·IT",
+   "score": 8
+  },
+  {
+   "module": "news",
+   "item_ids": [
+    "990b57b64cdf898f"
+   ],
+   "title": "'인간의 영역' 뮤지컬 창작판 흔드는 AI…크레딧 문법까지 바꿨다",
+   "url": "https://www.hankyung.com/article/202611296450i",
+   "why": "매체 1곳 · AI·IT",
    "score": 8
   },
   {
@@ -187,9 +187,9 @@
    "item_ids": [
     "f468bf6a4153c2a9"
    ],
-   "title": "Figure Heloc (FIGR_HELOC) ₩1,340",
+   "title": "Figure Heloc (FIGR_HELOC) ₩1,417",
    "url": "https://www.coingecko.com/en/coins/figure-heloc",
-   "why": "큰 변동 · 24시간 -6.21% · 7일 -1.98% · 시총 9위 · 이슈: 미 주택자산 대출 230억달러 증가…2005년 이후 최대 분기 증가폭",
+   "why": "큰 변동 · 24시간 +5.72% · 7일 +1.24% · 시총 8위 · 이슈: 미 주택자산 대출 230억달러 증가…2005년 이후 최대 분기 증가폭",
    "score": 0
   }
  ],
