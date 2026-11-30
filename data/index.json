@@ -1,6 +1,6 @@
 {
- "built_at": "2026-11-29T11:16:27+09:00",
- "date": "2026-11-29",
+ "built_at": "2026-11-30T11:46:14+09:00",
+ "date": "2026-11-30",
  "site": {
   "title": "모닝브리프",
   "locations": [
@@ -55,7 +55,7 @@
    "count": 7,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-11-29T11:15:55+09:00",
+   "fetched_at": "2026-11-30T11:45:49+09:00",
    "repeat_ratio": 0.857
   },
   "fx": {
@@ -63,7 +63,7 @@
    "count": 3,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-11-29T11:15:55+09:00",
+   "fetched_at": "2026-11-30T11:45:49+09:00",
    "repeat_ratio": 1.0
   },
   "news": {
@@ -71,7 +71,7 @@
    "count": 135,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-11-29T11:16:06+09:00",
+   "fetched_at": "2026-11-30T11:45:57+09:00",
    "repeat_ratio": 0.0
   },
   "markets": {
@@ -79,7 +79,7 @@
    "count": 5,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-11-29T11:16:06+09:00",
+   "fetched_at": "2026-11-30T11:45:58+09:00",
    "repeat_ratio": 1.0
   },
   "crypto": {
@@ -87,46 +87,43 @@
    "count": 10,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-11-29T11:16:11+09:00",
+   "fetched_at": "2026-11-30T11:46:01+09:00",
    "repeat_ratio": 1.0
   },
   "realestate": {
    "level": "warn",
-   "count": 22,
+   "count": 29,
    "warn": [
-    "LH·온비드 공공데이터 API: 키 없음(DATA_GO_KR_KEY) — 뉴스·바로가기만",
-    "어제와 동일 68%"
+    "LH·온비드 공공데이터 API: 키 없음(DATA_GO_KR_KEY) — 뉴스·바로가기만"
    ],
    "block": [],
-   "fetched_at": "2026-11-29T11:16:16+09:00",
-   "repeat_ratio": 0.682
+   "fetched_at": "2026-11-30T11:46:05+09:00",
+   "repeat_ratio": 0.103
   },
   "it": {
-   "level": "warn",
+   "level": "ok",
    "count": 60,
-   "warn": [
-    "어제와 동일 25%"
-   ],
+   "warn": [],
    "block": [],
-   "fetched_at": "2026-11-29T11:16:19+09:00",
-   "repeat_ratio": 0.25
+   "fetched_at": "2026-11-30T11:46:07+09:00",
+   "repeat_ratio": 0.0
   },
   "auto": {
    "level": "warn",
    "count": 60,
    "warn": [
-    "어제와 동일 97%"
+    "어제와 동일 85%"
    ],
    "block": [],
-   "fetched_at": "2026-11-29T11:16:23+09:00",
-   "repeat_ratio": 0.967
+   "fetched_at": "2026-11-30T11:46:10+09:00",
+   "repeat_ratio": 0.85
   },
   "publicdata": {
    "level": "ok",
    "count": 8,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-11-29T11:16:24+09:00",
+   "fetched_at": "2026-11-30T11:46:12+09:00",
    "repeat_ratio": 1.0
   },
   "leisure": {
@@ -134,62 +131,62 @@
    "count": 30,
    "warn": [
     "고캠핑 API: 키 없음(DATA_GO_KR_KEY)",
-    "어제와 동일 93%"
+    "어제와 동일 70%"
    ],
    "block": [],
-   "fetched_at": "2026-11-29T11:16:27+09:00",
-   "repeat_ratio": 0.933
+   "fetched_at": "2026-11-30T11:46:14+09:00",
+   "repeat_ratio": 0.7
   }
  },
  "must_know": [
   {
    "module": "news",
    "item_ids": [
-    "5b5b79c104541c4f"
+    "56050373954f95d7"
    ],
-   "title": "“암 아닙니다” 믿었는데 1년 뒤 폐암 4기…의사 3억대 배상 판결 - 매일경제",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5RaG5lMzFKX09YWHVvbDRvMHpYd21EYllMTU9hbE1NUkEyVFp0WUpYOXBVc014MXdxeWJldFpYUEN3U1hvMDNjZ0Rza3J3THEydWdCNQ?oc=5",
-   "why": "매체 2곳 · 경제·사회",
-   "score": 9
-  },
-  {
-   "module": "news",
-   "item_ids": [
-    "4b34f250aebf1d2c"
-   ],
-   "title": "[단독] 삼성전자, 내년 하반기부터 ‘인간형 로봇’ 공장 투입…두뇌는 엔비디아 칩",
-   "url": "https://www.hani.co.kr/arti/economy/marketing/1289561.html",
+   "title": "김민석 “반도체 초과세수, 국민배당·K-보너스로 활용 검토할 때”",
+   "url": "https://www.hani.co.kr/arti/politics/politics_general/1289715.html",
    "why": "매체 1곳 · IT·신기술",
    "score": 8
   },
   {
    "module": "news",
    "item_ids": [
-    "24ce2b00857dbae5"
+    "65ec400fa4b56cae"
    ],
-   "title": "\"수능 끝났으니 괜찮겠지? 오산\"...AI 부정행위 단속 본격화 - YTN",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBFd0RjbUFmNVZySnRidUhYb29fanlOaTluX1RWaVYwLVNJRnlZVlNyM2RFRkZZWUNQOFctak1nMHczakZJX3RKVkEwWXU4MWoxRVo2Zzhub2Q1ZlkxTFE?oc=5",
+   "title": "동대문구, ‘2026 조직혁신대상’ 장려상 수상…\"고독사 예방부터 사후 유품정리까지\" - 시정일보",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxdFpyTGtUSHlyaWZ4Z1otVTZMUGdEa0JLa2poN0NzSExLLTBxQ3pSOXBRNXpFTGZyTkp6QWtnOXRaaFgydzZMUE5HOElpbndPdXlkRDZxcktSSzBYbGFJaWszYXIyTmdaZE9r?oc=5",
    "why": "매체 1곳 · AI·IT",
    "score": 8
   },
   {
    "module": "news",
    "item_ids": [
-    "990b57b64cdf898f"
+    "5b41510fc158ec7f"
    ],
-   "title": "'인간의 영역' 뮤지컬 창작판 흔드는 AI…크레딧 문법까지 바꿨다",
-   "url": "https://www.hankyung.com/article/202611296450i",
+   "title": "[속보] 북·중 “김정은 곧 중국 국빈방문” 공식 발표 - 한겨레",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBoRllfWGlVWXlXVDZPT1kzVm5tNHZSWFgtVkp6dzhaUGdsT1VacXVOTlJGcFJrVmZpUTBzTnFPeWtWaXlKR3ctNTN6UDVTbWI3dFNSUEQzVUVLbS1tcm5wc1NwRHI5UXBrV083ZVlMQTVwaHBy?oc=5",
+   "why": "매체 1곳 · IT·국제·신기술",
+   "score": 8
+  },
+  {
+   "module": "news",
+   "item_ids": [
+    "ed6b71d11caabe99"
+   ],
+   "title": "재난문자 놓치는 어르신에 AI가 전화···경북, 내년 77개 마을로 확대",
+   "url": "https://www.khan.co.kr/article/202611301113011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
    "why": "매체 1곳 · AI·IT",
    "score": 8
   },
   {
    "module": "crypto",
    "item_ids": [
-    "f468bf6a4153c2a9"
+    "57aa32c31d992222"
    ],
-   "title": "Figure Heloc (FIGR_HELOC) ₩1,417",
-   "url": "https://www.coingecko.com/en/coins/figure-heloc",
-   "why": "큰 변동 · 24시간 +5.72% · 7일 +1.24% · 시총 8위 · 이슈: 미 주택자산 대출 230억달러 증가…2005년 이후 최대 분기 증가폭",
+   "title": "Hyperliquid (HYPE) ₩88,049",
+   "url": "https://www.coingecko.com/en/coins/hyperliquid",
+   "why": "큰 변동 · 24시간 +5.38% · 7일 +3.01% · 시총 10위 · 이슈: [ 코인 이슈 예측] 엑스텐디드(XTEN) FDV 1.5억 달러 넘을 확",
    "score": 0
   }
  ],

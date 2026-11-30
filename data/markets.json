@@ -1,6 +1,6 @@
 {
  "module": "markets",
- "fetched_at": "2026-11-29T11:16:06+09:00",
+ "fetched_at": "2026-11-30T11:45:58+09:00",
  "source": {
   "name": "Yahoo Finance chart (비공식)",
   "url": "https://finance.yahoo.com/",
@@ -9,31 +9,19 @@
  "items": [
   {
    "id": "6134aafd41262cc2",
-   "title": "코스피 4,915.68",
+   "title": "코스피 5,082.95",
    "url": "https://finance.naver.com/sise/sise_index.naver?code=KOSPI",
-   "published_at": "2026-11-27",
-   "summary": "전일 대비 +4.34% · 1개월 -12.82% (2026-10-27~2026-11-27, 24영업일)",
+   "published_at": "2026-11-30",
+   "summary": "전일 대비 +3.40% · 1개월 -11.30% (2026-10-30~2026-11-30, 22영업일)",
    "tags": [
     "지수",
     "한국"
    ],
    "metrics": {
-    "last": 4915.68,
-    "chg_1d": 4.34,
-    "chg_period": -12.817,
+    "last": 5082.95,
+    "chg_1d": 3.403,
+    "chg_period": -11.304,
     "series": [
-     [
-      "2026-10-27",
-      5638.34
-     ],
-     [
-      "2026-10-28",
-      6012.44
-     ],
-     [
-      "2026-10-29",
-      5937.66
-     ],
      [
       "2026-10-30",
       5730.74
@@ -117,40 +105,32 @@
      [
       "2026-11-27",
       4915.68
+     ],
+     [
+      "2026-11-30",
+      5082.95
      ]
     ]
    },
    "is_new": false,
-   "streak_days": 72,
+   "streak_days": 73,
    "source_name": "Yahoo Finance"
   },
   {
    "id": "b3f66872d62db5f6",
-   "title": "코스닥 708.99",
+   "title": "코스닥 730.07",
    "url": "https://finance.naver.com/sise/sise_index.naver?code=KOSDAQ",
-   "published_at": "2026-11-27",
-   "summary": "전일 대비 +8.13% · 1개월 -4.68% (2026-10-27~2026-11-27, 24영업일)",
+   "published_at": "2026-11-30",
+   "summary": "전일 대비 +2.97% · 1개월 +0.79% (2026-10-30~2026-11-30, 22영업일)",
    "tags": [
     "지수",
     "한국"
    ],
    "metrics": {
-    "last": 708.99,
-    "chg_1d": 8.126,
-    "chg_period": -4.684,
+    "last": 730.07,
+    "chg_1d": 2.973,
+    "chg_period": 0.785,
     "series": [
-     [
-      "2026-10-27",
-      743.83
-     ],
-     [
-      "2026-10-28",
-      771.28
-     ],
-     [
-      "2026-10-29",
-      753.23
-     ],
      [
       "2026-10-30",
       724.38
@@ -234,11 +214,15 @@
      [
       "2026-11-27",
       708.99
+     ],
+     [
+      "2026-11-30",
+      730.07
      ]
     ]
    },
    "is_new": false,
-   "streak_days": 72,
+   "streak_days": 73,
    "source_name": "Yahoo Finance"
   },
   {
@@ -347,7 +331,7 @@
     ]
    },
    "is_new": false,
-   "streak_days": 72,
+   "streak_days": 73,
    "source_name": "Yahoo Finance"
   },
   {
@@ -456,36 +440,24 @@
     ]
    },
    "is_new": false,
-   "streak_days": 72,
+   "streak_days": 73,
    "source_name": "Yahoo Finance"
   },
   {
    "id": "13f169f08974e3e1",
-   "title": "닛케이 225 58,711.11",
+   "title": "닛케이 225 59,465.29",
    "url": "https://finance.yahoo.com/quote/%5EN225/",
-   "published_at": "2026-11-27",
-   "summary": "전일 대비 +2.11% · 1개월 -7.20% (2026-10-27~2026-11-27, 22영업일)",
+   "published_at": "2026-11-30",
+   "summary": "전일 대비 +1.28% · 1개월 -6.04% (2026-10-30~2026-11-30, 20영업일)",
    "tags": [
     "지수",
     "일본"
    ],
    "metrics": {
-    "last": 58711.11,
-    "chg_1d": 2.108,
-    "chg_period": -7.203,
+    "last": 59465.29,
+    "chg_1d": 1.285,
+    "chg_period": -6.043,
     "series": [
-     [
-      "2026-10-27",
-      63268.37
-     ],
-     [
-      "2026-10-28",
-      63954.19
-     ],
-     [
-      "2026-10-29",
-      64659.47
-     ],
      [
       "2026-10-30",
       63290.11
@@ -561,11 +533,15 @@
      [
       "2026-11-27",
       58711.11
+     ],
+     [
+      "2026-11-30",
+      59465.29
      ]
     ]
    },
    "is_new": false,
-   "streak_days": 72,
+   "streak_days": 73,
    "source_name": "Yahoo Finance"
   }
  ],
