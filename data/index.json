@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-01T18:59:28+09:00",
- "date": "2026-12-01",
+ "built_at": "2026-12-03T01:52:18+09:00",
+ "date": "2026-12-03",
  "site": {
   "title": "모닝브리프",
   "locations": [
@@ -55,15 +55,15 @@
    "count": 7,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-01T18:59:03+09:00",
-   "repeat_ratio": 0.857
+   "fetched_at": "2026-12-03T01:51:55+09:00",
+   "repeat_ratio": 0.714
   },
   "fx": {
    "level": "ok",
    "count": 3,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-01T18:59:04+09:00",
+   "fetched_at": "2026-12-03T01:51:55+09:00",
    "repeat_ratio": 1.0
   },
   "news": {
@@ -71,7 +71,7 @@
    "count": 135,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-01T18:59:12+09:00",
+   "fetched_at": "2026-12-03T01:52:03+09:00",
    "repeat_ratio": 0.0
   },
   "markets": {
@@ -79,7 +79,7 @@
    "count": 5,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-01T18:59:13+09:00",
+   "fetched_at": "2026-12-03T01:52:04+09:00",
    "repeat_ratio": 1.0
   },
   "crypto": {
@@ -87,18 +87,17 @@
    "count": 10,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-01T18:59:15+09:00",
+   "fetched_at": "2026-12-03T01:52:06+09:00",
    "repeat_ratio": 1.0
   },
   "realestate": {
    "level": "warn",
    "count": 20,
    "warn": [
-    "LH·온비드 공공데이터 API: 키 없음(DATA_GO_KR_KEY) — 뉴스·바로가기만",
-    "링크 확인 실패 1/3"
+    "LH·온비드 공공데이터 API: 키 없음(DATA_GO_KR_KEY) — 뉴스·바로가기만"
    ],
    "block": [],
-   "fetched_at": "2026-12-01T18:59:19+09:00",
+   "fetched_at": "2026-12-03T01:52:09+09:00",
    "repeat_ratio": 0.15
   },
   "it": {
@@ -106,25 +105,25 @@
    "count": 60,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-01T18:59:21+09:00",
-   "repeat_ratio": 0.017
+   "fetched_at": "2026-12-03T01:52:11+09:00",
+   "repeat_ratio": 0.0
   },
   "auto": {
    "level": "warn",
    "count": 60,
    "warn": [
-    "어제와 동일 35%"
+    "어제와 동일 65%"
    ],
    "block": [],
-   "fetched_at": "2026-12-01T18:59:24+09:00",
-   "repeat_ratio": 0.35
+   "fetched_at": "2026-12-03T01:52:14+09:00",
+   "repeat_ratio": 0.65
   },
   "publicdata": {
    "level": "ok",
    "count": 8,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-01T18:59:25+09:00",
+   "fetched_at": "2026-12-03T01:52:16+09:00",
    "repeat_ratio": 1.0
   },
   "leisure": {
@@ -132,63 +131,63 @@
    "count": 30,
    "warn": [
     "고캠핑 API: 키 없음(DATA_GO_KR_KEY)",
-    "어제와 동일 67%"
+    "어제와 동일 60%"
    ],
    "block": [],
-   "fetched_at": "2026-12-01T18:59:28+09:00",
-   "repeat_ratio": 0.667
+   "fetched_at": "2026-12-03T01:52:18+09:00",
+   "repeat_ratio": 0.6
   }
  },
  "must_know": [
   {
    "module": "news",
    "item_ids": [
-    "eb2aa6ab7df90593"
+    "87a7c221af7a8dde"
    ],
-   "title": "[속보]시진핑, 인민대회당서 김정은 환영식 연 뒤 정상회담 가져",
-   "url": "https://www.khan.co.kr/article/202612011815001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "why": "매체 4곳 · 국제",
-   "score": 13
+   "title": "'삼성 자회사 반도체 기술유출 가담' 대형 로펌 대표 변호사 구속",
+   "url": "https://www.hankyung.com/article/202612025800i",
+   "why": "매체 2곳 · IT·신기술",
+   "score": 11
   },
   {
    "module": "news",
    "item_ids": [
-    "33c87768d85773e2"
+    "de412142a4b1ff5e"
    ],
-   "title": "이해 없는 문제 풀이, ‘신탁’이 된 인공지능? [오철우의 과학풍경]",
-   "url": "https://www.hani.co.kr/arti/opinion/column/1290028.html",
-   "why": "매체 1곳 · AI·IT",
-   "score": 8
+   "title": "한은 “잠재성장률 26년 만에 2.4%로 첫 반등” 지속엔 물음표",
+   "url": "https://www.khan.co.kr/article/202612022136005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "why": "매체 1곳 · IT·경제·신기술",
+   "score": 10
   },
   {
    "module": "news",
    "item_ids": [
-    "eff2c1ac8058ecbb"
+    "cf1e12cc29c626de"
    ],
-   "title": "지상파 3사·네이버, 'AI 기사 무단 학습' 놓고 소송…내년 2월 4일 선고 예정",
-   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008872600",
-   "why": "매체 1곳 · AI·IT",
-   "score": 8
+   "title": "젠슨 황의 입에 달린 AI주 운명...국채금리, 리스크로 재부상[박신영의 개장전 요것만]",
+   "url": "https://www.hankyung.com/article/202612025894i",
+   "why": "매체 1곳 · AI·IT·경제",
+   "score": 10
   },
   {
    "module": "news",
    "item_ids": [
-    "279c0eda0e9d8b1b"
+    "c727c8f9dfac8d02"
    ],
-   "title": "법의학자 이호 교수, 전북대 총장 후보 1순위 선출",
-   "url": "https://www.hani.co.kr/arti/area/honam/1290038.html",
-   "why": "매체 2곳 · 사회",
-   "score": 7
+   "title": "“AI의 진짜 가치, 인력 감축보다 새로운 일 창출”",
+   "url": "https://www.donga.com/news/Economy/article/all/20261202/135132920/2",
+   "why": "매체 1곳 · AI·IT·경제",
+   "score": 10
   },
   {
    "module": "news",
    "item_ids": [
-    "15a438c22945a8ec"
+    "1ab8aae6d6610da6"
    ],
-   "title": "이다해·세븐 부부, 결혼 3년 만에 부모 됐다…첫 딸 출산",
-   "url": "https://www.khan.co.kr/article/202612011743001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "why": "매체 2곳",
-   "score": 7
+   "title": "[속보] '사상 최대' 825조 규모 내년도 예산안, 국회 본회의 통과",
+   "url": "https://www.hankyung.com/article/2026120258647",
+   "why": "매체 4곳 · 정치",
+   "score": 9
   }
  ],
  "banned_hits": 0
