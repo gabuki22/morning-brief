@@ -1,6 +1,6 @@
 {
  "module": "publicdata",
- "fetched_at": "2026-12-04T06:04:07+09:00",
+ "fetched_at": "2026-12-04T19:41:54+09:00",
  "source": {
   "name": "공개 데이터 소스 실측",
   "url": "https://www.data.go.kr/",
@@ -12,7 +12,7 @@
    "title": "○ Open-Meteo (날씨)",
    "url": "https://open-meteo.com/",
    "published_at": "2026-12-04",
-   "summary": "정상 · 23ms · 296B · 키 none",
+   "summary": "정상 · 75ms · 296B · 키 none",
    "tags": [
     "소스 상태",
     "json"
@@ -29,7 +29,7 @@
    "title": "○ Our World in Data",
    "url": "https://ourworldindata.org/",
    "published_at": "2026-12-04",
-   "summary": "정상 · 1369ms · 168,862B · 키 none",
+   "summary": "정상 · 449ms · 168,862B · 키 none",
    "tags": [
     "소스 상태",
     "csv"
@@ -46,7 +46,7 @@
    "title": "○ World Bank",
    "url": "https://data.worldbank.org/",
    "published_at": "2026-12-04",
-   "summary": "정상 · 4836ms · 290B · 키 none",
+   "summary": "정상 · 89ms · 290B · 키 none",
    "tags": [
     "소스 상태",
     "json"
@@ -63,7 +63,7 @@
    "title": "○ Frankfurter (환율)",
    "url": "https://frankfurter.dev/",
    "published_at": "2026-12-04",
-   "summary": "정상 · 454ms · 70B · 키 none",
+   "summary": "정상 · 22ms · 70B · 키 none",
    "tags": [
     "소스 상태",
     "json"
@@ -80,7 +80,7 @@
    "title": "○ USGS (지진)",
    "url": "https://earthquake.usgs.gov/earthquakes/map/",
    "published_at": "2026-12-04",
-   "summary": "정상 · 56ms · 939B · 키 none",
+   "summary": "정상 · 167ms · 949B · 키 none",
    "tags": [
     "소스 상태",
     "json"
@@ -97,7 +97,7 @@
    "title": "○ Nager.Date (공휴일)",
    "url": "https://date.nager.at/PublicHoliday/Country/KR",
    "published_at": "2026-12-04",
-   "summary": "정상 · 489ms · 3,062B · 키 none",
+   "summary": "정상 · 53ms · 3,062B · 키 none",
    "tags": [
     "소스 상태",
     "json"
@@ -114,12 +114,12 @@
    "title": "12/25 크리스마스",
    "url": "https://date.nager.at/PublicHoliday/Country/KR",
    "published_at": "2026-12-25",
-   "summary": "22일 뒤 · 금요일",
+   "summary": "21일 뒤 · 금요일",
    "tags": [
     "공휴일"
    ],
    "metrics": {
-    "days_left": 22
+    "days_left": 21
    },
    "is_new": false,
    "streak_days": 33,
@@ -145,11 +145,9 @@
  "status": {
   "ok": true,
   "count": 8,
-  "warn": [
-   "링크 확인 실패 1/3"
-  ],
+  "warn": [],
   "error": null,
-  "level": "warn",
+  "level": "ok",
   "block": []
  }
 }

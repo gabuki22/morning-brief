@@ -1,12 +1,27 @@
 {
  "module": "leisure",
- "fetched_at": "2026-12-04T06:04:10+09:00",
+ "fetched_at": "2026-12-04T19:41:57+09:00",
  "source": {
   "name": "Naver 뉴스 검색 + 고캠핑",
   "url": "https://www.gocamping.or.kr/",
   "kind": "api"
  },
  "items": [
+  {
+   "id": "e7a8f25e17c179e9",
+   "title": "대덕구의회 교섭단체 도입…대표의원 업무추진비 근거도 마련",
+   "url": "https://www.thepublic.kr/news/articleView.html?idxno=329738",
+   "published_at": "2026-12-04T09:20:00+09:00",
+   "summary": "산디마을 생태공원 오토캠핑장 관리 운영 민간위탁 동의안과 전자송달·자동이체 세액공제액을 올리는 구세 감면 조례 개정안도 통과됐다. 재난피해자지원센터 운영 근거를 신설하는 재난안전대책본부 조례 개정안과...",
+   "tags": [
+    "캠핑",
+    "오토캠핑장"
+   ],
+   "metrics": {},
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "Naver 뉴스"
+  },
   {
    "id": "2454c47d84a2ce32",
    "title": "“1박 손님조차 없어”…붐 꺼진 캠핑장 , 이용자 1년 새 88만명 줄어 [아...",
@@ -207,21 +222,6 @@
    "url": "http://andongmbc.co.kr/adboard/NewsView86051",
    "published_at": "2026-12-02T21:24:00+09:00",
    "summary": "사벌국면 낙동강 자전거이야기촌 오토캠핑장 에서 진행된 이번 훈련은 야영객의 실화로 발생한 산불 확산과 조기진화, 주민 대피 등으로 나눠 진행됐습니다. 행정안전부의 산불 통계에 따르면 최근 5년간 발생한...",
-   "tags": [
-    "캠핑",
-    "오토캠핑장"
-   ],
-   "metrics": {},
-   "is_new": false,
-   "streak_days": 2,
-   "source_name": "Naver 뉴스"
-  },
-  {
-   "id": "52ed5019da8fe68f",
-   "title": "상주시 산불재난 대비 합동훈련…소방차 등 차량 12대 투입",
-   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3770451",
-   "published_at": "2026-12-02T20:30:00+09:00",
-   "summary": "경북 상주시는 11월 30일 오후 2시30분경 낙동강자전거이야기촌 오토캠핑장 일원에서 2026년 산불재난 대비 산불진화합동훈련을 실시했다. 산불재난 대비 산불진화 합동훈련 이날 훈련에는 상주소방서, 상주경찰서...",
    "tags": [
     "캠핑",
     "오토캠핑장"
@@ -462,7 +462,7 @@
   "count": 30,
   "warn": [
    "고캠핑 API: 키 없음(DATA_GO_KR_KEY)",
-   "어제와 동일 60%"
+   "어제와 동일 57%"
   ],
   "error": null,
   "level": "warn",

@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-04T06:04:10+09:00",
+ "built_at": "2026-12-04T19:41:57+09:00",
  "date": "2026-12-04",
  "site": {
   "title": "모닝브리프",
@@ -55,7 +55,7 @@
    "count": 7,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-04T06:01:47+09:00",
+   "fetched_at": "2026-12-04T19:41:27+09:00",
    "repeat_ratio": 0.857
   },
   "fx": {
@@ -63,17 +63,15 @@
    "count": 3,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-04T06:01:48+09:00",
+   "fetched_at": "2026-12-04T19:41:27+09:00",
    "repeat_ratio": 1.0
   },
   "news": {
-   "level": "warn",
-   "count": 120,
-   "warn": [
-    "동아일보 실패: RemoteDisconnected"
-   ],
+   "level": "ok",
+   "count": 135,
+   "warn": [],
    "block": [],
-   "fetched_at": "2026-12-04T06:02:43+09:00",
+   "fetched_at": "2026-12-04T19:41:37+09:00",
    "repeat_ratio": 0.0
   },
   "markets": {
@@ -81,7 +79,7 @@
    "count": 5,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-04T06:02:43+09:00",
+   "fetched_at": "2026-12-04T19:41:37+09:00",
    "repeat_ratio": 1.0
   },
   "crypto": {
@@ -89,46 +87,43 @@
    "count": 10,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-04T06:02:49+09:00",
+   "fetched_at": "2026-12-04T19:41:41+09:00",
    "repeat_ratio": 0.9
   },
   "realestate": {
    "level": "warn",
-   "count": 17,
+   "count": 33,
    "warn": [
-    "동아일보 경제 실패: TimeoutError",
     "LH·온비드 공공데이터 API: 키 없음(DATA_GO_KR_KEY) — 뉴스·바로가기만"
    ],
    "block": [],
-   "fetched_at": "2026-12-04T06:03:54+09:00",
-   "repeat_ratio": 0.176
+   "fetched_at": "2026-12-04T19:41:46+09:00",
+   "repeat_ratio": 0.091
   },
   "it": {
    "level": "ok",
    "count": 60,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-04T06:03:56+09:00",
+   "fetched_at": "2026-12-04T19:41:48+09:00",
    "repeat_ratio": 0.0
   },
   "auto": {
    "level": "warn",
    "count": 60,
    "warn": [
-    "어제와 동일 60%"
+    "어제와 동일 33%"
    ],
    "block": [],
-   "fetched_at": "2026-12-04T06:03:59+09:00",
-   "repeat_ratio": 0.6
+   "fetched_at": "2026-12-04T19:41:53+09:00",
+   "repeat_ratio": 0.333
   },
   "publicdata": {
-   "level": "warn",
+   "level": "ok",
    "count": 8,
-   "warn": [
-    "링크 확인 실패 1/3"
-   ],
+   "warn": [],
    "block": [],
-   "fetched_at": "2026-12-04T06:04:07+09:00",
+   "fetched_at": "2026-12-04T19:41:54+09:00",
    "repeat_ratio": 1.0
   },
   "leisure": {
@@ -136,62 +131,62 @@
    "count": 30,
    "warn": [
     "고캠핑 API: 키 없음(DATA_GO_KR_KEY)",
-    "어제와 동일 60%"
+    "어제와 동일 57%"
    ],
    "block": [],
-   "fetched_at": "2026-12-04T06:04:10+09:00",
-   "repeat_ratio": 0.6
+   "fetched_at": "2026-12-04T19:41:57+09:00",
+   "repeat_ratio": 0.567
   }
  },
  "must_know": [
   {
    "module": "news",
    "item_ids": [
-    "7527d06c0906ce5e"
+    "ef45ef28924b3601"
    ],
-   "title": "서울 아파트값 140주 만에 하락 반전",
-   "url": "https://www.khan.co.kr/article/202612032153005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "why": "매체 1곳 · IT·부동산·신기술",
-   "score": 10
+   "title": "OECD, 한국 성장률 전망 올해 3.8%·내년 3.1%로 상향",
+   "url": "https://www.hani.co.kr/arti/economy/economy_general/1290622.html",
+   "why": "매체 5곳 · AI·IT·경제",
+   "score": 22
   },
   {
    "module": "news",
    "item_ids": [
-    "61372224cb6d08b2"
+    "390e02aa4c6b8588"
    ],
-   "title": "유가 급등은 예고편? 유럽發 ‘이것’ 대란, 올겨울 한국 경제 비상",
-   "url": "https://www.chosun.com/economy/money/2026/12/04/4FM4SP5TQJGWTO5ZQF4U2ZZG2U/",
+   "title": "전국 법원장들 “재판 독립 침해하는 부당한 탄핵, 단호히 반대”",
+   "url": "https://www.hani.co.kr/arti/society/society_general/1290618.html",
+   "why": "매체 5곳 · 사회",
+   "score": 16
+  },
+  {
+   "module": "news",
+   "item_ids": [
+    "3c45fe33efb01208"
+   ],
+   "title": "이 대통령, 내란특수본 방문…“다시는 내란 꿈꿀 수 없도록 수사하라”",
+   "url": "https://www.hani.co.kr/arti/politics/politics_general/1290620.html",
+   "why": "매체 4곳 · 경제·사회·정치",
+   "score": 11
+  },
+  {
+   "module": "news",
+   "item_ids": [
+    "5509db4daed7c7df"
+   ],
+   "title": "오픈AI·메타도 'AI 비서' 출격…디지털 경제 주도권 누가 쥐나",
+   "url": "https://www.hankyung.com/article/2026120406131",
    "why": "매체 1곳 · AI·IT·경제",
    "score": 10
   },
   {
-   "module": "news",
-   "item_ids": [
-    "35d70bf6db977039"
-   ],
-   "title": "“달러 환전해둘까” 2년만에 가장 싸다…내년 전망 ‘보나마나’라는데",
-   "url": "https://www.mk.co.kr/news/economy/12225738",
-   "why": "매체 1곳 · IT·경제·신기술",
-   "score": 10
-  },
-  {
-   "module": "news",
-   "item_ids": [
-    "da58b9481b6f4e7e"
-   ],
-   "title": "인천 산곡동 아파트서 전기설비 폭발…3명 화상·한때 정전",
-   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008876918",
-   "why": "매체 2곳 · 부동산",
-   "score": 9
-  },
-  {
    "module": "crypto",
    "item_ids": [
-    "e8a3d105df1c968b"
+    "a73d767e1f056bc6"
    ],
-   "title": "Bitcoin (BTC) ₩69,517,174",
-   "url": "https://www.coingecko.com/en/coins/bitcoin",
-   "why": "큰 변동 · 24시간 -11.89% · 7일 -13.58% · 시총 1위 · 빗썸 ₩71,535,000 · 이슈: 비트 코인 폭락에 스트래티지 주가도 13% 급락…세일러 \"실질적인 양자 ",
+   "title": "XRP (XRP) ₩1,083",
+   "url": "https://www.coingecko.com/en/coins/ripple",
+   "why": "큰 변동 · 24시간 -6.76% · 7일 -16.63% · 시총 6위 · 이슈: 비트 코인 , FOMC 이전 4만 2,000달러 추락 가능성…반등 확률은",
    "score": 0
   }
  ],
