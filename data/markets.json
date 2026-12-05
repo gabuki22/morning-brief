@@ -1,6 +1,6 @@
 {
  "module": "markets",
- "fetched_at": "2026-12-04T19:41:37+09:00",
+ "fetched_at": "2026-12-05T11:56:23+09:00",
  "source": {
   "name": "Yahoo Finance chart (비공식)",
   "url": "https://finance.yahoo.com/",
@@ -117,7 +117,7 @@
     ]
    },
    "is_new": false,
-   "streak_days": 76,
+   "streak_days": 77,
    "source_name": "Yahoo Finance"
   },
   {
@@ -230,28 +230,24 @@
     ]
    },
    "is_new": false,
-   "streak_days": 76,
+   "streak_days": 77,
    "source_name": "Yahoo Finance"
   },
   {
    "id": "1435a3fb87a422be",
-   "title": "나스닥 24,773.02",
+   "title": "나스닥 24,186.78",
    "url": "https://finance.yahoo.com/quote/%5EIXIC/",
-   "published_at": "2026-12-03",
-   "summary": "전일 대비 +0.34% · 1개월 -3.74% (2026-11-04~2026-12-03, 21영업일)",
+   "published_at": "2026-12-04",
+   "summary": "전일 대비 -2.37% · 1개월 -0.53% (2026-11-05~2026-12-04, 21영업일)",
    "tags": [
     "지수",
     "미국"
    ],
    "metrics": {
-    "last": 24773.02,
-    "chg_1d": 0.34,
-    "chg_period": -3.744,
+    "last": 24186.78,
+    "chg_1d": -2.366,
+    "chg_period": -0.527,
     "series": [
-     [
-      "2026-11-04",
-      25736.51
-     ],
      [
       "2026-11-05",
       24315.0
@@ -331,32 +327,32 @@
      [
       "2026-12-03",
       24773.02
+     ],
+     [
+      "2026-12-04",
+      24186.78
      ]
     ]
    },
    "is_new": false,
-   "streak_days": 76,
+   "streak_days": 77,
    "source_name": "Yahoo Finance"
   },
   {
    "id": "b46d78a1f1faef78",
-   "title": "S&P 500 7,405.98",
+   "title": "S&P 500 7,297.07",
    "url": "https://finance.yahoo.com/quote/%5EGSPC/",
-   "published_at": "2026-12-03",
-   "summary": "전일 대비 +0.06% · 1개월 -3.68% (2026-11-04~2026-12-03, 21영업일)",
+   "published_at": "2026-12-04",
+   "summary": "전일 대비 -1.47% · 1개월 -0.77% (2026-11-05~2026-12-04, 21영업일)",
    "tags": [
     "지수",
     "미국"
    ],
    "metrics": {
-    "last": 7405.98,
-    "chg_1d": 0.064,
-    "chg_period": -3.676,
+    "last": 7297.07,
+    "chg_1d": -1.471,
+    "chg_period": -0.77,
     "series": [
-     [
-      "2026-11-04",
-      7688.62
-     ],
      [
       "2026-11-05",
       7353.73
@@ -436,11 +432,15 @@
      [
       "2026-12-03",
       7405.98
+     ],
+     [
+      "2026-12-04",
+      7297.07
      ]
     ]
    },
    "is_new": false,
-   "streak_days": 76,
+   "streak_days": 77,
    "source_name": "Yahoo Finance"
   },
   {
@@ -549,7 +549,7 @@
     ]
    },
    "is_new": false,
-   "streak_days": 76,
+   "streak_days": 77,
    "source_name": "Yahoo Finance"
   }
  ],

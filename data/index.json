@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-04T19:41:57+09:00",
- "date": "2026-12-04",
+ "built_at": "2026-12-05T11:56:41+09:00",
+ "date": "2026-12-05",
  "site": {
   "title": "모닝브리프",
   "locations": [
@@ -55,7 +55,7 @@
    "count": 7,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-04T19:41:27+09:00",
+   "fetched_at": "2026-12-05T11:56:17+09:00",
    "repeat_ratio": 0.857
   },
   "fx": {
@@ -63,7 +63,7 @@
    "count": 3,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-04T19:41:27+09:00",
+   "fetched_at": "2026-12-05T11:56:17+09:00",
    "repeat_ratio": 1.0
   },
   "news": {
@@ -71,15 +71,15 @@
    "count": 135,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-04T19:41:37+09:00",
-   "repeat_ratio": 0.0
+   "fetched_at": "2026-12-05T11:56:23+09:00",
+   "repeat_ratio": 0.007
   },
   "markets": {
    "level": "ok",
    "count": 5,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-04T19:41:37+09:00",
+   "fetched_at": "2026-12-05T11:56:23+09:00",
    "repeat_ratio": 1.0
   },
   "crypto": {
@@ -87,43 +87,46 @@
    "count": 10,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-04T19:41:41+09:00",
-   "repeat_ratio": 0.9
+   "fetched_at": "2026-12-05T11:56:29+09:00",
+   "repeat_ratio": 1.0
   },
   "realestate": {
    "level": "warn",
-   "count": 33,
+   "count": 24,
    "warn": [
-    "LH·온비드 공공데이터 API: 키 없음(DATA_GO_KR_KEY) — 뉴스·바로가기만"
+    "LH·온비드 공공데이터 API: 키 없음(DATA_GO_KR_KEY) — 뉴스·바로가기만",
+    "어제와 동일 71%"
    ],
    "block": [],
-   "fetched_at": "2026-12-04T19:41:46+09:00",
-   "repeat_ratio": 0.091
+   "fetched_at": "2026-12-05T11:56:33+09:00",
+   "repeat_ratio": 0.708
   },
   "it": {
-   "level": "ok",
+   "level": "warn",
    "count": 60,
-   "warn": [],
+   "warn": [
+    "어제와 동일 23%"
+   ],
    "block": [],
-   "fetched_at": "2026-12-04T19:41:48+09:00",
-   "repeat_ratio": 0.0
+   "fetched_at": "2026-12-05T11:56:35+09:00",
+   "repeat_ratio": 0.233
   },
   "auto": {
    "level": "warn",
    "count": 60,
    "warn": [
-    "어제와 동일 33%"
+    "어제와 동일 100%"
    ],
    "block": [],
-   "fetched_at": "2026-12-04T19:41:53+09:00",
-   "repeat_ratio": 0.333
+   "fetched_at": "2026-12-05T11:56:38+09:00",
+   "repeat_ratio": 1.0
   },
   "publicdata": {
    "level": "ok",
    "count": 8,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-04T19:41:54+09:00",
+   "fetched_at": "2026-12-05T11:56:39+09:00",
    "repeat_ratio": 1.0
   },
   "leisure": {
@@ -131,62 +134,62 @@
    "count": 30,
    "warn": [
     "고캠핑 API: 키 없음(DATA_GO_KR_KEY)",
-    "어제와 동일 57%"
+    "어제와 동일 93%"
    ],
    "block": [],
-   "fetched_at": "2026-12-04T19:41:57+09:00",
-   "repeat_ratio": 0.567
+   "fetched_at": "2026-12-05T11:56:41+09:00",
+   "repeat_ratio": 0.933
   }
  },
  "must_know": [
   {
    "module": "news",
    "item_ids": [
-    "ef45ef28924b3601"
+    "9c7f546c4a86180d"
    ],
-   "title": "OECD, 한국 성장률 전망 올해 3.8%·내년 3.1%로 상향",
-   "url": "https://www.hani.co.kr/arti/economy/economy_general/1290622.html",
-   "why": "매체 5곳 · AI·IT·경제",
-   "score": 22
-  },
-  {
-   "module": "news",
-   "item_ids": [
-    "390e02aa4c6b8588"
-   ],
-   "title": "전국 법원장들 “재판 독립 침해하는 부당한 탄핵, 단호히 반대”",
-   "url": "https://www.hani.co.kr/arti/society/society_general/1290618.html",
-   "why": "매체 5곳 · 사회",
-   "score": 16
-  },
-  {
-   "module": "news",
-   "item_ids": [
-    "3c45fe33efb01208"
-   ],
-   "title": "이 대통령, 내란특수본 방문…“다시는 내란 꿈꿀 수 없도록 수사하라”",
-   "url": "https://www.hani.co.kr/arti/politics/politics_general/1290620.html",
-   "why": "매체 4곳 · 경제·사회·정치",
-   "score": 11
-  },
-  {
-   "module": "news",
-   "item_ids": [
-    "5509db4daed7c7df"
-   ],
-   "title": "오픈AI·메타도 'AI 비서' 출격…디지털 경제 주도권 누가 쥐나",
-   "url": "https://www.hankyung.com/article/2026120406131",
+   "title": "엔비디아, 분기보고서 제출 결국 연기…젠슨 황 의혹·수출통제 조사 - 연합인포맥스",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9UMlRhMGdkdHJEM1hBQkVWY2hnakJxaXZ6Yi1ib09uaUxfaXNTTS1sbGN2NkdxMTFrRXc2Sk1RNDhOTHRTbm5jNXpFRklVcENnUVR4Ym1sRERSYzRCRHFtekZNRWV4ZHM3SHI3YnNpNEE?oc=5",
    "why": "매체 1곳 · AI·IT·경제",
    "score": 10
   },
   {
+   "module": "news",
+   "item_ids": [
+    "a24c3058a8c1521b"
+   ],
+   "title": "오픈AI·젠슨황 쇼크, 코스피 5600→5200↓… 코스닥은 매도 사이드카 - 머니투데이",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MMW1sWjNEeUNRZzZmb2FPZmtFOXZmMjdxSFpndzlpbnlLNnV0bk9ic19scmxIb3lyUy1WTWhhRVlLS3NTTEpuQ2pSNDVtM2ZfMEVUbDNPRm9tcHNpbTB1WHdteEt2NjJ60gFuQVVfeXFMUEZ5OF9FcG1TVUFwN3c0SnNCeklLeV81bzkyM2VQOVc3d0hsbW1uel9VNkp1Q21WMDlBaEItamJLR3VCbHBDcjVEbjBsRnJsd1lGbF9oNU5fWGNkRVl5QTNQMUdDQ2xuMEU1cUJjbWc?oc=5",
+   "why": "매체 1곳 · AI·IT",
+   "score": 8
+  },
+  {
+   "module": "news",
+   "item_ids": [
+    "3c2f599411308b46"
+   ],
+   "title": "“주담대 금리 7% 넘을 수도”…내년 서울 집값 하락하나",
+   "url": "https://www.donga.com/news/Economy/article/all/20261205/135147618/1",
+   "why": "매체 1곳 · 경제·부동산",
+   "score": 8
+  },
+  {
+   "module": "news",
+   "item_ids": [
+    "5bb88a9c13345942"
+   ],
+   "title": "경찰, 연말연시 음주운전 전국 일제단속…총 646건 적발",
+   "url": "https://www.donga.com/news/Society/article/all/20261205/135147588/1",
+   "why": "매체 2곳 · 사회",
+   "score": 7
+  },
+  {
    "module": "crypto",
    "item_ids": [
-    "a73d767e1f056bc6"
+    "e8a3d105df1c968b"
    ],
-   "title": "XRP (XRP) ₩1,083",
-   "url": "https://www.coingecko.com/en/coins/ripple",
-   "why": "큰 변동 · 24시간 -6.76% · 7일 -16.63% · 시총 6위 · 이슈: 비트 코인 , FOMC 이전 4만 2,000달러 추락 가능성…반등 확률은",
+   "title": "Bitcoin (BTC) ₩57,568,004",
+   "url": "https://www.coingecko.com/en/coins/bitcoin",
+   "why": "큰 변동 · 24시간 -15.76% · 7일 -27.71% · 시총 1위 · 빗썸 ₩60,273,000 · 이슈: [토큰분석] 사토시의 870억 달러 딜레마…비트 코인 양자컴퓨터 위협의 ",
    "score": 0
   }
  ],
