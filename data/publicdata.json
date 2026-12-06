@@ -1,6 +1,6 @@
 {
  "module": "publicdata",
- "fetched_at": "2026-12-05T11:56:39+09:00",
+ "fetched_at": "2026-12-06T11:26:59+09:00",
  "source": {
   "name": "공개 데이터 소스 실측",
   "url": "https://www.data.go.kr/",
@@ -11,8 +11,8 @@
    "id": "3b248502eefd21f1",
    "title": "○ Open-Meteo (날씨)",
    "url": "https://open-meteo.com/",
-   "published_at": "2026-12-05",
-   "summary": "정상 · 33ms · 296B · 키 none",
+   "published_at": "2026-12-06",
+   "summary": "정상 · 48ms · 298B · 키 none",
    "tags": [
     "소스 상태",
     "json"
@@ -21,15 +21,15 @@
     "ok": true
    },
    "is_new": false,
-   "streak_days": 77,
+   "streak_days": 78,
    "source_name": "실측"
   },
   {
    "id": "3d529cd44b46e3ea",
    "title": "○ Our World in Data",
    "url": "https://ourworldindata.org/",
-   "published_at": "2026-12-05",
-   "summary": "정상 · 596ms · 168,862B · 키 none",
+   "published_at": "2026-12-06",
+   "summary": "정상 · 60ms · 168,862B · 키 none",
    "tags": [
     "소스 상태",
     "csv"
@@ -38,15 +38,15 @@
     "ok": true
    },
    "is_new": false,
-   "streak_days": 77,
+   "streak_days": 78,
    "source_name": "실측"
   },
   {
    "id": "741f5c321e75223a",
    "title": "○ World Bank",
    "url": "https://data.worldbank.org/",
-   "published_at": "2026-12-05",
-   "summary": "정상 · 281ms · 290B · 키 none",
+   "published_at": "2026-12-06",
+   "summary": "정상 · 75ms · 290B · 키 none",
    "tags": [
     "소스 상태",
     "json"
@@ -55,15 +55,15 @@
     "ok": true
    },
    "is_new": false,
-   "streak_days": 77,
+   "streak_days": 78,
    "source_name": "실측"
   },
   {
    "id": "d2f8c78c516af3af",
    "title": "○ Frankfurter (환율)",
    "url": "https://frankfurter.dev/",
-   "published_at": "2026-12-05",
-   "summary": "정상 · 28ms · 71B · 키 none",
+   "published_at": "2026-12-06",
+   "summary": "정상 · 19ms · 71B · 키 none",
    "tags": [
     "소스 상태",
     "json"
@@ -72,15 +72,15 @@
     "ok": true
    },
    "is_new": false,
-   "streak_days": 77,
+   "streak_days": 78,
    "source_name": "실측"
   },
   {
    "id": "c7ca59c4cc86397a",
    "title": "○ USGS (지진)",
    "url": "https://earthquake.usgs.gov/earthquakes/map/",
-   "published_at": "2026-12-05",
-   "summary": "정상 · 97ms · 968B · 키 none",
+   "published_at": "2026-12-06",
+   "summary": "정상 · 112ms · 932B · 키 none",
    "tags": [
     "소스 상태",
     "json"
@@ -89,15 +89,15 @@
     "ok": true
    },
    "is_new": false,
-   "streak_days": 77,
+   "streak_days": 78,
    "source_name": "실측"
   },
   {
    "id": "0a85d032f7c175da",
    "title": "○ Nager.Date (공휴일)",
    "url": "https://date.nager.at/PublicHoliday/Country/KR",
-   "published_at": "2026-12-05",
-   "summary": "정상 · 185ms · 3,062B · 키 none",
+   "published_at": "2026-12-06",
+   "summary": "정상 · 122ms · 3,062B · 키 none",
    "tags": [
     "소스 상태",
     "json"
@@ -106,7 +106,7 @@
     "ok": true
    },
    "is_new": false,
-   "streak_days": 77,
+   "streak_days": 78,
    "source_name": "실측"
   },
   {
@@ -114,22 +114,22 @@
    "title": "12/25 크리스마스",
    "url": "https://date.nager.at/PublicHoliday/Country/KR",
    "published_at": "2026-12-25",
-   "summary": "20일 뒤 · 금요일",
+   "summary": "19일 뒤 · 금요일",
    "tags": [
     "공휴일"
    ],
    "metrics": {
-    "days_left": 20
+    "days_left": 19
    },
    "is_new": false,
-   "streak_days": 34,
+   "streak_days": 35,
    "source_name": "Nager.Date"
   },
   {
    "id": "be0286b6201a8c1f",
    "title": "세계 지진 (USGS, 7일)",
    "url": "https://earthquake.usgs.gov/earthquakes/map/",
-   "published_at": "2026-12-05",
+   "published_at": "2026-12-06",
    "summary": "이번 주 규모 4.5 이상 125건 · 최대 M7.4 295 km ESE of Attu Station, Alaska",
    "tags": [
     "지진"
@@ -138,16 +138,18 @@
     "count": 125
    },
    "is_new": false,
-   "streak_days": 77,
+   "streak_days": 78,
    "source_name": "USGS"
   }
  ],
  "status": {
   "ok": true,
   "count": 8,
-  "warn": [],
+  "warn": [
+   "링크 확인 실패 1/3"
+  ],
   "error": null,
-  "level": "ok",
+  "level": "warn",
   "block": []
  }
 }
