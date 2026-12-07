@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-06T11:27:01+09:00",
- "date": "2026-12-06",
+ "built_at": "2026-12-07T11:40:33+09:00",
+ "date": "2026-12-07",
  "site": {
   "title": "모닝브리프",
   "locations": [
@@ -55,7 +55,7 @@
    "count": 7,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-06T11:26:37+09:00",
+   "fetched_at": "2026-12-07T11:40:09+09:00",
    "repeat_ratio": 0.857
   },
   "fx": {
@@ -63,25 +63,23 @@
    "count": 3,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-06T11:26:37+09:00",
+   "fetched_at": "2026-12-07T11:40:09+09:00",
    "repeat_ratio": 1.0
   },
   "news": {
-   "level": "warn",
-   "count": 120,
-   "warn": [
-    "한국경제 실패: HTTPError"
-   ],
+   "level": "ok",
+   "count": 135,
+   "warn": [],
    "block": [],
-   "fetched_at": "2026-12-06T11:26:44+09:00",
-   "repeat_ratio": 0.05
+   "fetched_at": "2026-12-07T11:40:16+09:00",
+   "repeat_ratio": 0.0
   },
   "markets": {
    "level": "ok",
    "count": 5,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-06T11:26:44+09:00",
+   "fetched_at": "2026-12-07T11:40:16+09:00",
    "repeat_ratio": 1.0
   },
   "crypto": {
@@ -89,49 +87,43 @@
    "count": 10,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-06T11:26:47+09:00",
-   "repeat_ratio": 0.9
+   "fetched_at": "2026-12-07T11:40:20+09:00",
+   "repeat_ratio": 1.0
   },
   "realestate": {
    "level": "warn",
-   "count": 9,
+   "count": 29,
    "warn": [
-    "한국경제 부동산 실패: HTTPError",
-    "LH·온비드 공공데이터 API: 키 없음(DATA_GO_KR_KEY) — 뉴스·바로가기만",
-    "어제와 동일 56%"
+    "LH·온비드 공공데이터 API: 키 없음(DATA_GO_KR_KEY) — 뉴스·바로가기만"
    ],
    "block": [],
-   "fetched_at": "2026-12-06T11:26:51+09:00",
-   "repeat_ratio": 0.556
+   "fetched_at": "2026-12-07T11:40:24+09:00",
+   "repeat_ratio": 0.103
   },
   "it": {
-   "level": "warn",
-   "count": 52,
-   "warn": [
-    "한국경제 IT 실패: HTTPError"
-   ],
+   "level": "ok",
+   "count": 60,
+   "warn": [],
    "block": [],
-   "fetched_at": "2026-12-06T11:26:54+09:00",
-   "repeat_ratio": 0.019
+   "fetched_at": "2026-12-07T11:40:25+09:00",
+   "repeat_ratio": 0.0
   },
   "auto": {
    "level": "warn",
    "count": 60,
    "warn": [
-    "어제와 동일 95%"
+    "어제와 동일 92%"
    ],
    "block": [],
-   "fetched_at": "2026-12-06T11:26:58+09:00",
-   "repeat_ratio": 0.95
+   "fetched_at": "2026-12-07T11:40:29+09:00",
+   "repeat_ratio": 0.917
   },
   "publicdata": {
-   "level": "warn",
+   "level": "ok",
    "count": 8,
-   "warn": [
-    "링크 확인 실패 1/3"
-   ],
+   "warn": [],
    "block": [],
-   "fetched_at": "2026-12-06T11:26:59+09:00",
+   "fetched_at": "2026-12-07T11:40:30+09:00",
    "repeat_ratio": 1.0
   },
   "leisure": {
@@ -139,62 +131,62 @@
    "count": 30,
    "warn": [
     "고캠핑 API: 키 없음(DATA_GO_KR_KEY)",
-    "어제와 동일 93%"
+    "어제와 동일 80%"
    ],
    "block": [],
-   "fetched_at": "2026-12-06T11:27:01+09:00",
-   "repeat_ratio": 0.933
+   "fetched_at": "2026-12-07T11:40:33+09:00",
+   "repeat_ratio": 0.8
   }
  },
  "must_know": [
   {
    "module": "news",
    "item_ids": [
-    "45071cbf393938e5"
+    "d705d418e9ded83a"
    ],
-   "title": "반도체 37% 더 늘어… “내년 수출 1조4000억달러” 전망",
-   "url": "https://www.chosun.com/economy/economy_general/2026/12/06/GF3PDRUJ45FH7CZIOU3VC6FKMQ/",
+   "title": "한국경제硏 \"내년 한국 경제 3.9% 성장…반도체 제외시 1.6%\"(종합)",
+   "url": "https://www.yna.co.kr/view/AKR20261206026301003",
    "why": "매체 1곳 · AI·IT·경제",
    "score": 10
   },
   {
    "module": "news",
    "item_ids": [
-    "6da5ac140ff45845"
+    "9b36258b1681c7cb"
    ],
-   "title": "무협 “내년 한국 수출 1조4000억달러… 절반은 반도체”",
-   "url": "https://www.chosun.com/economy/industry-company/2026/12/06/MU3GIOBWHFTDEMBRMFTDAZLDME/",
+   "title": "대만 엔비디아 직원, AI서버 74대 中밀수출…\"일부 日 경유\"",
+   "url": "https://www.yna.co.kr/view/AKR20261207073300073",
    "why": "매체 1곳 · AI·IT·경제",
    "score": 10
   },
   {
    "module": "news",
    "item_ids": [
-    "4872ec63e351dfca"
+    "4ee689b2635216b2"
    ],
-   "title": "성탄 트리 앞까지 날아든 러 드론…아기 포함 5명 다쳐",
-   "url": "https://www.donga.com/news/Inter/article/all/20261206/135148591/1",
-   "why": "매체 2곳 · 국제",
+   "title": "올해의 사자성어 ‘무치지치’…“부끄러움 없음을 부끄러워해야”",
+   "url": "https://www.khan.co.kr/article/202612071106001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "why": "매체 2곳 · 사회",
    "score": 7
   },
   {
    "module": "news",
    "item_ids": [
-    "079a9f4ea94df889"
+    "68bd9a4da9ab9c8c"
    ],
-   "title": "美, 호르무즈 인근 F-16 추락 ‘아군 오인사격’ 가능성 조사",
-   "url": "https://www.donga.com/news/Inter/article/all/20261206/135148799/1",
-   "why": "매체 2곳 · 국제",
-   "score": 7
+   "title": "서울 아파트 상승거래 5개월 연속 하락…강남3구는 이미 ‘하락 우위’",
+   "url": "https://www.hani.co.kr/arti/economy/property/1290817.html",
+   "why": "매체 1곳 · 부동산",
+   "score": 6
   },
   {
    "module": "crypto",
    "item_ids": [
-    "573eb6ed2f47508a"
+    "e8a3d105df1c968b"
    ],
-   "title": "Solana (SOL) ₩77,914",
-   "url": "https://www.coingecko.com/en/coins/solana",
-   "why": "큰 변동 · 24시간 +5.94% · 7일 -16.39% · 시총 7위 · 이슈: 솔라나(SOL) 67달러대로 밀려…블랙록 연구서 이더리움보다 낮은 수수료",
+   "title": "Bitcoin (BTC) ₩61,867,171",
+   "url": "https://www.coingecko.com/en/coins/bitcoin",
+   "why": "큰 변동 · 24시간 +7.52% · 7일 -22.61% · 시총 1위 · 빗썸 ₩64,217,000 · 이슈: 빅테크가 공포 팔아 장사?...반에크, 비트 코인 (BTC) 암호 공포 ",
    "score": 0
   }
  ],
