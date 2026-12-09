@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-08T16:09:36+09:00",
- "date": "2026-12-08",
+ "built_at": "2026-12-09T14:55:44+09:00",
+ "date": "2026-12-09",
  "site": {
   "title": "모닝브리프",
   "locations": [
@@ -55,7 +55,7 @@
    "count": 7,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-08T16:09:04+09:00",
+   "fetched_at": "2026-12-09T14:55:14+09:00",
    "repeat_ratio": 0.857
   },
   "fx": {
@@ -63,7 +63,7 @@
    "count": 3,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-08T16:09:04+09:00",
+   "fetched_at": "2026-12-09T14:55:14+09:00",
    "repeat_ratio": 1.0
   },
   "news": {
@@ -71,7 +71,7 @@
    "count": 135,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-08T16:09:16+09:00",
+   "fetched_at": "2026-12-09T14:55:24+09:00",
    "repeat_ratio": 0.0
   },
   "markets": {
@@ -79,7 +79,7 @@
    "count": 5,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-08T16:09:17+09:00",
+   "fetched_at": "2026-12-09T14:55:24+09:00",
    "repeat_ratio": 1.0
   },
   "crypto": {
@@ -87,7 +87,7 @@
    "count": 10,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-08T16:09:20+09:00",
+   "fetched_at": "2026-12-09T14:55:26+09:00",
    "repeat_ratio": 1.0
   },
   "realestate": {
@@ -97,35 +97,33 @@
     "LH·온비드 공공데이터 API: 키 없음(DATA_GO_KR_KEY) — 뉴스·바로가기만"
    ],
    "block": [],
-   "fetched_at": "2026-12-08T16:09:25+09:00",
+   "fetched_at": "2026-12-09T14:55:30+09:00",
    "repeat_ratio": 0.15
   },
   "it": {
-   "level": "warn",
+   "level": "ok",
    "count": 60,
-   "warn": [
-    "링크 확인 실패 1/3"
-   ],
+   "warn": [],
    "block": [],
-   "fetched_at": "2026-12-08T16:09:27+09:00",
+   "fetched_at": "2026-12-09T14:55:33+09:00",
    "repeat_ratio": 0.0
   },
   "auto": {
    "level": "warn",
    "count": 60,
    "warn": [
-    "어제와 동일 60%"
+    "어제와 동일 63%"
    ],
    "block": [],
-   "fetched_at": "2026-12-08T16:09:31+09:00",
-   "repeat_ratio": 0.6
+   "fetched_at": "2026-12-09T14:55:39+09:00",
+   "repeat_ratio": 0.633
   },
   "publicdata": {
    "level": "ok",
    "count": 8,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-08T16:09:33+09:00",
+   "fetched_at": "2026-12-09T14:55:40+09:00",
    "repeat_ratio": 1.0
   },
   "leisure": {
@@ -133,63 +131,63 @@
    "count": 30,
    "warn": [
     "고캠핑 API: 키 없음(DATA_GO_KR_KEY)",
-    "어제와 동일 47%"
+    "어제와 동일 70%"
    ],
    "block": [],
-   "fetched_at": "2026-12-08T16:09:36+09:00",
-   "repeat_ratio": 0.467
+   "fetched_at": "2026-12-09T14:55:44+09:00",
+   "repeat_ratio": 0.7
   }
  },
  "must_know": [
   {
    "module": "news",
    "item_ids": [
-    "26eb625154aa9833"
+    "c3cf0cb92501b116"
    ],
-   "title": "메모리 품귀 부른 AI, 전통 제조업까지 공급난",
-   "url": "https://www.chosun.com/economy/tech_it/2026/12/08/F5TNRMGWLNEFPOHZCPFEIQKZ6M/",
-   "why": "매체 1곳 · AI·IT·경제",
-   "score": 10
-  },
-  {
-   "module": "news",
-   "item_ids": [
-    "e12629e5756a6d57"
-   ],
-   "title": "KDI “주52시간 도입후 제조업 매출 13.7%↓ 정규직 고용 8.2%↓”",
-   "url": "https://www.chosun.com/economy/economy_general/2026/12/08/SABXYY43SFHQNI5MNHBKVFXJ6E/",
+   "title": "달러·엔화 예금 역대 최대···가계 엔화 예금은 48% 급증",
+   "url": "https://www.khan.co.kr/article/202612091414001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
    "why": "매체 1곳 · IT·경제·신기술",
    "score": 10
   },
   {
    "module": "news",
    "item_ids": [
-    "6ba2c4465ff5481c"
+    "bc719c350cfad280"
    ],
-   "title": "디피니트 “의사결정 돕는 다비스 AI, 제조에서 시설관리까지 혁신” [2026 민관공동R&D구매혁신]",
-   "url": "https://www.donga.com/news/It/article/all/20261208/135162796/1",
+   "title": "암호 해독 증거도 없는데…비트코인은 왜 33%나 폭락했나",
+   "url": "https://www.donga.com/news/Economy/article/all/20261209/135168538/2",
    "why": "매체 1곳 · AI·IT·경제",
    "score": 10
   },
   {
    "module": "news",
    "item_ids": [
-    "0a8eb06f42a41bc1"
+    "f01ad4180a616926"
    ],
-   "title": "반도체 수출 호황에…10월 경상수지 503억6000만 달러 흑자 기록",
-   "url": "https://www.donga.com/news/Economy/article/all/20261208/135162172/1",
-   "why": "매체 1곳 · IT·경제·신기술",
+   "title": "20톤 화물 싣고 하루 800km…AI가 96% 운전하는 자율주행 트레일러",
+   "url": "https://www.donga.com/news/Physical AI/article/all/20261209/135168555/2",
+   "why": "매체 1곳 · AI·IT·경제",
    "score": 10
   },
   {
-   "module": "crypto",
+   "module": "news",
    "item_ids": [
-    "57aa32c31d992222"
+    "69fd5e65626aca65"
    ],
-   "title": "Hyperliquid (HYPE) ₩78,402",
-   "url": "https://www.coingecko.com/en/coins/hyperliquid",
-   "why": "큰 변동 · 24시간 -5.06% · 7일 -14.74% · 시총 10위 · 이슈: 암호화폐, 양자 공포 속 헝거 게임 시작...\"이더리움(ETH) 전시 체",
-   "score": 0
+   "title": "‘중국 반도체 규제’ 3법 담은 미 국방수권법…삼성·SK 중국 공장은 예외",
+   "url": "https://www.hani.co.kr/arti/international/america/1291191.html",
+   "why": "매체 1곳 · IT·국제·신기술",
+   "score": 8
+  },
+  {
+   "module": "news",
+   "item_ids": [
+    "beafd947c2d7728a"
+   ],
+   "title": "“올리브영이 뷰티 브랜드 입점 방해”... 무신사·올리브영 정면충돌",
+   "url": "https://www.chosun.com/economy/market_trend/2026/12/09/OZD2RMAZWZGZNBMDJODANXMGGY/",
+   "why": "매체 2곳",
+   "score": 7
   }
  ],
  "banned_hits": 0

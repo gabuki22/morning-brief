@@ -1,6 +1,6 @@
 {
  "module": "it",
- "fetched_at": "2026-12-08T16:09:27+09:00",
+ "fetched_at": "2026-12-09T14:55:33+09:00",
  "source": {
   "name": "RSS 5곳",
   "url": "https://feeds.feedburner.com/zdkorea",
@@ -8,26 +8,479 @@
  },
  "items": [
   {
-   "id": "3cae70b2fd3eb18c",
-   "title": "정부·엔비디아, 연세대에 지능형 기지국 연구거점",
-   "url": "https://www.yna.co.kr/view/AKR20261208132200017",
-   "published_at": "2026-12-08T16:00:01+09:00",
-   "summary": "(서울=연합뉴스) 김미정 기자 = 정부가 엔비디아 손잡고 국내 기업과 대학, 연구기관이 공동으로 사용할 지능형 기지국(AI-RAN) 연구·실증 ...",
+   "id": "964461e7d853aa5c",
+   "title": "남양주시 '대한민국 AI 수도' 비전 선포",
+   "url": "https://www.yna.co.kr/view/AKR20261209116200060",
+   "published_at": "2026-12-09T14:48:44+09:00",
+   "summary": "(남양주=연합뉴스) 김도윤 기자 = 경기 남양주시는 9일 왕숙 도시첨단산업단지에서 '대한민국 인공지능(AI) 수도' 비전 선포식을 열고 AI 산...",
+   "tags": [
+    "AI"
+   ],
+   "metrics": {},
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "연합뉴스 산업"
+  },
+  {
+   "id": "28c0ab6c9f216c0d",
+   "title": "대학가 기말고사 'AI커닝' 차단 비상…퇴학 예고 등 경계 삼엄",
+   "url": "https://www.yna.co.kr/view/AKR20261209114300004",
+   "published_at": "2026-12-09T14:46:36+09:00",
+   "summary": "(서울=연합뉴스) 윤민혁 기자 = 서울대 지구환경과학부 4학년 김나연(23) 씨는 이달 4일 경영학과 회계 원리 기말고사를 치르면서 이전과 달라...",
+   "tags": [
+    "AI"
+   ],
+   "metrics": {},
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "연합뉴스 산업"
+  },
+  {
+   "id": "6e0f9896680adf38",
+   "title": "이해진 네이버 의장, AI 팩토리·사우디 진출 사업 중요성 강조",
+   "url": "https://www.yna.co.kr/view/AKR20261209115200017",
+   "published_at": "2026-12-09T14:34:08+09:00",
+   "summary": "(서울=연합뉴스) 김미정 기자 = 이해진 네이버 이사회 의장이 그룹 경영진을 모아 인공지능(AI) 인프라와 글로벌 사업 중요성을 강조했다.",
+   "tags": [
+    "AI"
+   ],
+   "metrics": {},
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "연합뉴스 산업"
+  },
+  {
+   "id": "197cb17ae7cdb1dc",
+   "title": "中 기밀 우주선 내부 들여다봤더니…美 위성, 셴룽 화물칸 포착 [우주로 간다]",
+   "url": "https://zdnet.co.kr/view/?no=20261209112109",
+   "published_at": "2026-12-09T14:29:17+09:00",
+   "summary": "[지디넷코리아]미국 민간 위성들이 중국의 기밀 우주선 ‘셴룽(Shenlong)’을 정밀 촬영한 사진이 공개됐다고 우주과학매체 스페이스닷컴이 8일(현지시간) 보도했다.미국 콜로라도주에 본사를 둔 위성·공간정보 기업 벤터(Vantor·옛 맥사 인텔리전스)는 이날 자사 월드뷰 위성 2기가 촬",
+   "tags": [],
+   "metrics": {},
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "지디넷코리아"
+  },
+  {
+   "id": "d0755baa90c23849",
+   "title": "아이티센그룹, '아이티센디에이' 출범…글로벌 디지털 금융 시장 공략",
+   "url": "https://zdnet.co.kr/view/?no=20261209142844",
+   "published_at": "2026-12-09T14:29:00+09:00",
+   "summary": "[지디넷코리아]아이티센그룹이 기존 IT서비스와 실물 금 사업에서 축적한 경쟁력을 바탕으로 글로벌 디지털 금융 시장 공략에 박차를 가한다.아이티센그룹은 아이티센글로벌과 한국금거래소가 합작해 글로벌 실물연계자산(RWA) 사업을 전담하는 전문법인 '아이티센디에이(ITCEN DA)'를 설립했다",
+   "tags": [],
+   "metrics": {},
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "지디넷코리아"
+  },
+  {
+   "id": "a7afa9551592dd53",
+   "title": "AI기본법 '용어 정비·최소규제 유지' 가닥…에이전트는 현재 법제로",
+   "url": "https://www.etnews.com/20261209000326",
+   "published_at": "2026-12-09T14:27:21+09:00",
+   "summary": "인공지능(AI) 기본법 제도개선 연구반이 현재 법령상 혼재된 용어를 정리하고 범용 AI에 대한 최소규제는 유지하는 정비안 초안을 마련한 것으로 확인됐다. 9일 업계·학계에 따르면 과학기술정보통신부가 이상용 건국대 교수를 의장으로 약 8개월 간 운영한 AI기본법 제도개선 연구반에서 이같은",
+   "tags": [
+    "AI"
+   ],
+   "metrics": {},
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "전자신문"
+  },
+  {
+   "id": "69ed6448c7d80b15",
+   "title": "네이버클라우드, 내년 국방 AI 인프라에 힘 싣는다…“국방 AIDC 기획부터 참여”",
+   "url": "https://www.etnews.com/20261209000322",
+   "published_at": "2026-12-09T14:25:45+09:00",
+   "summary": "네이버클라우드가 내년 국방 인공지능(AI) 사업에서 군 AI 인프라 구축에 주력한다. 군 전용 AI 데이터센터(AIDC)의 규모와 운영 방식을 정하는 정보화전략계획(ISP) 수립 단계부터 참여해 군 자체 데이터 기반의 AI 학습·실증 환경을 조성한다는 계획이다. 전용 센터 가동 전까지는",
+   "tags": [
+    "AI"
+   ],
+   "metrics": {},
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "전자신문"
+  },
+  {
+   "id": "6912eaf3b15d73c8",
+   "title": "에이아이매틱스, ‘CES 2027’ 단독 부스 운영…‘AIM-T1’ 상담",
+   "url": "https://zdnet.co.kr/view/?no=20261209133304",
+   "published_at": "2026-12-09T14:24:09+09:00",
+   "summary": "[지디넷코리아]에이아이매틱스가 내년 1월 6~9일(현지시간) 미국 라스베이거스에서 열리는 IT·가전 전시회 'CES 2027'에서 단독 부스를 운영한다. 북미 제조사를 대상으로 AI 비전검사 플랫폼 'AIM-T1' 도입 상담을 진행한다.9일 회사에 따르면, 최근 북미 제조 거점 확대와 ",
+   "tags": [
+    "가전",
+    "AI"
+   ],
+   "metrics": {},
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "지디넷코리아"
+  },
+  {
+   "id": "bc31897b92e6f3b6",
+   "title": "KAI, 미 IMSAR와 미르온으로 소형 드론 탐지 검증",
+   "url": "https://zdnet.co.kr/view/?no=20261209141944",
+   "published_at": "2026-12-09T14:19:44+09:00",
+   "summary": "[지디넷코리아]한국항공우주산업(KAI)이 국산 소형무장헬기 '미르온'으로 소형 드론을 탐지해 지상 방공망을 보완할 수 있는지 검증한다.KAI는 9일 일산 킨텍스에서 열린 'K-DEX 2026'에서 미국 레이더 전문기업 임사(IMSAR)와 미르온 대드론 전투실험 협력을 위한 업무협약(MO",
+   "tags": [],
+   "metrics": {},
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "지디넷코리아"
+  },
+  {
+   "id": "8907d73714189ef3",
+   "title": "네이버클라우드, 소버린 국방AI 개발한다…폐쇄망 보안 강조",
+   "url": "https://www.yna.co.kr/view/AKR20261209110700017",
+   "published_at": "2026-12-09T14:18:22+09:00",
+   "summary": "(서울=연합뉴스) 권하영 기자 = 네이버클라우드가 한화시스템[272210] 등과 함께 국방 초거대 인공지능(AI) 모델 개발을 추진하며 미국 팔...",
+   "tags": [
+    "AI"
+   ],
+   "metrics": {},
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "연합뉴스 산업"
+  },
+  {
+   "id": "6d23561eba1088a2",
+   "title": "'2026 PQC 전환 성과공유회' 열려...통신·금융 등 5개 분야 시행",
+   "url": "https://zdnet.co.kr/view/?no=20261209141619",
+   "published_at": "2026-12-09T14:16:19+09:00",
+   "summary": "[지디넷코리아]과기정통부와 한국인터넷진흥원(KISA)은 9일 서울 잠실 시그니엘에서 ‘2026년도 양자내성암호(PQC) 전환 성과공유회’를 개최했다.PQC(Post Quantum Cryptography)는 현재 활용하는 공개키 암호 알고리즘(소인수분해 기반 RSA와 이산대수 기반 ECC",
+   "tags": [],
+   "metrics": {},
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "지디넷코리아"
+  },
+  {
+   "id": "5b006f7c3c8843d7",
+   "title": "한화시스템, 이탈리아 방산기업과 레이저 무기 '천광' 수출 맞손",
+   "url": "https://zdnet.co.kr/view/?no=20261209140932",
+   "published_at": "2026-12-09T14:09:32+09:00",
+   "summary": "[지디넷코리아]한화시스템이 이탈리아 방산기업 레오나르도의 대드론 체계에 한국형 레이저 무기를 결합해 해외 시장 진출을 추진한다.한화시스템은 경기 고양 킨텍스에서 열린 'K-DEX 2026'에서 레오나르도와 레이저 사업 협력을 위한 업무협약(MOU)을 체결했다고 9일 밝혔다.협력의 중심은",
+   "tags": [],
+   "metrics": {},
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "지디넷코리아"
+  },
+  {
+   "id": "5c77268dc323b2e0",
+   "title": "오토노머스에이투지, 일본서 전략적 투자 유치…자율주행 상용화 속도",
+   "url": "https://zdnet.co.kr/view/?no=20261209140824",
+   "published_at": "2026-12-09T14:08:24+09:00",
+   "summary": "[지디넷코리아]오토노머스에이투지가 일본 종합상사 가네마쯔의 전략적 투자를 바탕으로 현지 자율주행 사업 확대에 나선다. 양사는 일본 지방자치단체와 교통사업자를 대상으로 자율주행 시스템과 레벨4 무인 자율주행 플랫폼을 공급할 계획이다.오토노머스에이투지는 가네마쯔로부터 전략적 투자를 유치했다",
+   "tags": [],
+   "metrics": {},
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "지디넷코리아"
+  },
+  {
+   "id": "517ed68ea689ca5d",
+   "title": "[게임스냅] 라이엇 게임즈, 미국서 TFT·카드게임 축제",
+   "url": "https://www.yna.co.kr/view/AKR20261209099300017",
+   "published_at": "2026-12-09T14:08:02+09:00",
+   "summary": "(서울=연합뉴스) 이학범 기자 = 게임업계가 국내외 e스포츠 대회와 음악 공연을 마련하고 신규 콘텐츠를 선보인다.",
+   "tags": [
+    "게임"
+   ],
+   "metrics": {},
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "연합뉴스 산업"
+  },
+  {
+   "id": "645ecbf6cbfc4447",
+   "title": "[기고] GPU 추가 도입 전 짚어야 할 AI 데이터 전략 3단계",
+   "url": "https://zdnet.co.kr/view/?no=20261209140147",
+   "published_at": "2026-12-09T14:05:55+09:00",
+   "summary": "[지디넷코리아]최근 많은 기업 경영진이 비슷한 고민을 하고 있다. 인공지능(AI) 파일럿 프로젝트가 성공했고 시연에서도 좋은 평가를 받았다. 이제 AI를 전사적으로 확대하려면 무엇이 필요한가. 흔히 돌아오는 답은 더 많은 그래픽처리장치(GPU)다. 때로는 맞는 답이지만 그렇지 않은 경우",
+   "tags": [
+    "AI"
+   ],
+   "metrics": {},
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "지디넷코리아"
+  },
+  {
+   "id": "2378c8ce03c1d3e3",
+   "title": "구글 올해의 검색어 1위는 ‘제미나이’",
+   "url": "https://zdnet.co.kr/view/?no=20261209085343",
+   "published_at": "2026-12-09T14:01:02+09:00",
+   "summary": "[지디넷코리아]구글 올해의 전체 검색어 1위는 '제미나이', 2위는 '2026 FIFA 월드컵'이 차지했다. AI를 직접 제작 도구로 활용하고 키워드 대신 자연스러운 대화로 질문하는 검색 습관의 변화가 두드러졌다.8일 회사에 따르면, 구글 '올해의 검색어'는 단순 검색량이 아닌 전년 대",
+   "tags": [
+    "AI"
+   ],
+   "metrics": {},
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "지디넷코리아"
+  },
+  {
+   "id": "77baafb0cbb7b82d",
+   "title": "KISIA, 해외진출 지원 지역 확대 논의",
+   "url": "https://zdnet.co.kr/view/?no=20261209135721",
+   "published_at": "2026-12-09T14:00:39+09:00",
+   "summary": "[지디넷코리아]한국정보보호산업협회(KISIA)가 8일 정보보호 해외진출 협의체 2차 회의를 개최했다. 한국수출입은행 관계자의 금융지원 제도 특강과 기업 의견 수렴으로 해외진출 지원 방안을 논의했다.회의는 국내 정보보호 기업이 해외시장에 진출하는 과정의 애로사항을 공유하고, 정부 지원사업",
+   "tags": [],
+   "metrics": {},
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "지디넷코리아"
+  },
+  {
+   "id": "4650136b5affe3c7",
+   "title": "LG이노텍, 인텔에 PC CPU용 FC-BGA 공급",
+   "url": "https://zdnet.co.kr/view/?no=20261209134655",
+   "published_at": "2026-12-09T14:00:04+09:00",
+   "summary": "[지디넷코리아]LG이노텍이 인텔에 PC 중앙처리장치(CPU)용 플립칩(FC)-볼그리드어레이(BGA)를 납품 중인 것으로 9일 파악됐다. 2022년 2월 FC-BGA 신사업 투자 발표 후 4년 반 만에 달성한 이정표다. LG이노텍은 9일 배포한 문혁수 사장의 해동기술상 수상 보도자료에서 ",
+   "tags": [
+    "사무기기"
+   ],
+   "metrics": {},
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "지디넷코리아"
+  },
+  {
+   "id": "0801720dbfc1d75a",
+   "title": "문혁수 LG이노텍 사장, 해동기술상 수상... 혁신기술 개발 공로",
+   "url": "https://zdnet.co.kr/view/?no=20261209091728",
+   "published_at": "2026-12-09T14:00:03+09:00",
+   "summary": "[지디넷코리아]문혁수 LG이노텍 사장이 모바일 광학과 반도체 기판, 미래 모빌리티 분야 세계 최초·최고 기술 상용화를 주도한 공로로 국내 전자공학 분야에서 권위 있는 '해동기술상'을 받는다.LG이노텍은 문 사장이 대한전자공학회로부터 제36회 해동기술상을 수상한다고 9일 밝혔다. 해동기술",
    "tags": [
     "반도체",
+    "신기술"
+   ],
+   "metrics": {},
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "지디넷코리아"
+  },
+  {
+   "id": "be0ba98e2f2ebdbf",
+   "title": "CJ올리브영, 무신사 '입점 방해' 의혹 반박…\"여론몰이 말아야\"",
+   "url": "https://zdnet.co.kr/view/?no=20261209133245",
+   "published_at": "2026-12-09T13:59:33+09:00",
+   "summary": "[지디넷코리아]CJ올리브영이 무신사의 '뷰티 브랜드 입점 방해' 의혹 제기에 대해 \"자의적 정황과 일방적 주장으로 불필요한 갈등을 조장하는 무책임한 행위\"라며 정면 반박했다.CJ올리브영은 9일 입장문을 내고 \"무신사 측이 일방적 주장을 담은 내용증명을 발송하고 이를 언론에 공표해 대외적",
+   "tags": [],
+   "metrics": {},
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "지디넷코리아"
+  },
+  {
+   "id": "3921ae6335bc3757",
+   "title": "육·해·공 하나로 잇는 국산 AI…NC AI, 방산 3사와 맞손",
+   "url": "https://zdnet.co.kr/view/?no=20261209135911",
+   "published_at": "2026-12-09T13:59:31+09:00",
+   "summary": "[지디넷코리아]NC AI가 국내 주요 방산기업과 손잡고 육·해·공 무인체계를 하나로 연결하는 국산 인공지능(AI) 플랫폼 개발에 나선다. 개별 무기체계에 적용해 온 AI를 통합 지휘·관리 영역으로 확대해 국방 AI 주권 확보와 해외 방산 시장 공략을 추진한다.NC AI는 9일 경기도 고",
+   "tags": [
     "AI"
    ],
    "metrics": {},
    "is_new": true,
    "streak_days": 1,
-   "source_name": "연합뉴스 산업"
+   "source_name": "지디넷코리아"
   },
   {
-   "id": "e577862a2831e720",
-   "title": "한미약품, AI 'Q-에이전트' 품질보증 적용…연 500시간↓",
-   "url": "https://www.etnews.com/20261208000321",
-   "published_at": "2026-12-08T16:00:00+09:00",
-   "summary": "한미약품이 인공지능(AI) 에이전트를 생산현장 품질보증(QA) 업무에 적용해 업무 혁신을 시도한다. 품질관리 효율 향상은 물론이고, 규제 대응력까지 개선될 것으로 기대된다. 한미약품은 평택제조센터 품질보증(QA) 현장에 AI 에이전트 '한미 Q-에이전트'를 시범 적용한다고 8일 밝혔다.",
+   "id": "3222ec1732cda67d",
+   "title": "업스테이지, 中 최신 AI 따라잡았다…김성훈 대표 \"AI 2강도 가능\"",
+   "url": "https://zdnet.co.kr/view/?no=20261209134925",
+   "published_at": "2026-12-09T13:49:45+09:00",
+   "summary": "[지디넷코리아]업스테이지가 독자 개발한 인공지능(AI) 모델로 중국 최신 AI와 대등한 성능을 구현했다. 기업 업무 자동화와 문서 분석 성능에서는 중국 모델을 앞서며 기업용 AI 시장 공략에 나섰다.업스테이지는 자체 개발한 AI 파운데이션 모델 '솔라 미니 4.5'가 글로벌 AI 평가기",
+   "tags": [
+    "AI"
+   ],
+   "metrics": {},
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "지디넷코리아"
+  },
+  {
+   "id": "3c6be9b2e32ef549",
+   "title": "네이버클라우드 국방사업총괄 \"군이 실제로 활용 가능한 AI 기반 만들 것\"",
+   "url": "https://zdnet.co.kr/view/?no=20261209134546",
+   "published_at": "2026-12-09T13:49:27+09:00",
+   "summary": "[지디넷코리아]\"여러 기업이 국방 분야 진출을 선언하고 있지만 군의 목소리를 직접 듣고 요구사항을 기술에 반영하는 기업은 많지 않습니다. 네이버클라우드는 인공지능 데이터센터(AIDC)와 자체 AI 모델을 모두 갖춘 기술력을 바탕으로 군과 소통하며 국방 AI 기반을 마련하고 있습니다.\"유",
+   "tags": [
+    "AI"
+   ],
+   "metrics": {},
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "지디넷코리아"
+  },
+  {
+   "id": "d13c8ff6fdfa2cad",
+   "title": "인간은 상대도 안 됐다…AI 시장 뒤집은 '큰손'의 정체",
+   "url": "https://www.hankyung.com/article/202612099063i",
+   "published_at": "2026-12-09T13:49:11+09:00",
+   "summary": "",
+   "tags": [
+    "AI"
+   ],
+   "metrics": {},
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "한국경제 IT"
+  },
+  {
+   "id": "4e158ff5d6813728",
+   "title": "인핸스, 'AI 에이전트 OS' 사업화 공로 정부 표창",
+   "url": "https://zdnet.co.kr/view/?no=20261209134537",
+   "published_at": "2026-12-09T13:45:37+09:00",
+   "summary": "[지디넷코리아]인핸스가 독자 개발한 인공지능(AI) 에이전트 운영체제 상용화 성과와 정보통신기술(ICT) 벤처 생태계 활성화에 기여한 공로를 정부로부터 인정받았다.인핸스는 전날 서울 서초구 드림플러스 강남에서 열린 '2026년 디지털 이노페스타'에서 벤처 및 중소기업 활성화 유공 부총리",
+   "tags": [
+    "AI"
+   ],
+   "metrics": {},
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "지디넷코리아"
+  },
+  {
+   "id": "0a262909ab61682f",
+   "title": "네이버클라우드 \"250억 규모 국방 AI 개발…팔란티어 소형 버전 만든다\"",
+   "url": "https://www.hankyung.com/article/202612099109i",
+   "published_at": "2026-12-09T13:44:30+09:00",
+   "summary": "",
+   "tags": [
+    "AI"
+   ],
+   "metrics": {},
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "한국경제 IT"
+  },
+  {
+   "id": "fcfb1daa7c98576a",
+   "title": "비드래프트, AI 재학습 없이 한국어 정답률 4.7배 높였다",
+   "url": "https://zdnet.co.kr/view/?no=20261209133855",
+   "published_at": "2026-12-09T13:38:55+09:00",
+   "summary": "[지디넷코리아]비드래프트가 인공지능(AI) 모델 규모를 키우거나 추가 학습을 하지 않고도 외부 지식 공급 방식으로 답변 정확도를 높이는 기술을 개발했다.비드래프트는 자체 기술 '콜드웨이트(ColdWeight)'를 적용한 AI 모델 한국어 평가 결과를 공개했다고 9일 밝혔다.콜드웨이트는 ",
+   "tags": [
+    "AI"
+   ],
+   "metrics": {},
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "지디넷코리아"
+  },
+  {
+   "id": "ccff89ed60410638",
+   "title": "\"감기약 사려다 쇼핑백 한가득\"…뜻밖의 '쇼핑 맛집' 등극 [트렌드+]",
+   "url": "https://www.hankyung.com/article/202612099024g",
+   "published_at": "2026-12-09T13:37:03+09:00",
+   "summary": "",
+   "tags": [],
+   "metrics": {},
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "한국경제 IT"
+  },
+  {
+   "id": "6237c0208c13bbb0",
+   "title": "[기고] AI 특례, 문을 넘어 길이 되려면",
+   "url": "https://zdnet.co.kr/view/?no=20261209133038",
+   "published_at": "2026-12-09T13:32:18+09:00",
+   "summary": "[지디넷코리아]챗GPT 등장 이후 인공지능(AI)과 신기술, 혁신적인 서비스의 개발을 해하지 않으면서도 이용자의 권리와 개인정보를 보호하려면 어떤 것을 고려해야 할 지에 대한 논의가 최근 활발해진 분위기다. 급변하는 정보사회에서 AI와 개인정보 보호에 있어 우리 사회가 취해야 할 균형 ",
+   "tags": [
+    "AI"
+   ],
+   "metrics": {},
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "지디넷코리아"
+  },
+  {
+   "id": "e08cab48e8b0788f",
+   "title": "낙태약 첫 품목허가…'임신 중지'에 충분한 지식 가진 의사만 처방",
+   "url": "https://zdnet.co.kr/view/?no=20261209122945",
+   "published_at": "2026-12-09T13:30:24+09:00",
+   "summary": "[지디넷코리아]임신중지의약품(낙태약)이 국내에서 품목허가를 받았다.식품의약품안전처(식약처)는 임신중지에 사용하는 수입의약품 ‘미프지미소정’(주성분: 미페프리스톤, 미소프로스톨)을 12월9일 품목허가를 했다고 밝혔다.낙태약 도입은 이재명 대통령이 “낙태 허용 범위 논쟁으로 허용하지 않다 ",
+   "tags": [],
+   "metrics": {},
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "지디넷코리아"
+  },
+  {
+   "id": "2204d4179653e198",
+   "title": "아프리셀, 디지털 고객 참여 강화 위해 플라이텍스트와 파트너십 체결",
+   "url": "https://zdnet.co.kr/view/?no=20261209131002",
+   "published_at": "2026-12-09T13:10:02+09:00",
+   "summary": "[지디넷코리아] 이번 파트너십으로 아프리셀(Africell)은 고객 여정을 개인화하고 갈수록 다양해지는 디지털 서비스의 이용을 촉진할 수 있게 된다. 두바이, 아랍에미리트, 2026년 12월 9일 /PRNewswire/ -- 구독형 비즈니스를 위한 기업용 AI 솔루션을 공급하는 글로벌 ",
+   "tags": [
+    "AI"
+   ],
+   "metrics": {},
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "지디넷코리아"
+  },
+  {
+   "id": "3a4673f3de2bdd9c",
+   "title": "경찰청, 병원 5곳 파일 627만개 복구…\"나이트스파이어 랜섬웨어 주의\"",
+   "url": "https://zdnet.co.kr/view/?no=20261209124544",
+   "published_at": "2026-12-09T12:46:50+09:00",
+   "summary": "[지디넷코리아]경찰이 파일을 암호화해 풀어 주는 대가로 금전을 요구하는 악성 프로그램인 '나이트스파이어(NightSpire)' 랜섬웨어가 의료정보시스템 구축과 유지보수 업체를 먼저 뚫은 뒤 국내 중소형 병의원으로 감염을 확산시킨 사실을 확인하고 8일 주의를 당부했다. 의료정보시스템은 환",
+   "tags": [],
+   "metrics": {},
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "지디넷코리아"
+  },
+  {
+   "id": "ae4e82389f7c1aae",
+   "title": "FTA 타결 이어 저작권 논의까지…K콘텐츠 중국 시장 청신호",
+   "url": "https://zdnet.co.kr/view/?no=20261209122930",
+   "published_at": "2026-12-09T12:33:15+09:00",
+   "summary": "[지디넷코리아]한중 자유무역협정(FTA) 서비스·투자 후속협상이 실질 타결된 가운데 양국이 저작권 분야 협력 강화에 나섰다. 강유정 문화체육관광부 장관 후보자가 한중 문화교류 확대와 후속 대책 마련을 최우선 현안으로 꼽은 만큼 차기 문체부의 역할에도 관심이 쏠린다.9일 문화체육관광부는 ",
+   "tags": [],
+   "metrics": {},
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "지디넷코리아"
+  },
+  {
+   "id": "ed9fde3c33684cde",
+   "title": "GPU 절반도 못 쓰는데 또 투자…AI 시대 기업 전략 바뀌어야",
+   "url": "https://zdnet.co.kr/view/?no=20261209121947",
+   "published_at": "2026-12-09T12:20:55+09:00",
+   "summary": "[지디넷코리아]그래픽처리장치(GPU)를 운영하는 미국 기업의 57%는 보유한 GPU 가동률이 절반 이하인 것으로 나타났다. 그런데도 전체 응답 기업 중 56%는 내년 신규 인공지능(AI) 컴퓨팅 플랫폼 도입을 계획하고 있다. AI 에이전트 시대를 대비해 기업들이 기술 도입과 투자 확대에",
+   "tags": [
+    "AI"
+   ],
+   "metrics": {},
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "지디넷코리아"
+  },
+  {
+   "id": "c574d6446cc78322",
+   "title": "[신간] AI 시대, 인터넷 패러다임의 전환",
+   "url": "https://zdnet.co.kr/view/?no=20261209121151",
+   "published_at": "2026-12-09T12:11:51+09:00",
+   "summary": "[지디넷코리아]AI가 사람 대신 정보를 찾고 하루에도 수천 번씩 데이터를 요청한다면, 그 트래픽은 누구의 선택으로 봐야 할까. 사람이 쓰는 것을 전제로 만든 인터넷 규칙을 AI와 6G 시대에 맞춰 다시 따져보는 책이 나온다.출판사 지베르니는 조대근 법무법인 광장 전문위원이 쓴 ‘AI 시",
+   "tags": [
+    "AI"
+   ],
+   "metrics": {},
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "지디넷코리아"
+  },
+  {
+   "id": "dde7d8b7238c43be",
+   "title": "경남 주력산업 맞춤형 솔루션으로 디지털 기초체력 높인다",
+   "url": "https://www.etnews.com/20261209000207",
+   "published_at": "2026-12-09T12:05:00+09:00",
+   "summary": "인공지능(AI) 기술 발전으로 모든 산업구조가 디지털 기반으로 바뀌는 추세다. 특히 청년 인재 유출 등으로 부침에 직면한 지역에서 디지털 전환(DX)은 더 이상 선택이 아닌 필수다. 과학기술정보통신부와 정보통신산업진흥원(NIPA)이 주관하고 경상남도, 창원시, 진주시 지원으로 경남테크노",
    "tags": [
     "AI"
    ],
@@ -37,13 +490,25 @@
    "source_name": "전자신문"
   },
   {
-   "id": "bda674b72e81cb23",
-   "title": "LG전자, 인도 전장 사업 본격화…글로벌 완성차 TCU 수주",
-   "url": "https://www.etnews.com/20261208000274",
-   "published_at": "2026-12-08T16:00:00+09:00",
-   "summary": "LG전자가 인도에서 가전을 넘어 전장으로 사업 영역을 확대한다. 지난 달 인도 전장 시장 진출 계획을 발표한 데 이어 차량용 통신 부품을 수주했다. LG전자 인도 법인은 글로벌 완성차로부터 차량용 통신제어장치(TCU)를 수주했다고 밝혔다. 2028년부터 제품을 공급하는 게 목표다. 고객",
+   "id": "f988a2a90cc2b11e",
+   "title": "\"나이 속이면 돼요\" 비웃는 10대들…부모도 두 손 들었다",
+   "url": "https://www.hankyung.com/article/2026120989317",
+   "published_at": "2026-12-09T12:03:24+09:00",
+   "summary": "",
+   "tags": [],
+   "metrics": {},
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "한국경제 IT"
+  },
+  {
+   "id": "0cbf9417a33b1e27",
+   "title": "구글, 이미지 AI '나노바나나 3' 공개…정교한 편집도 지원",
+   "url": "https://www.etnews.com/20261209000203",
+   "published_at": "2026-12-09T11:33:13+09:00",
+   "summary": "구글이 이미지 생성 인공지능(AI) 모델을 고도화하며 AI 기반 콘텐츠 제작 시장 공략을 강화한다. 이미지 생성뿐 아니라 이미지 속 개별 요소를 자유롭게 수정하고 이용자 취향에 맞는 스타일을 구현하는 등 전문 창작 작업까지 지원한다. 구글은 8일(현지시간) 차세대 이미지 생성 AI 모델",
    "tags": [
-    "가전"
+    "AI"
    ],
    "metrics": {},
    "is_new": true,
@@ -51,39 +516,11 @@
    "source_name": "전자신문"
   },
   {
-   "id": "469b45af5fc8609e",
-   "title": "페이코 해킹에 AI 도구 '아르텍스' 사용 정황…IP서 관측",
-   "url": "https://www.yna.co.kr/view/AKR20261208132500017",
-   "published_at": "2026-12-08T15:31:14+09:00",
-   "summary": "(서울=연합뉴스) 오지은 기자 = 간편결제 서비스 NHN페이코에서 600만명이 넘는 개인정보가 유출된 가운데, 이번 사고의 발단이 된 NHN클라...",
-   "tags": [
-    "AI"
-   ],
-   "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "연합뉴스 산업"
-  },
-  {
-   "id": "43051c61edbeddcf",
-   "title": "가격 남용행위 규율 공정위 개선안에 \"AI시장 특성 반영해야\"",
-   "url": "https://www.yna.co.kr/view/AKR20261208133600003",
-   "published_at": "2026-12-08T15:30:13+09:00",
-   "summary": "(세종=연합뉴스) 김동호 기자 = 독과점 사업자가 가격을 부당하게 책정해 폭리를 취하는 일을 막겠다는 취지의 공정거래법 시행령 개정안에 우려의 ...",
-   "tags": [
-    "AI"
-   ],
-   "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "연합뉴스 산업"
-  },
-  {
-   "id": "438bb79089e50028",
-   "title": "가격·배송 다음은 'AI 영상'…쿠팡, 콘텐츠 경쟁 불붙인다",
-   "url": "https://www.etnews.com/20261208000322",
-   "published_at": "2026-12-08T15:30:00+09:00",
-   "summary": "쿠팡이 판매자 상품 정보와 이미지를 인공지능(AI)으로 영상화해 자동으로 고객에게 노출하는 실험에 나선다. 판매자의 촬영·편집 비용 부담을 낮추는 동시에 소비자의 상품 탐색부터 구매 결정까지 전 과정을 '영상 콘텐츠'로 연결하려는 전략이다. 8일 업계에 따르면 쿠팡은 최근 가전디지털·홈",
+   "id": "3eccf3ca67c7cb81",
+   "title": "[삼성전자, 모덱서스 인수] 110년 '열 관리 명가'…AI 데이터센터 냉각 강자 부상",
+   "url": "https://www.etnews.com/20261209000175",
+   "published_at": "2026-12-09T10:55:14+09:00",
+   "summary": "삼성전자가 인수하는 미국 모덱서스 솔루션스는 110년 역사를 보유한 열 관리 전문 기업이다. 자동차 열 관리 부품을 주력으로 성장한 이후 인공지능(AI) 시대를 맞아 데이터센터 냉각을 핵심 사업으로 육성, 외형을 빠르게 확대하고 있다. 모덱서스는 1916년 미국 위스콘신주 라신에서 설립",
    "tags": [
     "가전",
     "AI"
@@ -94,105 +531,10 @@
    "source_name": "전자신문"
   },
   {
-   "id": "51d01402a0a5d199",
-   "title": "\"발전 기대\" vs \"환경 우려\"…전남 곳곳 AI 데이터센터 갈등",
-   "url": "https://www.yna.co.kr/view/AKR20261208114600054",
-   "published_at": "2026-12-08T15:28:50+09:00",
-   "summary": "(전남광주=연합뉴스) 정회성 기자 = 인공지능(AI) 데이터센터 유치를 둘러싼 주민 간 찬반 논쟁이 전남 곳곳에서 확산하고 있다.",
-   "tags": [
-    "AI"
-   ],
-   "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "연합뉴스 산업"
-  },
-  {
-   "id": "0604240bd686d0c2",
-   "title": "무안공항 항공수요 2030년 265만명…5년전 전망보다 하향",
-   "url": "https://www.yna.co.kr/view/AKR20261208130900054",
-   "published_at": "2026-12-08T15:27:48+09:00",
-   "summary": "(전남광주=연합뉴스) 박철홍 기자 = 호남권 반도체 국가산업단지 조성과 광주공항 통합이전 추진에도 무안국제공항의 장래 항공수요 전망치가 5년 전...",
-   "tags": [
-    "반도체",
-    "신기술"
-   ],
-   "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "연합뉴스 산업"
-  },
-  {
-   "id": "569a164db750de8a",
-   "title": "하루가 멀다 하고 연일 터지는 해킹…AI로 공격 수법 고도화",
-   "url": "https://www.yna.co.kr/view/AKR20261208131200017",
-   "published_at": "2026-12-08T15:25:10+09:00",
-   "summary": "(서울=연합뉴스) 권하영 기자 = 간편결제 서비스 NHN페이코에서 대규모 개인정보 유출 사고가 발생한 가운데, 올해 들어 국민 일상과 밀접한 온...",
-   "tags": [
-    "AI"
-   ],
-   "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "연합뉴스 산업"
-  },
-  {
-   "id": "547fd13612d05f1b",
-   "title": "[코리아 인디게임 쇼케이스]교토·부산·쾰른서 이용자 만난 K인디게임, 스팀 '찜' 4만5400건 증가",
-   "url": "https://www.etnews.com/20261208000362",
-   "published_at": "2026-12-08T15:13:22+09:00",
-   "summary": "한국콘텐츠진흥원이 제작을 지원한 인디게임이 올해 일본 교토와 부산, 독일 쾰른에서 관람객 8000여명을 만났다. 세 전시회가 열린 기간 참가작의 스팀 찜 목록은 4만5400건 순증했다. 독일 게임스컴 닷새 동안 늘어난 찜만 4만642건으로 전체 증가분의 약 90%를 차지했다. 콘진원은 ",
-   "tags": [
-    "게임"
-   ],
-   "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "전자신문"
-  },
-  {
-   "id": "a716b096533a07fb",
-   "title": "\"700명 CISO·정보보호 담당자 수료\"...KISIA, 5개 권역 교육 성료",
-   "url": "https://zdnet.co.kr/view/?no=20261208145509",
-   "published_at": "2026-12-08T14:55:09+09:00",
-   "summary": "[지디넷코리아]한국정보보호산업협회(KISIA, 회장 김진수)는 지난 5월부터 9월까지 전국 5개 권역(대구·서울·광주·부산·대전)에서 진행한 '2026년 지역 전략기업 및 CISO 대상 순회 보안교육'을 성황리에 마무리했다고 8일 밝혔다.과학기술정보통신부와 한국인터넷진흥원(KISA)이 ",
-   "tags": [],
-   "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "지디넷코리아"
-  },
-  {
-   "id": "c4d56aa2dd3b3519",
-   "title": "NHN페이코 해킹에 606만명 정보 유출…간편결제 최대 규모",
-   "url": "https://zdnet.co.kr/view/?no=20261208144634",
-   "published_at": "2026-12-08T14:53:08+09:00",
-   "summary": "[지디넷코리아]간편결제 서비스 기업 NHN페이코가 해킹 사고로 약 606만명에 달하는 개인·가맹점 회원 개인정보가 유출됐다. 로그인 정보와 결제 비밀번호, 카드 정보 등은 유출되지 않은 것으로 파악됐다.NHN페이코는 외부인이 인프라 서비스에 비인가 접근하는 과정에서 이용자 개인정보가 외",
-   "tags": [],
-   "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "지디넷코리아"
-  },
-  {
-   "id": "1d5409eca79c8183",
-   "title": "\"1년만에 1천만불 더\"...안랩, 무역의날 '2천만 불 수출의 탑’ 수상",
-   "url": "https://zdnet.co.kr/view/?no=20261208144414",
-   "published_at": "2026-12-08T14:44:14+09:00",
-   "summary": "[지디넷코리아]AI-네이티브 보안 플랫폼 기업 안랩(대표 강석균)이 지난 4일 서울 삼성동 코엑스에서 열린 제63회 무역의 날 기념식에서 ‘2천만 불 수출의 탑’과 ‘특별탑’을 동시 수상했다.무역의 날 기념식은 산업통상부가 주최하고 한국무역협회가 주관한 행사다. 매년 해외 시장 개척과 ",
-   "tags": [
-    "AI"
-   ],
-   "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "지디넷코리아"
-  },
-  {
-   "id": "dc9023575034a1f2",
-   "title": "[단독] 롯데, 국내 첫 자율주행 트레일러 투입…韓·美 수출 물류 자동화",
-   "url": "https://www.hankyung.com/article/202612086654i",
-   "published_at": "2026-12-08T14:37:15+09:00",
+   "id": "106d5f4999a6e4e5",
+   "title": "\"55개국·463개 기업 한자리에\"…'컴업 2026' 역대 최대 규모 개막",
+   "url": "https://www.hankyung.com/article/202612098577i",
+   "published_at": "2026-12-09T10:08:57+09:00",
    "summary": "",
    "tags": [],
    "metrics": {},
@@ -201,24 +543,101 @@
    "source_name": "한국경제 IT"
   },
   {
-   "id": "cc2a5cea0488f280",
-   "title": "[박희범의 과학카페] 기관장도 울고, 간부들도 울고…",
-   "url": "https://zdnet.co.kr/view/?no=20261208143336",
-   "published_at": "2026-12-08T14:33:36+09:00",
-   "summary": "[지디넷코리아]정부출연연구기관장 퇴임식이 짠한 감동을 줘 화제다.한국기계연구원 본원 소강당에서 지난 7일 오후 진행된 류석현 원장 퇴임식 현장 얘기다. 이날은 기관장도 울컥하고, 경영진들도 목이 맸다. 간부회의서 우느라 전화를 못받은 실장도 있었다.소강당에 모인 인원은 대략 100여 명",
+   "id": "22b657a590040647",
+   "title": "박일수 마스오토 대표 \"자율주행 트레일러 상업 운송 시작…20조 시장 잡겠다”",
+   "url": "https://www.hankyung.com/article/202612086631i",
+   "published_at": "2026-12-09T09:30:03+09:00",
+   "summary": "",
    "tags": [],
    "metrics": {},
    "is_new": true,
    "streak_days": 1,
-   "source_name": "지디넷코리아"
+   "source_name": "한국경제 IT"
   },
   {
-   "id": "b7e2635570019428",
-   "title": "카카오 인적분할 또 밀렸다…재상장 심사 지연에 3월로",
-   "url": "https://www.etnews.com/20261208000315",
-   "published_at": "2026-12-08T14:29:54+09:00",
-   "summary": "카카오가 '카카오AI'와 '카카오X'로 나누는 인적분할 기일을 내년 3월 1일로 미뤘다. 지난달 분할 기일을 내년 1월 1일에서 2월 1일로 바꾼 데 이어 두 번째 연기다. 카카오AI의 재상장 예비심사에 시간이 걸리면서 분할 일정도 지연되고 있다. 카카오는 8일 정정 공시를 통해 인적분",
+   "id": "a460e3f5f770e095",
+   "title": "갤럭스 석차옥 대표의 서울대 연구팀, 국제 AI 약물·표적 결합 예측 1위",
+   "url": "https://www.hankyung.com/article/202612098309i",
+   "published_at": "2026-12-09T09:23:31+09:00",
+   "summary": "",
    "tags": [
+    "AI"
+   ],
+   "metrics": {},
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "한국경제 IT"
+  },
+  {
+   "id": "7ad72f9b24283549",
+   "title": "\"연애하면 10만원 줍니다\"…직장인들 '이색 소개팅' 뭐길래",
+   "url": "https://www.hankyung.com/article/202612098236g",
+   "published_at": "2026-12-09T09:15:30+09:00",
+   "summary": "",
+   "tags": [],
+   "metrics": {},
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "한국경제 IT"
+  },
+  {
+   "id": "d743cd6d232528da",
+   "title": "LG 전직 부사장, 오픈AI 이끈다…정기현 신임 한국대표 선임",
+   "url": "https://www.hankyung.com/article/202612098214g",
+   "published_at": "2026-12-09T08:56:56+09:00",
+   "summary": "",
+   "tags": [
+    "AI"
+   ],
+   "metrics": {},
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "한국경제 IT"
+  },
+  {
+   "id": "1924b1983f32d694",
+   "title": "휴온스, 가족친화인증 최고등급 선정 ... 12년 연속 가족친화기업 자격 유지",
+   "url": "https://www.hankyung.com/article/202612098221i",
+   "published_at": "2026-12-09T08:55:05+09:00",
+   "summary": "",
+   "tags": [],
+   "metrics": {},
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "한국경제 IT"
+  },
+  {
+   "id": "34c20285f2d819e5",
+   "title": "유바이오로직스, 덴마크 SSI 차세대 결핵 백신 제조 파트너 됐다",
+   "url": "https://www.hankyung.com/article/202612098087i",
+   "published_at": "2026-12-09T08:19:32+09:00",
+   "summary": "",
+   "tags": [],
+   "metrics": {},
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "한국경제 IT"
+  },
+  {
+   "id": "26b4088445703c2f",
+   "title": "대웅제약 보톡스 나보타, 요르단·레바논과 독점 유통 계약",
+   "url": "https://www.hankyung.com/article/202612098073i",
+   "published_at": "2026-12-09T08:15:27+09:00",
+   "summary": "",
+   "tags": [],
+   "metrics": {},
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "한국경제 IT"
+  },
+  {
+   "id": "1d861fed15511c5e",
+   "title": "[2보]삼성전자, 美 모덱서스 인수…19조원 빅딜",
+   "url": "https://www.etnews.com/20261209000027",
+   "published_at": "2026-12-09T08:12:04+09:00",
+   "summary": "삼성전자가 AI데이터센터 냉각 선도기업이자 상업용 냉난방 공조(HVAC) 전문기업인 미국 '모덱서스 솔루션스'(Modexus Solutions, 이하 모덱서스)를 인수한다. 삼성전자는 9일 임시 이사회를 열어 뉴욕증권거래소 상장사인 모덱서스 지분 100%를 145억 달러에 인수하는 계약",
+   "tags": [
+    "가전",
     "AI"
    ],
    "metrics": {},
@@ -227,442 +646,127 @@
    "source_name": "전자신문"
   },
   {
-   "id": "a26a55967e2e0ecd",
-   "title": "박용진 규제합리화위 부위원장 \"K게임 경쟁 상대, 정부 규제 아닌 글로벌 기업이어야\"",
-   "url": "https://zdnet.co.kr/view/?no=20261208142705",
-   "published_at": "2026-12-08T14:29:01+09:00",
-   "summary": "[지디넷코리아]대통령 소속 규제합리화위원회 박용진 부위원장이 국내 게임산업의 글로벌 경쟁력 강화를 위해 불합리한 규제를 개선하고 산업 변화에 맞춰 정부의 제도와 인식도 바뀌어야 한다고 강조했다.박 부위원장은 8일 규제합리화위원회가 주최하고 한국게임산업협회가 주관한 ‘게임업계 규제 합리화",
-   "tags": [
-    "게임"
-   ],
-   "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "지디넷코리아"
-  },
-  {
-   "id": "82578e38baecdef6",
-   "title": "임상 3상 두 번 고배에도…코오롱티슈진 \"계속 도전할 것\" [영상]",
-   "url": "https://www.hankyung.com/article/202612086285g",
-   "published_at": "2026-12-08T14:25:20+09:00",
-   "summary": "",
+   "id": "797e3e7eedfd89cd",
+   "title": "Skydance’s co-CEO thinks it could be as big as YouTube",
+   "url": "https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube",
+   "published_at": "2026-12-09T07:37:20+09:00",
+   "summary": "Skydance co-CEO Ynon Kreiz says he believes the newly merged company will be able to keep up with YouTube's viewership. During the UBS Global Media and Communic",
    "tags": [],
    "metrics": {},
    "is_new": true,
    "streak_days": 1,
-   "source_name": "한국경제 IT"
+   "source_name": "The Verge"
   },
   {
-   "id": "630b35f8c38b2218",
-   "title": "베이글코드, 대학생 대상 채용 연계형 AI 게임잼 개최",
-   "url": "https://zdnet.co.kr/view/?no=20261208142402",
-   "published_at": "2026-12-08T14:25:02+09:00",
-   "summary": "[지디넷코리아]베이글코드가 인공지능(AI) 활용 능력과 게임 기획력을 갖춘 인재 발굴에 나선다. 대학생에게 AI 기반 게임 제작부터 실제 이용자 데이터를 활용한 게임성 검증까지 경험할 수 있는 기회를 제공한다.베이글코드(공동대표 김준영·윤일환)는 대학생 대상 채용 연계형 AI 게임잼 '",
-   "tags": [
-    "AI",
-    "게임"
-   ],
-   "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "지디넷코리아"
-  },
-  {
-   "id": "6bd65a6ceab5c65f",
-   "title": "'넷플릭스보다 좋다고?'…요즘 20대가 푹 빠진 '이 서비스'",
-   "url": "https://www.hankyung.com/article/202612086208g",
-   "published_at": "2026-12-08T14:20:52+09:00",
+   "id": "1fec63420b99d972",
+   "title": "\"외국어 몰라도 대화 술술\"…삼성·구글 합작 AI 안경 써보니",
+   "url": "https://www.hankyung.com/article/202612087223i",
+   "published_at": "2026-12-09T07:01:01+09:00",
    "summary": "",
-   "tags": [],
-   "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "한국경제 IT"
-  },
-  {
-   "id": "364f6a4b5bbea9de",
-   "title": "응급환자 이송부터 도로 결빙 감지까지…AI로 국민 안전 지킨다",
-   "url": "https://zdnet.co.kr/view/?no=20261208141325",
-   "published_at": "2026-12-08T14:13:46+09:00",
-   "summary": "[지디넷코리아]정부가 인공지능(AI)과 사물인터넷(IoT) 등 첨단 정보기술을 활용해 지역 안전 현안 해결에 나선다.행정안전부는 오는 10일 서울 프레지던트호텔에서 '2026년 첨단 공공서비스 성과공유회'를 개최한다고 8일 밝혔다.첨단 정보기술 활용 공공서비스 촉진사업은 AI와 데이터,",
    "tags": [
     "AI"
    ],
    "metrics": {},
    "is_new": true,
    "streak_days": 1,
-   "source_name": "지디넷코리아"
+   "source_name": "한국경제 IT"
   },
   {
-   "id": "d6ba42d218f57009",
-   "title": "[K-제조 셧다운(상)] \"IT-OT 조직, 서로가 서로를 모른다\"",
-   "url": "https://zdnet.co.kr/view/?no=20261208123910",
-   "published_at": "2026-12-08T14:11:59+09:00",
-   "summary": "[지디넷코리아]제조 공장이 사이버 공격으로 멈추는 사건이 국내외에서 잇따르고 있다. 공격받은 뒤 재가동까지 짧게는 하루, 길게는 한 달 넘게 걸렸다. 복구가 길어질수록 손실이 누적되고 협력사와 고객사로 피해가 번진다. 지디넷코리아는 LG에너지솔루션의 국내외 공장 가동 중단을 계기로 공장",
+   "id": "e94cbfe696748877",
+   "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+   "published_at": "2026-12-09T06:31:00+09:00",
+   "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic",
    "tags": [],
    "metrics": {},
    "is_new": true,
    "streak_days": 1,
-   "source_name": "지디넷코리아"
+   "source_name": "The Verge"
   },
   {
-   "id": "9013ba4bfda10c2b",
-   "title": "갤럭시A58, 이렇게 나온다...\"키 아일랜드 디자인 사라져\"",
-   "url": "https://zdnet.co.kr/view/?no=20261208135052",
-   "published_at": "2026-12-08T14:10:31+09:00",
-   "summary": "[지디넷코리아]삼성전자의 차세대 중급형 스마트폰 ‘갤럭시A58’ 렌더링 이미지가 공개됐다.IT매체 디지털트렌드 등 외신은 7일(현지시간) IT 팁스터 온리크스가 스마트폰 체커(Smartphone Checker)와 협력해 갤럭시A58의 렌더링 이미지를 공개했다고 보도했다.공개된 렌더링에 ",
+   "id": "0ddbb4ba87da3704",
+   "title": "Apple’s robot HomeView may launch next year",
+   "url": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
+   "published_at": "2026-12-09T06:25:51+09:00",
+   "summary": "Apple launched its HomeView smart display earlier this year, and it's looking to release a robotic version in 2027, Bloomberg reports. The rumored robot version",
+   "tags": [],
+   "metrics": {},
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "The Verge"
+  },
+  {
+   "id": "2eb6d65963108b4f",
+   "title": "\"놀러 갔다가 녹초 됐어요\"…인기 폭발한 축제에 쏟아진 불만 [트렌드시그널]",
+   "url": "https://www.hankyung.com/article/202612087029g",
+   "published_at": "2026-12-09T06:00:17+09:00",
+   "summary": "",
+   "tags": [],
+   "metrics": {},
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "한국경제 IT"
+  },
+  {
+   "id": "be4c144508ab5b09",
+   "title": "Brand-new PS5 games can ship on disc in 2028",
+   "url": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline",
+   "published_at": "2026-12-09T05:34:50+09:00",
+   "summary": "Sony announced in July that it would stop producing PlayStation discs for new games starting in January 2028, and it has informed publishers that they have to s",
+   "tags": [],
+   "metrics": {},
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "The Verge"
+  },
+  {
+   "id": "f496d4dac3340456",
+   "title": "With battery, MagSafe and kickstand, Mophie’s Juice Pack Extreme is the do-it-all iPhone case",
+   "url": "https://www.theverge.com/gadgets/1052267/with-battery-magsafe-and-kickstand-mophies-juice-pack-extreme-is-the-do-it-all-iphone-case",
+   "published_at": "2026-12-09T05:31:25+09:00",
+   "summary": "When Mophie's famous Juice Pack returned in 2024, it had barely changed - still a boring black bumper with a big battery bump to extend your iPhone's day. Now, ",
    "tags": [
-    "휴대폰",
+    "휴대폰"
+   ],
+   "metrics": {},
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "The Verge"
+  },
+  {
+   "id": "a2c35f269a2ed2ac",
+   "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+   "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+   "published_at": "2026-12-09T04:40:46+09:00",
+   "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by",
+   "tags": [
+    "AI"
+   ],
+   "metrics": {},
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "The Verge"
+  },
+  {
+   "id": "6f4cdc2f50538247",
+   "title": "Vampire Survivors is joining Netflix’s TV games lineup",
+   "url": "https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game",
+   "published_at": "2026-12-09T04:23:46+09:00",
+   "summary": "Netflix is adding Vampire Survivors to its growing lineup of games that you can stream from the cloud and play on your TV (and other devices) by using your phon",
+   "tags": [
     "가전"
    ],
    "metrics": {},
    "is_new": true,
    "streak_days": 1,
-   "source_name": "지디넷코리아"
+   "source_name": "The Verge"
   },
   {
-   "id": "1aeba613b288c786",
-   "title": "베리실리콘, AIVP9000으로 AI 영상 처리 고도화 실현하며 지능형 화질 개선으로 화질의 한계 재정의",
-   "url": "https://zdnet.co.kr/view/?no=20261208141002",
-   "published_at": "2026-12-08T14:10:02+09:00",
-   "summary": "[지디넷코리아]AI 기반 노이즈 저감, 디테일 복원 및 HDR 개선으로 더 선명하고 자연스러운 시각 경험 구현 상하이, 2026년 12월 8일 /PRNewswire/ -- 베리실리콘(VeriSilicon, 688521.SH)이 첨단 AI 기반 화질 개선 기술로 이미지와 영상 품질을 높이",
-   "tags": [
-    "AI"
-   ],
-   "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "지디넷코리아"
-  },
-  {
-   "id": "b16b10af577a8983",
-   "title": "AI 해킹 위협 커진다…행안부, 지방정부 정보보호 역량 강화",
-   "url": "https://zdnet.co.kr/view/?no=20261208135124",
-   "published_at": "2026-12-08T14:06:42+09:00",
-   "summary": "[지디넷코리아]정부가 인공지능(AI)을 활용한 해킹 등 고도화되는 사이버 위협에 대응하기 위해 지방정부와 정보보호 협력을 강화한다.잠재적인 보안 위협을 사전에 점검하는 예방 중심 정보보호 활동을 강화하고 관련 예산 투자 확대도 추진할 방침이다.행정안전부는 오는 10일 정부세종청사에서 '",
-   "tags": [
-    "AI"
-   ],
-   "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "지디넷코리아"
-  },
-  {
-   "id": "52e2c1d5afc85bf8",
-   "title": "로옴, AI 서버 광 트랜시버용 초소형 실리콘 캐패시터 개발",
-   "url": "https://zdnet.co.kr/view/?no=20261208111006",
-   "published_at": "2026-12-08T14:06:20+09:00",
-   "summary": "[지디넷코리아]반도체 기업 로옴(ROHM)이 인공지능(AI) 서버 등 고속 데이터 처리에 쓰이는 광 트랜시버의 전원 노이즈를 줄여주는 초소형 실리콘 캐패시터(Si-Cap)를 개발했다.로옴 주식회사는 광전자 융합 기술 발전에 맞춰 고속 광 트랜시버의 전원 라인 디커플링(전압 변동 및 노이",
-   "tags": [
-    "반도체",
-    "AI",
-    "신기술"
-   ],
-   "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "지디넷코리아"
-  },
-  {
-   "id": "dd77b407017884ab",
-   "title": "[보안리더] 김정삼 광장 고문 \"지금은 해킹 대지진...채찍보다 구조와 지원을\"",
-   "url": "https://zdnet.co.kr/view/?no=20261207114846",
-   "published_at": "2026-12-08T14:00:51+09:00",
-   "summary": "[지디넷코리아]\"모든 산업을 대상으로 인공지능(AI) 활용 해킹이 무차별적으로 벌어지는 지금은 그야말로 '해킹 대지진'입니다. 현 상황에서 정부는 채찍을 들기보다 긴급 구조와 지원에 나서야 합니다.\"김정삼 법무법인 광장 해킹사고대응팀 고문은 AI가 키운 해킹 위협을 'AI발 해킹 대지진",
-   "tags": [
-    "AI"
-   ],
-   "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "지디넷코리아"
-  },
-  {
-   "id": "c207602e4837348c",
-   "title": "인텔리안테크, ‘6G 비전 페스트 2026’서 저궤도 위성통신 장비 전시",
-   "url": "https://zdnet.co.kr/view/?no=20261208135641",
-   "published_at": "2026-12-08T13:56:41+09:00",
-   "summary": "[지디넷코리아]인텔리안테크놀로지스가 위성과 지상망을 잇는 게이트웨이 안테나부터 항공기·무인기용 단말까지 저궤도 위성통신 장비를 선보인다. 해상·항공·기업·방산용 단말을 공급해 온 인텔리안테크는 위성통신 인프라 전반으로 사업 범위를 넓히고 있다.인텔리안테크는 9일부터 11일까지 인천 송도",
-   "tags": [],
-   "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "지디넷코리아"
-  },
-  {
-   "id": "11c75b47d05fc1e8",
-   "title": "최대 6000m 잠수하는 中 수중로봇…\"1000번째 잠수 성공\"",
-   "url": "https://zdnet.co.kr/view/?no=20261208105236",
-   "published_at": "2026-12-08T13:50:07+09:00",
-   "summary": "[지디넷코리아]중국이 자체 개발한 원격조종 수중로봇(ROV) 하이마(Haima)가 1000번째 잠수에 성공하며 중국 심해 탐사 역사에 새로운 이정표를 세웠다.과학기술매체 인터레스팅엔지니어링은 중국 지질조사국을 인용해 하이마의 1000번째 잠수가 최근 남중국해에서 이뤄졌다고 최근 보도했다",
-   "tags": [
-    "신기술"
-   ],
-   "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "지디넷코리아"
-  },
-  {
-   "id": "228e178716f67331",
-   "title": "K-OSSC, EU 사이버복원력법 한국어 실무 가이드 발간",
-   "url": "https://zdnet.co.kr/view/?no=20261204115427",
-   "published_at": "2026-12-08T13:49:36+09:00",
-   "summary": "[지디넷코리아]한국오픈소스보안커뮤니티(K-OSSC)가 유럽연합(EU) 사이버 복원력법(CRA)의 한국어 실무 가이드를 발간하고 주한EU대표부에 이를 전달했다.K-OSSC는 4일 서울 중구 서울스퀘어를 방문해 EU대표부에 CRA 실무 가이드 인쇄본을 전했다.CRA는 EU 시장에 출시하는 ",
-   "tags": [],
-   "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "지디넷코리아"
-  },
-  {
-   "id": "105634707b6e36c9",
-   "title": "KT, 엔비디아와 AI 기반 6G 핵심 기술 공동 개발",
-   "url": "https://zdnet.co.kr/view/?no=20261208103503",
-   "published_at": "2026-12-08T13:44:03+09:00",
-   "summary": "[지디넷코리아]KT가 엔비디아와 협력해 마이크로 AI 엣지와 시맨틱 통신, AI-RAN 등 피지컬 AI 시대를 뒷받침할 6G 핵심 기술 개발에 나선다.KT는 엔비디아와 협력해 피지컬AI 시대에 대비한 차세대 6G 핵심 기술을 개발한다고 8일 밝혔다.양사는 기존 통신 인프라에 GPU 기반",
-   "tags": [
-    "반도체",
-    "AI"
-   ],
-   "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "지디넷코리아"
-  },
-  {
-   "id": "f124344f9e2f0bd5",
-   "title": "KX넥스지, PQC 기반 저궤도위성 통신 보안기술 개발 본격화",
-   "url": "https://zdnet.co.kr/view/?no=20261208134335",
-   "published_at": "2026-12-08T13:43:35+09:00",
-   "summary": "[지디넷코리아]AI·양자 보안 플랫폼 기업 KX넥스지(대표 고태진)는 양자내성암호(PQC) 기반 저궤도위성 통신 보안기술 개발과 공공 위성통신망 사업 참여를 통해 차세대 위성통신 보안 분야로 사업 영역을 확대한다고 7일 밝혔다.회사는 PQC VPN 신기술로 국내 최초 KISA 신속확인 ",
-   "tags": [
-    "AI"
-   ],
-   "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "지디넷코리아"
-  },
-  {
-   "id": "76ed91de9d8934e0",
-   "title": "LGU+, 강남 '틈'서 영 프레임즈 전시 진행",
-   "url": "https://zdnet.co.kr/view/?no=20261208100528",
-   "published_at": "2026-12-08T13:41:59+09:00",
-   "summary": "[지디넷코리아]LG유플러스가 서울 강남 문화예술 복합 공간 U+일상비일상의틈(이하 틈)에서 AI 기술과 다양한 예술 장르를 결합한 청년 아티스트 기획전을 선보인다.LG유플러스는 틈에서 청년 아티스트 작품을 소개하는 두 번째 기획전 영 프레임즈(YOUNG FRAMES)를 진행한다고 8일 ",
-   "tags": [
-    "AI"
-   ],
-   "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "지디넷코리아"
-  },
-  {
-   "id": "7b89b5af4162d5b3",
-   "title": "SKT, 2026 한국의경영대상 CX 부문 대상",
-   "url": "https://zdnet.co.kr/view/?no=20261208102034",
-   "published_at": "2026-12-08T13:41:50+09:00",
-   "summary": "[지디넷코리아]SK텔레콤이 현장 중심 가입자 소통과 서비스 혁신을 앞세워 2026 한국의경영대상 고객경험(CX)부문 대상을 차지했다.SK텔레콤은 한국능률협회컨설팅 주관 2026 한국의경영대상 매니지먼트 영역 CX 부문에서 대상을 받았다고 8일 밝혔다.한국의경영대상은 경영진 리더십과 혁신",
-   "tags": [],
-   "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "지디넷코리아"
-  },
-  {
-   "id": "33ca16f47094b5b3",
-   "title": "포티넷 \"양자내성암호 도입 서둘러야\"…8단계 전환 로드맵 제시",
-   "url": "https://zdnet.co.kr/view/?no=20261208132630",
-   "published_at": "2026-12-08T13:26:30+09:00",
-   "summary": "[지디넷코리아]글로벌 네트워크 보안 융합 솔루션 기업 포티넷(한국지사장 김종덕)이 공식 블로그를 통해 기업이 양자내성암호(PQC) 전환을 서둘러야 한다고 밝혔다. 이번 글은 칼 윈저(Carl Windsor) 포티넷 최고정보보호책임자(CISO)가 작성했다.앞서 미국 국가안보국(NSA)은 ",
-   "tags": [],
-   "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "지디넷코리아"
-  },
-  {
-   "id": "554f677f96ed00cf",
-   "title": "본인전송요구권 민간 전 분야 확대",
-   "url": "https://zdnet.co.kr/view/?no=20261208130229",
-   "published_at": "2026-12-08T13:09:55+09:00",
-   "summary": "[지디넷코리아]개인정보보호위원회가 기업과 기관에 흩어진 개인정보를 내가 원하는 곳으로 전송해 쓰는 본인전송요구권을 보건의료, 통신, 에너지 분야에서 민간 전 분야로 넓혔다. 법령이 정한 기준에 해당하는 정보전송자는 정보주체가 요청하면 개인정보를 전송해야 한다.개보위는 이 같은 내용의 본",
-   "tags": [],
-   "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "지디넷코리아"
-  },
-  {
-   "id": "31d30afe3bc1ef4a",
-   "title": "中, 지구 준위성서 소행성 샘플 채취…美·日 이어 3번째 [우주로 간다]",
-   "url": "https://zdnet.co.kr/view/?no=20261208095902",
-   "published_at": "2026-12-08T13:07:34+09:00",
-   "summary": "[지디넷코리아]중국의 소행성 탐사선 '톈원 2호'가 지구 준위성인 카모알레와에서 소행성 샘플을 채취했다. 중국은 이번 임무를 통해 일본과 미국에 이어 우주에서 직접 소행성 물질을 채취한 세 번째 국가가 됐다.7일(이하 현지시간) 우주과학매체 스페이스닷컴 등 외신에 따르면, 톈원 2호는 ",
-   "tags": [],
-   "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "지디넷코리아"
-  },
-  {
-   "id": "0298e00758d38d32",
-   "title": "소프트프릭, AI 모델 프라이버시 진단 특허 5건 등록",
-   "url": "https://zdnet.co.kr/view/?no=20261208130729",
-   "published_at": "2026-12-08T13:07:29+09:00",
-   "summary": "[지디넷코리아]API 거버넌스 전문기업 소프트프릭(대표 김동철)은 인공지능(AI) 모델 응답을 분석해 학습 데이터와 민감정보의 노출 위험을 진단하는 기술로 특허 5건을 등록했다고 7일 밝혔다. 회사는 자체 AI 보안 연구 성과와 기존 API 관리·보안 기술을 결합해 AI 게이트웨이와 M",
-   "tags": [
-    "AI"
-   ],
-   "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "지디넷코리아"
-  },
-  {
-   "id": "861aaa00fa143109",
-   "title": "공급망 참여사 71%, 파트너사 보안 요건 못 맞췄다",
-   "url": "https://zdnet.co.kr/view/?no=20261208130006",
-   "published_at": "2026-12-08T13:05:39+09:00",
-   "summary": "[지디넷코리아]사이버 보안 업체 카스퍼스키가 24개국 중소중견기업을 조사한 결과, 공급망 참여 기업의 71%가 파트너사의 IT 보안 요건을 모두 충족하지 못한 것으로 나타났다.카스퍼스키는 이 같은 내용의 '계약관련 보안요구사항 충족 현황 조사' 결과를 7일 공개했다.조사 대상은 직원 수",
-   "tags": [],
-   "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "지디넷코리아"
-  },
-  {
-   "id": "46214d1daf9879ad",
-   "title": "KT, 엔비디아와 '6G 동맹'…통신국사에 GPU 넣는다",
-   "url": "https://www.hankyung.com/article/202612086022g",
-   "published_at": "2026-12-08T13:00:12+09:00",
-   "summary": "",
-   "tags": [
-    "반도체"
-   ],
-   "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "한국경제 IT"
-  },
-  {
-   "id": "bcb085d7511b8549",
-   "title": "[COVER STORY⑥ COMPANY]HLB바이오스텝, 대체시험 포함하는 임상 설계 가능 “내년 서비스 시작해 점차 확대”",
-   "url": "https://www.hankyung.com/article/202611308666i",
-   "published_at": "2026-12-08T12:32:18+09:00",
-   "summary": "",
-   "tags": [],
-   "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "한국경제 IT"
-  },
-  {
-   "id": "5df580522f37665b",
-   "title": "\"최애 아이돌 보러 뉴욕 한복판으로\"…디어유의 승부수",
-   "url": "https://www.hankyung.com/article/202612086381i",
-   "published_at": "2026-12-08T11:55:29+09:00",
-   "summary": "",
-   "tags": [],
-   "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "한국경제 IT"
-  },
-  {
-   "id": "72f7084357a9f875",
-   "title": "코오롱티슈진, '이레사'처럼 부활할까…바이오마커서 돌파구 발견",
-   "url": "https://www.hankyung.com/article/202612086216i",
-   "published_at": "2026-12-08T11:18:21+09:00",
-   "summary": "",
-   "tags": [],
-   "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "한국경제 IT"
-  },
-  {
-   "id": "6be91aa976e3bcbb",
-   "title": "\"저 활어예요, 싱싱해요\"…개발자들 울리는 '섬뜩한 영상'",
-   "url": "https://www.hankyung.com/article/202612075139g",
-   "published_at": "2026-12-08T11:07:30+09:00",
-   "summary": "",
-   "tags": [],
-   "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "한국경제 IT"
-  },
-  {
-   "id": "ace1c30b3997e54d",
-   "title": "\"딸, 이것 좀 해줘\" 엄마 심부름도 끝?…'AI 신세계' 열린다",
-   "url": "https://www.hankyung.com/article/202612086141g",
-   "published_at": "2026-12-08T10:52:06+09:00",
-   "summary": "",
-   "tags": [
-    "AI"
-   ],
-   "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "한국경제 IT"
-  },
-  {
-   "id": "92d2149c39676ca7",
-   "title": "254조 호주 의료시장 뚫었다…씨어스 심전도 패치 허가",
-   "url": "https://www.hankyung.com/article/202612086025i",
-   "published_at": "2026-12-08T10:31:46+09:00",
-   "summary": "",
-   "tags": [],
-   "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "한국경제 IT"
-  },
-  {
-   "id": "7091e931ad3ba375",
-   "title": "하이닉스보다 여기가 더 좋다고?…'꿈의 직장' 1위 뒤집혔다",
-   "url": "https://www.hankyung.com/article/202612086093g",
-   "published_at": "2026-12-08T10:28:21+09:00",
-   "summary": "",
-   "tags": [],
-   "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "한국경제 IT"
-  },
-  {
-   "id": "875ad1fae78d7bae",
-   "title": "\"오름테라퓨틱, 저용량에도 DAC 항암 효과 확인…내년 초기 임상 성과 관건\"",
-   "url": "https://www.hankyung.com/article/202612074534i",
-   "published_at": "2026-12-08T10:00:02+09:00",
-   "summary": "",
-   "tags": [],
-   "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "한국경제 IT"
-  },
-  {
-   "id": "0be3916751ef9dac",
-   "title": "쏘카, 중고차 최고가 매입 서비스 출시…“대금은 구독료로”",
-   "url": "https://www.hankyung.com/article/202612085846i",
-   "published_at": "2026-12-08T09:44:35+09:00",
-   "summary": "",
-   "tags": [],
-   "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "한국경제 IT"
-  },
-  {
-   "id": "2051be29fdeb0b65",
-   "title": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
-   "url": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox",
-   "published_at": "2026-12-08T09:40:03+09:00",
-   "summary": "The Lego Smart Brick might not be the true technological marvel that The Lego Group's rolling out this year. The company's beginning to produce new Lego bricks ",
+   "id": "21e46bc44c898a27",
+   "title": "A data center trade group set new standards for companies",
+   "url": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
+   "published_at": "2026-12-09T03:46:52+09:00",
+   "summary": "The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury d",
    "tags": [],
    "metrics": {},
    "is_new": true,
@@ -670,119 +774,25 @@
    "source_name": "The Verge"
   },
   {
-   "id": "ce9d259059fe2719",
-   "title": "[핫 컴퍼니]HLB파나진, 20여 년 축적한 PNA 기술…신약으로 확장 “AOC 개발 본격화”",
-   "url": "https://www.hankyung.com/article/202611308802i",
-   "published_at": "2026-12-08T09:26:09+09:00",
-   "summary": "",
-   "tags": [],
-   "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "한국경제 IT"
-  },
-  {
-   "id": "a60d8c83d43bf275",
-   "title": "[COVER STORY④ MARKET]오가노이드가 만드는 신약개발의 혁신, 표준화와 신뢰도 제고에 미래 달렸다",
-   "url": "https://www.hankyung.com/article/202611308510i",
-   "published_at": "2026-12-08T09:21:16+09:00",
-   "summary": "",
-   "tags": [],
-   "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "한국경제 IT"
-  },
-  {
-   "id": "10792c9ae6a8b278",
-   "title": "프레스티지바이오파마, 캐나다 JAMP와 허셉틴 바이오시밀러 판매 계약",
-   "url": "https://www.hankyung.com/article/202612085654i",
-   "published_at": "2026-12-08T08:59:54+09:00",
-   "summary": "",
-   "tags": [],
-   "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "한국경제 IT"
-  },
-  {
-   "id": "7d75e0d7e69a0b0f",
-   "title": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
-   "url": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike",
-   "published_at": "2026-12-08T08:51:17+09:00",
-   "summary": "Were you excited by the possibility of getting today's best handheld gaming processor for $1,300 from Acer, instead of the $1,800 you'd pay for an Intel G3 Extr",
-   "tags": [],
+   "id": "4904b6c2b0b1d710",
+   "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+   "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+   "published_at": "2026-12-09T03:21:20+09:00",
+   "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the A",
+   "tags": [
+    "AI"
+   ],
    "metrics": {},
    "is_new": true,
    "streak_days": 1,
    "source_name": "The Verge"
   },
   {
-   "id": "e1d26d50f082c045",
-   "title": "온코닉테라퓨틱스, 국제학회서 악액질 신약 비임상 연구 발표",
-   "url": "https://www.hankyung.com/article/202612085611i",
-   "published_at": "2026-12-08T08:48:46+09:00",
-   "summary": "",
-   "tags": [],
-   "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "한국경제 IT"
-  },
-  {
-   "id": "615c88c041f5d6ee",
-   "title": "Here are the first photos from NASA’s new Roman Space Telescope",
-   "url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
-   "published_at": "2026-12-08T08:46:01+09:00",
-   "summary": "NASA released the first seven images from the Nancy Grace Roman Space Telescope that launched in August to study exoplanets, dark matter, and dark energy. They ",
-   "tags": [],
-   "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "The Verge"
-  },
-  {
-   "id": "6310ff04b9522d7e",
-   "title": "지놈앤컴퍼니, JP모건 헬스케어 콘퍼런스서 기술이전 논의",
-   "url": "https://www.hankyung.com/article/202612085577i",
-   "published_at": "2026-12-08T08:39:58+09:00",
-   "summary": "",
-   "tags": [],
-   "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "한국경제 IT"
-  },
-  {
-   "id": "ac94e4ff2f9e1e16",
-   "title": "오가노이드사이언스, 침샘 재생치료제 기술 국가첨단전략기술 판정",
-   "url": "https://www.hankyung.com/article/202612085558i",
-   "published_at": "2026-12-08T08:32:15+09:00",
-   "summary": "",
-   "tags": [],
-   "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "한국경제 IT"
-  },
-  {
-   "id": "12efec6623ffe79d",
-   "title": "에이비엘바이오, 이중항체 ABL103 비임상 결과 국제학술지 게재",
-   "url": "https://www.hankyung.com/article/202612085553i",
-   "published_at": "2026-12-08T08:29:48+09:00",
-   "summary": "",
-   "tags": [],
-   "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "한국경제 IT"
-  },
-  {
-   "id": "2882dcf775b541e4",
-   "title": "The Verge’s 2026 fitness and wellness gift guide",
-   "url": "https://www.theverge.com/gadgets/1021241/best-fitness-wellness-gifts-2026",
-   "published_at": "2026-12-08T07:04:32+09:00",
-   "summary": "We could all use a hand when it comes to being more mindful about our health and fitness. The holidays provide plenty of reasons to focus on wellness in body an",
+   "id": "cb2805b3c93e4c1d",
+   "title": "Xbox brings GTA VI to Samsung’s smart TVs, no console required",
+   "url": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs",
+   "published_at": "2026-12-09T03:14:38+09:00",
+   "summary": "Microsoft is expanding access to Grand Theft Auto VI on Xbox Cloud Gaming today to Samsung smart TVs. Millions of Samsung smart TVs will now be able to stream G",
    "tags": [],
    "metrics": {},
    "is_new": true,
@@ -793,11 +803,9 @@
  "status": {
   "ok": true,
   "count": 60,
-  "warn": [
-   "링크 확인 실패 1/3"
-  ],
+  "warn": [],
   "error": null,
-  "level": "warn",
+  "level": "ok",
   "block": []
  }
 }
