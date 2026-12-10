@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-09T14:55:44+09:00",
- "date": "2026-12-09",
+ "built_at": "2026-12-10T18:47:19+09:00",
+ "date": "2026-12-10",
  "site": {
   "title": "모닝브리프",
   "locations": [
@@ -55,7 +55,7 @@
    "count": 7,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-09T14:55:14+09:00",
+   "fetched_at": "2026-12-10T18:46:39+09:00",
    "repeat_ratio": 0.857
   },
   "fx": {
@@ -63,7 +63,7 @@
    "count": 3,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-09T14:55:14+09:00",
+   "fetched_at": "2026-12-10T18:46:40+09:00",
    "repeat_ratio": 1.0
   },
   "news": {
@@ -71,7 +71,7 @@
    "count": 135,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-09T14:55:24+09:00",
+   "fetched_at": "2026-12-10T18:46:50+09:00",
    "repeat_ratio": 0.0
   },
   "markets": {
@@ -79,7 +79,7 @@
    "count": 5,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-09T14:55:24+09:00",
+   "fetched_at": "2026-12-10T18:46:51+09:00",
    "repeat_ratio": 1.0
   },
   "crypto": {
@@ -87,43 +87,43 @@
    "count": 10,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-09T14:55:26+09:00",
+   "fetched_at": "2026-12-10T18:46:53+09:00",
    "repeat_ratio": 1.0
   },
   "realestate": {
    "level": "warn",
-   "count": 20,
+   "count": 15,
    "warn": [
     "LH·온비드 공공데이터 API: 키 없음(DATA_GO_KR_KEY) — 뉴스·바로가기만"
    ],
    "block": [],
-   "fetched_at": "2026-12-09T14:55:30+09:00",
-   "repeat_ratio": 0.15
+   "fetched_at": "2026-12-10T18:46:57+09:00",
+   "repeat_ratio": 0.2
   },
   "it": {
    "level": "ok",
    "count": 60,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-09T14:55:33+09:00",
+   "fetched_at": "2026-12-10T18:47:00+09:00",
    "repeat_ratio": 0.0
   },
   "auto": {
    "level": "warn",
    "count": 60,
    "warn": [
-    "어제와 동일 63%"
+    "어제와 동일 58%"
    ],
    "block": [],
-   "fetched_at": "2026-12-09T14:55:39+09:00",
-   "repeat_ratio": 0.633
+   "fetched_at": "2026-12-10T18:47:03+09:00",
+   "repeat_ratio": 0.583
   },
   "publicdata": {
    "level": "ok",
    "count": 8,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-09T14:55:40+09:00",
+   "fetched_at": "2026-12-10T18:47:16+09:00",
    "repeat_ratio": 1.0
   },
   "leisure": {
@@ -134,7 +134,7 @@
     "어제와 동일 70%"
    ],
    "block": [],
-   "fetched_at": "2026-12-09T14:55:44+09:00",
+   "fetched_at": "2026-12-10T18:47:19+09:00",
    "repeat_ratio": 0.7
   }
  },
@@ -142,51 +142,51 @@
   {
    "module": "news",
    "item_ids": [
-    "c3cf0cb92501b116"
+    "7e9dec85a77020c4"
    ],
-   "title": "달러·엔화 예금 역대 최대···가계 엔화 예금은 48% 급증",
-   "url": "https://www.khan.co.kr/article/202612091414001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "why": "매체 1곳 · IT·경제·신기술",
-   "score": 10
-  },
-  {
-   "module": "news",
-   "item_ids": [
-    "bc719c350cfad280"
-   ],
-   "title": "암호 해독 증거도 없는데…비트코인은 왜 33%나 폭락했나",
-   "url": "https://www.donga.com/news/Economy/article/all/20261209/135168538/2",
-   "why": "매체 1곳 · AI·IT·경제",
-   "score": 10
-  },
-  {
-   "module": "news",
-   "item_ids": [
-    "f01ad4180a616926"
-   ],
-   "title": "20톤 화물 싣고 하루 800km…AI가 96% 운전하는 자율주행 트레일러",
-   "url": "https://www.donga.com/news/Physical AI/article/all/20261209/135168555/2",
-   "why": "매체 1곳 · AI·IT·경제",
-   "score": 10
-  },
-  {
-   "module": "news",
-   "item_ids": [
-    "69fd5e65626aca65"
-   ],
-   "title": "‘중국 반도체 규제’ 3법 담은 미 국방수권법…삼성·SK 중국 공장은 예외",
-   "url": "https://www.hani.co.kr/arti/international/america/1291191.html",
-   "why": "매체 1곳 · IT·국제·신기술",
+   "title": "스타트업 97% “AI로 생산성 향상”…재직자 절반은 ‘역량 저하’ 걱정",
+   "url": "https://www.hani.co.kr/arti/economy/it/1291465.html",
+   "why": "매체 1곳 · AI·IT",
    "score": 8
   },
   {
    "module": "news",
    "item_ids": [
-    "beafd947c2d7728a"
+    "0431c1299900aadf"
    ],
-   "title": "“올리브영이 뷰티 브랜드 입점 방해”... 무신사·올리브영 정면충돌",
-   "url": "https://www.chosun.com/economy/market_trend/2026/12/09/OZD2RMAZWZGZNBMDJODANXMGGY/",
-   "why": "매체 2곳",
+   "title": "국민성장펀드 내년 40조로…피지컬 AI·핵심광물에 투자",
+   "url": "https://www.khan.co.kr/article/202612101749001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "why": "매체 1곳 · AI·IT",
+   "score": 8
+  },
+  {
+   "module": "news",
+   "item_ids": [
+    "96e7e1efcb1a3e2e"
+   ],
+   "title": "SK하이닉스, 말레이시아에 범용 메모리 패키징 거점 구축한다",
+   "url": "https://www.yna.co.kr/view/AKR20261210187800003",
+   "why": "매체 1곳 · IT·신기술",
+   "score": 8
+  },
+  {
+   "module": "news",
+   "item_ids": [
+    "23138e8be807e471"
+   ],
+   "title": "SK하이닉스 말레이시아에 반도체 후공정 팹 만든다",
+   "url": "https://www.mk.co.kr/news/business/12231337",
+   "why": "매체 1곳 · IT·신기술",
+   "score": 8
+  },
+  {
+   "module": "news",
+   "item_ids": [
+    "c0d72b84a5bb0155"
+   ],
+   "title": "[속보]조희대 대법원장 “각계 우려에도 탄핵 의결 유감”",
+   "url": "https://www.hani.co.kr/arti/society/society_general/1291466.html",
+   "why": "매체 2곳 · 사회",
    "score": 7
   }
  ],
