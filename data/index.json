@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-10T18:47:19+09:00",
- "date": "2026-12-10",
+ "built_at": "2026-12-11T19:57:18+09:00",
+ "date": "2026-12-11",
  "site": {
   "title": "모닝브리프",
   "locations": [
@@ -55,7 +55,7 @@
    "count": 7,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-10T18:46:39+09:00",
+   "fetched_at": "2026-12-11T19:56:37+09:00",
    "repeat_ratio": 0.857
   },
   "fx": {
@@ -63,7 +63,7 @@
    "count": 3,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-10T18:46:40+09:00",
+   "fetched_at": "2026-12-11T19:56:38+09:00",
    "repeat_ratio": 1.0
   },
   "news": {
@@ -71,7 +71,7 @@
    "count": 135,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-10T18:46:50+09:00",
+   "fetched_at": "2026-12-11T19:56:48+09:00",
    "repeat_ratio": 0.0
   },
   "markets": {
@@ -79,7 +79,7 @@
    "count": 5,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-10T18:46:51+09:00",
+   "fetched_at": "2026-12-11T19:56:48+09:00",
    "repeat_ratio": 1.0
   },
   "crypto": {
@@ -87,43 +87,44 @@
    "count": 10,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-10T18:46:53+09:00",
+   "fetched_at": "2026-12-11T19:56:51+09:00",
    "repeat_ratio": 1.0
   },
   "realestate": {
    "level": "warn",
-   "count": 15,
+   "count": 17,
    "warn": [
-    "LH·온비드 공공데이터 API: 키 없음(DATA_GO_KR_KEY) — 뉴스·바로가기만"
+    "LH·온비드 공공데이터 API: 키 없음(DATA_GO_KR_KEY) — 뉴스·바로가기만",
+    "어제와 동일 35%"
    ],
    "block": [],
-   "fetched_at": "2026-12-10T18:46:57+09:00",
-   "repeat_ratio": 0.2
+   "fetched_at": "2026-12-11T19:56:55+09:00",
+   "repeat_ratio": 0.353
   },
   "it": {
    "level": "ok",
    "count": 60,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-10T18:47:00+09:00",
+   "fetched_at": "2026-12-11T19:56:58+09:00",
    "repeat_ratio": 0.0
   },
   "auto": {
    "level": "warn",
    "count": 60,
    "warn": [
-    "어제와 동일 58%"
+    "어제와 동일 73%"
    ],
    "block": [],
-   "fetched_at": "2026-12-10T18:47:03+09:00",
-   "repeat_ratio": 0.583
+   "fetched_at": "2026-12-11T19:57:02+09:00",
+   "repeat_ratio": 0.733
   },
   "publicdata": {
    "level": "ok",
    "count": 8,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-10T18:47:16+09:00",
+   "fetched_at": "2026-12-11T19:57:15+09:00",
    "repeat_ratio": 1.0
   },
   "leisure": {
@@ -131,63 +132,63 @@
    "count": 30,
    "warn": [
     "고캠핑 API: 키 없음(DATA_GO_KR_KEY)",
-    "어제와 동일 70%"
+    "어제와 동일 73%"
    ],
    "block": [],
-   "fetched_at": "2026-12-10T18:47:19+09:00",
-   "repeat_ratio": 0.7
+   "fetched_at": "2026-12-11T19:57:18+09:00",
+   "repeat_ratio": 0.733
   }
  },
  "must_know": [
   {
    "module": "news",
    "item_ids": [
-    "7e9dec85a77020c4"
+    "474f8778e4643f86"
    ],
-   "title": "스타트업 97% “AI로 생산성 향상”…재직자 절반은 ‘역량 저하’ 걱정",
-   "url": "https://www.hani.co.kr/arti/economy/it/1291465.html",
-   "why": "매체 1곳 · AI·IT",
-   "score": 8
+   "title": "여수서 AI로 불법 합성물 제작한 중학생 입건",
+   "url": "https://www.yna.co.kr/view/AKR20261211171500054",
+   "why": "매체 2곳 · AI·IT·사회",
+   "score": 11
   },
   {
    "module": "news",
    "item_ids": [
-    "0431c1299900aadf"
+    "873c2630cd212d6c"
    ],
-   "title": "국민성장펀드 내년 40조로…피지컬 AI·핵심광물에 투자",
-   "url": "https://www.khan.co.kr/article/202612101749001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "why": "매체 1곳 · AI·IT",
-   "score": 8
+   "title": "코스피, 개장 7분 만에 매도 사이드카…‘미 AI 자금난’ 우려에 5100대 - 한겨레",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aVUFsZXRRdVgxNXFqUWs2SlZ1WHliVzV3aDJYamhGeGVxaXZyNWVxYTgwVVlEWV9idkNoM3dlQ05HUGtrS1k1a1FXYTVzNE96Z3UyVkFZS290UDNSRmxYaTN1aUM4UDBEUTdUdWFyNEVfUQ?oc=5",
+   "why": "매체 1곳 · AI·IT·경제",
+   "score": 10
   },
   {
    "module": "news",
    "item_ids": [
-    "96e7e1efcb1a3e2e"
+    "305a5c3c10ca95b7"
    ],
-   "title": "SK하이닉스, 말레이시아에 범용 메모리 패키징 거점 구축한다",
-   "url": "https://www.yna.co.kr/view/AKR20261210187800003",
-   "why": "매체 1곳 · IT·신기술",
-   "score": 8
-  },
-  {
-   "module": "news",
-   "item_ids": [
-    "23138e8be807e471"
-   ],
-   "title": "SK하이닉스 말레이시아에 반도체 후공정 팹 만든다",
-   "url": "https://www.mk.co.kr/news/business/12231337",
-   "why": "매체 1곳 · IT·신기술",
-   "score": 8
-  },
-  {
-   "module": "news",
-   "item_ids": [
-    "c0d72b84a5bb0155"
-   ],
-   "title": "[속보]조희대 대법원장 “각계 우려에도 탄핵 의결 유감”",
-   "url": "https://www.hani.co.kr/arti/society/society_general/1291466.html",
-   "why": "매체 2곳 · 사회",
+   "title": "조원태, 호반 제치고 다시 한진칼 최대주주…0.36%p 앞서",
+   "url": "https://www.hani.co.kr/arti/economy/marketing/1291686.html",
+   "why": "매체 2곳",
    "score": 7
+  },
+  {
+   "module": "news",
+   "item_ids": [
+    "5c57f8024c8da056"
+   ],
+   "title": "석유 최고가격 60원 인하…휘발유 1724원·경유 1713원",
+   "url": "https://www.donga.com/news/Economy/article/all/20261211/135184713/1",
+   "why": "매체 2곳",
+   "score": 7
+  },
+  {
+   "module": "crypto",
+   "item_ids": [
+    "57aa32c31d992222"
+   ],
+   "title": "Hyperliquid (HYPE) ₩78,498",
+   "url": "https://www.coingecko.com/en/coins/hyperliquid",
+   "why": "큰 변동 · 24시간 -5.07% · 7일 -4.25% · 시총 10위 · 이슈: 비트 코인 (BTC) ETF, 평균 매입단가 46달러...한 달 사이 '",
+   "score": 0
   }
  ],
  "banned_hits": 0
