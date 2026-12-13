@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-12T20:14:25+09:00",
- "date": "2026-12-12",
+ "built_at": "2026-12-13T18:10:15+09:00",
+ "date": "2026-12-13",
  "site": {
   "title": "모닝브리프",
   "locations": [
@@ -55,7 +55,7 @@
    "count": 7,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-12T20:14:03+09:00",
+   "fetched_at": "2026-12-13T18:09:47+09:00",
    "repeat_ratio": 0.857
   },
   "fx": {
@@ -63,7 +63,7 @@
    "count": 3,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-12T20:14:04+09:00",
+   "fetched_at": "2026-12-13T18:09:48+09:00",
    "repeat_ratio": 1.0
   },
   "news": {
@@ -71,7 +71,7 @@
    "count": 135,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-12T20:14:12+09:00",
+   "fetched_at": "2026-12-13T18:09:57+09:00",
    "repeat_ratio": 0.0
   },
   "markets": {
@@ -79,7 +79,7 @@
    "count": 5,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-12T20:14:12+09:00",
+   "fetched_at": "2026-12-13T18:09:58+09:00",
    "repeat_ratio": 1.0
   },
   "crypto": {
@@ -87,44 +87,44 @@
    "count": 10,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-12T20:14:14+09:00",
+   "fetched_at": "2026-12-13T18:09:59+09:00",
    "repeat_ratio": 1.0
   },
   "realestate": {
    "level": "warn",
-   "count": 17,
+   "count": 27,
    "warn": [
     "LH·온비드 공공데이터 API: 키 없음(DATA_GO_KR_KEY) — 뉴스·바로가기만",
-    "어제와 동일 65%"
+    "어제와 동일 33%"
    ],
    "block": [],
-   "fetched_at": "2026-12-12T20:14:17+09:00",
-   "repeat_ratio": 0.647
+   "fetched_at": "2026-12-13T18:10:03+09:00",
+   "repeat_ratio": 0.333
   },
   "it": {
    "level": "ok",
    "count": 60,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-12T20:14:19+09:00",
-   "repeat_ratio": 0.167
+   "fetched_at": "2026-12-13T18:10:06+09:00",
+   "repeat_ratio": 0.05
   },
   "auto": {
    "level": "warn",
    "count": 60,
    "warn": [
-    "어제와 동일 97%"
+    "어제와 동일 95%"
    ],
    "block": [],
-   "fetched_at": "2026-12-12T20:14:22+09:00",
-   "repeat_ratio": 0.967
+   "fetched_at": "2026-12-13T18:10:10+09:00",
+   "repeat_ratio": 0.95
   },
   "publicdata": {
    "level": "ok",
    "count": 8,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-12T20:14:23+09:00",
+   "fetched_at": "2026-12-13T18:10:12+09:00",
    "repeat_ratio": 1.0
   },
   "leisure": {
@@ -132,63 +132,63 @@
    "count": 30,
    "warn": [
     "고캠핑 API: 키 없음(DATA_GO_KR_KEY)",
-    "어제와 동일 90%"
+    "어제와 동일 77%"
    ],
    "block": [],
-   "fetched_at": "2026-12-12T20:14:25+09:00",
-   "repeat_ratio": 0.9
+   "fetched_at": "2026-12-13T18:10:15+09:00",
+   "repeat_ratio": 0.767
   }
  },
  "must_know": [
   {
    "module": "news",
    "item_ids": [
-    "10e0787d5ca9ca6b"
+    "33cf30bc5fa4b559"
    ],
-   "title": "경찰, '3명 사상' 약수역 돌진사고 운전자 구속영장 신청 - MBC 뉴스",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5NVGtTcm55MFcyMHRQenFiSjdPVjJMOXpYdGxVYzlQN292VFJkVThvRzA3XzFua2NSY2p3M00zRzBHSVN0d0YtVDN0WFdqNkItdDhsbWd1SzJReWdTcTN1NFFlMkh0UFZHZ1pRNVA1Qmlhc3pUOFhnRtIBeEFVX3lxTE1tMm43VkdSVFNvdXVsby1kNUYzTENOVm1EZlo3Ui1RZDF1UVlkaFYtZmR0dmpxSWJnMGVERUE4MHdvc2RsUkI1SGVFX2MzZzk2YWFVeGQ0WDRWcmtLQ0FkMzIxOHJCLWd3Q3pIUGhRLUpHVDNMLU5Hdg?oc=5",
-   "why": "매체 3곳 · 사회",
-   "score": 10
-  },
-  {
-   "module": "news",
-   "item_ids": [
-    "35d974f0d3fad255"
-   ],
-   "title": "“AI 스타트업 5년 뒤 두세 곳만 생존”…中 반도체 창업 열풍에 구조조정 경고",
-   "url": "https://www.mk.co.kr/news/world/12232677",
-   "why": "매체 1곳 · AI·IT·경제",
-   "score": 10
-  },
-  {
-   "module": "news",
-   "item_ids": [
-    "2f5e360d82a3f741"
-   ],
-   "title": "\"집 현관 비번까지 털렸다\"…풀무원 고객 57만명 정보 유출",
-   "url": "https://www.hankyung.com/article/2026121258247",
-   "why": "매체 2곳 · 경제",
-   "score": 9
-  },
-  {
-   "module": "news",
-   "item_ids": [
-    "cd887d61dd3b016d"
-   ],
-   "title": "규현, 가요계 AI 실태 고백 “매트릭스처럼 될까 무섭다”",
-   "url": "https://www.donga.com/news/Entertainment/article/all/20261212/135188473/1",
-   "why": "매체 1곳 · AI·IT",
+   "title": "AI가 해킹하고 해킹당하는 시대…생산 설비까지 노린다 - 동아일보",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1aNndEbHN2MDZWa2QyTS01enZUaHFzeU13Z2VsV3VROVBWVGNRSjlEcEtHa2FuSzk0MXBEZGZmYzBVOERMZnZ5akw2d19sUW5xWW10UndiRklMeVJkNC00bk4wcE1LMGVEbS02RzBRTdIBZkFVX3lxTE1KVnBPWWdzQ2hyYmhNUExtOVNCZ0ExQWt2a0FwRFlQOEtQQWJwNHNJV2tINXZXb1ByOW1WSzd5dUQtMUpuMGk1dVdVSl9GZWlJQ1RuaGlpcjFya1RBaGFjaUt4eEx1dw?oc=5",
+   "why": "매체 1곳 · AI·IT·국제",
    "score": 8
   },
   {
    "module": "news",
    "item_ids": [
-    "86357e95537d3988"
+    "6fad5b5ac002cebb"
    ],
-   "title": "대구과학고서 ‘조희대 탄핵 비판’ 시국선언문…교육청 “학생회 의결은 아닌 듯”",
-   "url": "https://www.hani.co.kr/arti/society/society_general/1291714.html",
-   "why": "매체 2곳 · 사회",
+   "title": "삼성전자, 16일부터 글로벌 전략회의…로봇·AI로 DX 적자 돌파구 모색",
+   "url": "https://www.khan.co.kr/article/202612131638001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "why": "매체 1곳 · AI·IT·신기술",
+   "score": 8
+  },
+  {
+   "module": "news",
+   "item_ids": [
+    "d06cb183582fb243"
+   ],
+   "title": "하정우·차정원 오늘 결혼…\"과분한 사랑 평생 돌려드릴 것\"",
+   "url": "https://www.yna.co.kr/view/AKR20261213040700005",
+   "why": "매체 2곳",
    "score": 7
+  },
+  {
+   "module": "news",
+   "item_ids": [
+    "1c6b9b3dedf163ee"
+   ],
+   "title": "부동산이 가른 순자산 격차…수도권이 비수도권 2.7배",
+   "url": "https://www.hani.co.kr/arti/economy/economy_general/1291790.html",
+   "why": "매체 1곳 · 부동산",
+   "score": 6
+  },
+  {
+   "module": "news",
+   "item_ids": [
+    "77e28d65e13caa78"
+   ],
+   "title": "아파트 술자리서 여성 3명에게 흉기 휘둘러 2명 살해···경찰 50대 남성 검거 - 경향신문",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ILThseXFKMjFaUzNXMjhURHk0WDFFekRPbFQ0OTJsNkJWTTl0UEpIbkFqZkJCM3RtNHFvcEhmUkNvYXlqLXdYX3N5RDJRZVdNSVZCQXRNX0hTUQ?oc=5",
+   "why": "매체 1곳 · 부동산·사회",
+   "score": 6
   }
  ],
  "banned_hits": 0
