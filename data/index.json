@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-14T18:33:23+09:00",
- "date": "2026-12-14",
+ "built_at": "2026-12-16T00:29:06+09:00",
+ "date": "2026-12-16",
  "site": {
   "title": "모닝브리프",
   "locations": [
@@ -55,15 +55,15 @@
    "count": 7,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-14T18:32:54+09:00",
-   "repeat_ratio": 0.857
+   "fetched_at": "2026-12-16T00:28:42+09:00",
+   "repeat_ratio": 0.714
   },
   "fx": {
    "level": "ok",
    "count": 3,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-14T18:32:57+09:00",
+   "fetched_at": "2026-12-16T00:28:42+09:00",
    "repeat_ratio": 1.0
   },
   "news": {
@@ -71,7 +71,7 @@
    "count": 135,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-14T18:33:05+09:00",
+   "fetched_at": "2026-12-16T00:28:51+09:00",
    "repeat_ratio": 0.0
   },
   "markets": {
@@ -79,7 +79,7 @@
    "count": 5,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-14T18:33:05+09:00",
+   "fetched_at": "2026-12-16T00:28:51+09:00",
    "repeat_ratio": 1.0
   },
   "crypto": {
@@ -87,43 +87,43 @@
    "count": 10,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-14T18:33:07+09:00",
+   "fetched_at": "2026-12-16T00:28:53+09:00",
    "repeat_ratio": 1.0
   },
   "realestate": {
    "level": "warn",
-   "count": 29,
+   "count": 21,
    "warn": [
     "LH·온비드 공공데이터 API: 키 없음(DATA_GO_KR_KEY) — 뉴스·바로가기만"
    ],
    "block": [],
-   "fetched_at": "2026-12-14T18:33:11+09:00",
-   "repeat_ratio": 0.138
+   "fetched_at": "2026-12-16T00:28:57+09:00",
+   "repeat_ratio": 0.143
   },
   "it": {
    "level": "ok",
    "count": 60,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-14T18:33:14+09:00",
+   "fetched_at": "2026-12-16T00:28:59+09:00",
    "repeat_ratio": 0.0
   },
   "auto": {
    "level": "warn",
    "count": 60,
    "warn": [
-    "어제와 동일 83%"
+    "어제와 동일 53%"
    ],
    "block": [],
-   "fetched_at": "2026-12-14T18:33:18+09:00",
-   "repeat_ratio": 0.833
+   "fetched_at": "2026-12-16T00:29:02+09:00",
+   "repeat_ratio": 0.533
   },
   "publicdata": {
    "level": "ok",
    "count": 8,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-14T18:33:19+09:00",
+   "fetched_at": "2026-12-16T00:29:03+09:00",
    "repeat_ratio": 1.0
   },
   "leisure": {
@@ -131,63 +131,63 @@
    "count": 30,
    "warn": [
     "고캠핑 API: 키 없음(DATA_GO_KR_KEY)",
-    "어제와 동일 93%"
+    "어제와 동일 73%"
    ],
    "block": [],
-   "fetched_at": "2026-12-14T18:33:23+09:00",
-   "repeat_ratio": 0.933
+   "fetched_at": "2026-12-16T00:29:06+09:00",
+   "repeat_ratio": 0.733
   }
  },
  "must_know": [
   {
    "module": "news",
    "item_ids": [
-    "8fa93947484df75e"
+    "208c3992b3f20851"
    ],
-   "title": "[속보] 헌재, 조희대 탄핵심판 변론준비기일 29일 첫 진행",
-   "url": "https://www.hani.co.kr/arti/society/society_general/1291959.html",
-   "why": "매체 3곳 · 사회",
-   "score": 10
+   "title": "집값 앞에 노후자금도 속수무책…3040이 퇴직연금 깨는 이유 - 한국경제",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIZW8xZnNFakw1N2JqaG50aXJrWHJsXzl4aWVlSHpjSkxfVzlrRE1RdDIyaENlTXc1b3R1ejVJaWZIQkZjS1ZiRkt6SFUtaEhuS292SGExVHJWQQ?oc=5",
+   "why": "매체 1곳 · 경제·부동산",
+   "score": 8
   },
   {
    "module": "news",
    "item_ids": [
-    "de5b7abda57353a8"
+    "2442fcacb25b628d"
    ],
-   "title": "한은, 13년 만에 실물 금 매입…국내 생산 물량 350kg",
-   "url": "https://www.hani.co.kr/arti/economy/economy_general/1291955.html",
-   "why": "매체 3곳",
-   "score": 10
-  },
-  {
-   "module": "news",
-   "item_ids": [
-    "4f23bb774c39f019"
-   ],
-   "title": "[속보]조희대 탄핵심판 29일 첫 변론준비기일…수명재판관은 정형식·정계선",
-   "url": "https://www.khan.co.kr/article/202612141805001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "why": "매체 3곳 · 사회",
-   "score": 10
-  },
-  {
-   "module": "news",
-   "item_ids": [
-    "9f22200c22b1a933"
-   ],
-   "title": "“AI 시대, 질문·의심하는 힘은 古典서 나온다”",
-   "url": "https://www.chosun.com/culture-life/relion-academia/2026/12/14/VNOUQSLMPRCHZFB65QPCHNXSPE/",
+   "title": "'AI 무장해제' 역설한 교황, AI·핵무기 결합 가능성에 우려",
+   "url": "https://www.yna.co.kr/view/AKR20261215186000109",
    "why": "매체 1곳 · AI·IT",
    "score": 8
   },
   {
    "module": "news",
    "item_ids": [
-    "94ee3857c191af8c"
+    "c231fb265c5be321"
    ],
-   "title": "카톡에 “기차표 찾아줘” 되는데, 광클은 알아서···기대 모은 ‘모두의 AI’ 써보니",
-   "url": "https://www.khan.co.kr/article/202612141749001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "why": "매체 1곳 · AI·IT",
+   "title": "[광화문에서/이호재]‘AI 유령 번역’이 빚은 논란… 독자는 뭘 믿고 책을 사는가",
+   "url": "https://www.donga.com/news/Opinion/article/all/20261215/135207359/2",
+   "why": "매체 1곳 · AI·IT·국제",
    "score": 8
+  },
+  {
+   "module": "news",
+   "item_ids": [
+    "2245826b848102f0"
+   ],
+   "title": "SK하이닉스 반도체클러스터 건설 현장 정전…11시간만에 복구(종합)",
+   "url": "https://www.yna.co.kr/view/AKR20261215156351061",
+   "why": "매체 1곳 · IT·신기술",
+   "score": 8
+  },
+  {
+   "module": "news",
+   "item_ids": [
+    "33a11697b7afbb5f"
+   ],
+   "title": "한동훈, 에코백 맞고 넘어져…경찰, 70대 여성 ‘폭행 혐의’로 수사 - 한겨레",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5SRFBuaURoLUdOT1lwWUZUQkh0cXpRdWhpRS1ob0l4bUoybXlwLW1iT2tNX0dXc0FHSF9hMlExRzlwT0ZRU1loX05RZlkzeHJMakFPYzdVRVRTd2o1amJlNGQ5RW4?oc=5",
+   "why": "매체 2곳 · 사회",
+   "score": 7
   }
  ],
  "banned_hits": 0
