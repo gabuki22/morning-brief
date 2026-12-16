@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-16T00:29:06+09:00",
+ "built_at": "2026-12-16T18:31:47+09:00",
  "date": "2026-12-16",
  "site": {
   "title": "모닝브리프",
@@ -55,7 +55,7 @@
    "count": 7,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-16T00:28:42+09:00",
+   "fetched_at": "2026-12-16T18:31:12+09:00",
    "repeat_ratio": 0.714
   },
   "fx": {
@@ -63,15 +63,17 @@
    "count": 3,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-16T00:28:42+09:00",
+   "fetched_at": "2026-12-16T18:31:24+09:00",
    "repeat_ratio": 1.0
   },
   "news": {
-   "level": "ok",
+   "level": "warn",
    "count": 135,
-   "warn": [],
+   "warn": [
+    "링크 확인 실패 1/3"
+   ],
    "block": [],
-   "fetched_at": "2026-12-16T00:28:51+09:00",
+   "fetched_at": "2026-12-16T18:31:33+09:00",
    "repeat_ratio": 0.0
   },
   "markets": {
@@ -79,7 +81,7 @@
    "count": 5,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-16T00:28:51+09:00",
+   "fetched_at": "2026-12-16T18:31:33+09:00",
    "repeat_ratio": 1.0
   },
   "crypto": {
@@ -87,7 +89,7 @@
    "count": 10,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-16T00:28:53+09:00",
+   "fetched_at": "2026-12-16T18:31:36+09:00",
    "repeat_ratio": 1.0
   },
   "realestate": {
@@ -97,7 +99,7 @@
     "LH·온비드 공공데이터 API: 키 없음(DATA_GO_KR_KEY) — 뉴스·바로가기만"
    ],
    "block": [],
-   "fetched_at": "2026-12-16T00:28:57+09:00",
+   "fetched_at": "2026-12-16T18:31:39+09:00",
    "repeat_ratio": 0.143
   },
   "it": {
@@ -105,89 +107,87 @@
    "count": 60,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-16T00:28:59+09:00",
+   "fetched_at": "2026-12-16T18:31:42+09:00",
    "repeat_ratio": 0.0
   },
   "auto": {
-   "level": "warn",
+   "level": "ok",
    "count": 60,
-   "warn": [
-    "어제와 동일 53%"
-   ],
+   "warn": [],
    "block": [],
-   "fetched_at": "2026-12-16T00:29:02+09:00",
-   "repeat_ratio": 0.533
+   "fetched_at": "2026-12-16T18:31:44+09:00",
+   "repeat_ratio": 0.15
   },
   "publicdata": {
    "level": "ok",
    "count": 8,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-16T00:29:03+09:00",
+   "fetched_at": "2026-12-16T18:31:45+09:00",
    "repeat_ratio": 1.0
   },
   "leisure": {
    "level": "warn",
-   "count": 30,
+   "count": 26,
    "warn": [
     "고캠핑 API: 키 없음(DATA_GO_KR_KEY)",
-    "어제와 동일 73%"
+    "어제와 동일 65%"
    ],
    "block": [],
-   "fetched_at": "2026-12-16T00:29:06+09:00",
-   "repeat_ratio": 0.733
+   "fetched_at": "2026-12-16T18:31:47+09:00",
+   "repeat_ratio": 0.654
   }
  },
  "must_know": [
   {
    "module": "news",
    "item_ids": [
-    "208c3992b3f20851"
+    "6caa0afc58871993"
    ],
-   "title": "집값 앞에 노후자금도 속수무책…3040이 퇴직연금 깨는 이유 - 한국경제",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIZW8xZnNFakw1N2JqaG50aXJrWHJsXzl4aWVlSHpjSkxfVzlrRE1RdDIyaENlTXc1b3R1ejVJaWZIQkZjS1ZiRkt6SFUtaEhuS292SGExVHJWQQ?oc=5",
-   "why": "매체 1곳 · 경제·부동산",
+   "title": "아메리카 대륙 3국의 반란...트럼프에 맞서 무역·안보 협의체 구성 - 뉴스핌",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFb3pQMUkyVDlBX2tPQVdJSHhKMkI0WDZsR01OcHNHUzA2amt2WlA2djZwZXZKcmlYX242VlVubkNVaUk1WmZBWDlfSlZxVHlLWDB5VDQ3WUlsUE45?oc=5",
+   "why": "매체 1곳 · AI·IT·경제",
+   "score": 10
+  },
+  {
+   "module": "news",
+   "item_ids": [
+    "9bb4918f18e1589a"
+   ],
+   "title": "반도체 수율 높이는 AI 웨이퍼 공정 영상분석…20년 현장 노하우 녹인 ‘더에이스컴퍼니’",
+   "url": "https://www.donga.com/news/It/article/all/20261216/135213468/1",
+   "why": "매체 1곳 · AI·IT·경제",
+   "score": 10
+  },
+  {
+   "module": "news",
+   "item_ids": [
+    "47a3405f78419501"
+   ],
+   "title": "TSMC, 애리조나 이어 텍사스에 2나노 생산 거점 마련… 30조원 투자",
+   "url": "https://www.chosun.com/economy/tech_it/2026/12/16/GJRWIYZYME4TAMBSGVRTGZRWHA/",
+   "why": "매체 1곳 · IT·국제·신기술",
    "score": 8
   },
   {
    "module": "news",
    "item_ids": [
-    "2442fcacb25b628d"
+    "220da2498e096f69"
    ],
-   "title": "'AI 무장해제' 역설한 교황, AI·핵무기 결합 가능성에 우려",
-   "url": "https://www.yna.co.kr/view/AKR20261215186000109",
-   "why": "매체 1곳 · AI·IT",
-   "score": 8
-  },
-  {
-   "module": "news",
-   "item_ids": [
-    "c231fb265c5be321"
-   ],
-   "title": "[광화문에서/이호재]‘AI 유령 번역’이 빚은 논란… 독자는 뭘 믿고 책을 사는가",
-   "url": "https://www.donga.com/news/Opinion/article/all/20261215/135207359/2",
-   "why": "매체 1곳 · AI·IT·국제",
-   "score": 8
-  },
-  {
-   "module": "news",
-   "item_ids": [
-    "2245826b848102f0"
-   ],
-   "title": "SK하이닉스 반도체클러스터 건설 현장 정전…11시간만에 복구(종합)",
-   "url": "https://www.yna.co.kr/view/AKR20261215156351061",
-   "why": "매체 1곳 · IT·신기술",
-   "score": 8
-  },
-  {
-   "module": "news",
-   "item_ids": [
-    "33a11697b7afbb5f"
-   ],
-   "title": "한동훈, 에코백 맞고 넘어져…경찰, 70대 여성 ‘폭행 혐의’로 수사 - 한겨레",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5SRFBuaURoLUdOT1lwWUZUQkh0cXpRdWhpRS1ob0l4bUoybXlwLW1iT2tNX0dXc0FHSF9hMlExRzlwT0ZRU1loX05RZlkzeHJMakFPYzdVRVRTd2o1amJlNGQ5RW4?oc=5",
-   "why": "매체 2곳 · 사회",
+   "title": "北 서해로 탄도미사일…G20 美中 한반도논의·한미회담 발표직후(종합)",
+   "url": "https://www.yna.co.kr/view/AKR20261216156251504",
+   "why": "매체 2곳",
    "score": 7
+  },
+  {
+   "module": "crypto",
+   "item_ids": [
+    "57aa32c31d992222"
+   ],
+   "title": "Hyperliquid (HYPE) ₩86,279",
+   "url": "https://www.coingecko.com/en/coins/hyperliquid",
+   "why": "큰 변동 · 24시간 +6.99% · 7일 +5.36% · 시총 10위 · 이슈: [ 코인 이슈 예측] 베리에이셔널(VAR) 연내 발행 확률 52%…하루 ",
+   "score": 0
   }
  ],
  "banned_hits": 0

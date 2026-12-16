@@ -1,6 +1,6 @@
 {
  "module": "publicdata",
- "fetched_at": "2026-12-16T00:29:03+09:00",
+ "fetched_at": "2026-12-16T18:31:45+09:00",
  "source": {
   "name": "공개 데이터 소스 실측",
   "url": "https://www.data.go.kr/",
@@ -12,7 +12,7 @@
    "title": "○ Open-Meteo (날씨)",
    "url": "https://open-meteo.com/",
    "published_at": "2026-12-16",
-   "summary": "정상 · 67ms · 296B · 키 none",
+   "summary": "정상 · 45ms · 296B · 키 none",
    "tags": [
     "소스 상태",
     "json"
@@ -29,7 +29,7 @@
    "title": "○ Our World in Data",
    "url": "https://ourworldindata.org/",
    "published_at": "2026-12-16",
-   "summary": "정상 · 640ms · 168,862B · 키 none",
+   "summary": "정상 · 56ms · 168,862B · 키 none",
    "tags": [
     "소스 상태",
     "csv"
@@ -46,7 +46,7 @@
    "title": "○ World Bank",
    "url": "https://data.worldbank.org/",
    "published_at": "2026-12-16",
-   "summary": "정상 · 319ms · 290B · 키 none",
+   "summary": "정상 · 156ms · 290B · 키 none",
    "tags": [
     "소스 상태",
     "json"
@@ -63,7 +63,7 @@
    "title": "○ Frankfurter (환율)",
    "url": "https://frankfurter.dev/",
    "published_at": "2026-12-16",
-   "summary": "정상 · 23ms · 71B · 키 none",
+   "summary": "정상 · 36ms · 71B · 키 none",
    "tags": [
     "소스 상태",
     "json"
@@ -80,7 +80,7 @@
    "title": "○ USGS (지진)",
    "url": "https://earthquake.usgs.gov/earthquakes/map/",
    "published_at": "2026-12-16",
-   "summary": "정상 · 76ms · 941B · 키 none",
+   "summary": "정상 · 445ms · 961B · 키 none",
    "tags": [
     "소스 상태",
     "json"
@@ -97,7 +97,7 @@
    "title": "○ Nager.Date (공휴일)",
    "url": "https://date.nager.at/PublicHoliday/Country/KR",
    "published_at": "2026-12-16",
-   "summary": "정상 · 189ms · 3,062B · 키 none",
+   "summary": "정상 · 202ms · 3,062B · 키 none",
    "tags": [
     "소스 상태",
     "json"
@@ -114,12 +114,12 @@
    "title": "12/25 크리스마스",
    "url": "https://date.nager.at/PublicHoliday/Country/KR",
    "published_at": "2026-12-25",
-   "summary": "10일 뒤 · 금요일",
+   "summary": "9일 뒤 · 금요일",
    "tags": [
     "공휴일"
    ],
    "metrics": {
-    "days_left": 10
+    "days_left": 9
    },
    "is_new": false,
    "streak_days": 44,
@@ -130,12 +130,12 @@
    "title": "세계 지진 (USGS, 7일)",
    "url": "https://earthquake.usgs.gov/earthquakes/map/",
    "published_at": "2026-12-16",
-   "summary": "이번 주 규모 4.5 이상 110건 · 최대 M5.9 western Indian-Antarctic Ridge",
+   "summary": "이번 주 규모 4.5 이상 119건 · 최대 M5.9 western Indian-Antarctic Ridge",
    "tags": [
     "지진"
    ],
    "metrics": {
-    "count": 110
+    "count": 119
    },
    "is_new": false,
    "streak_days": 87,
