@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-17T10:49:56+09:00",
- "date": "2026-12-17",
+ "built_at": "2026-12-18T09:46:57+09:00",
+ "date": "2026-12-18",
  "site": {
   "title": "모닝브리프",
   "locations": [
@@ -55,7 +55,7 @@
    "count": 7,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-17T10:48:55+09:00",
+   "fetched_at": "2026-12-18T09:46:29+09:00",
    "repeat_ratio": 0.857
   },
   "fx": {
@@ -63,25 +63,23 @@
    "count": 3,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-17T10:48:57+09:00",
+   "fetched_at": "2026-12-18T09:46:30+09:00",
    "repeat_ratio": 1.0
   },
   "news": {
-   "level": "warn",
-   "count": 120,
-   "warn": [
-    "한국경제 실패: HTTPError"
-   ],
+   "level": "ok",
+   "count": 135,
+   "warn": [],
    "block": [],
-   "fetched_at": "2026-12-17T10:49:27+09:00",
-   "repeat_ratio": 0.008
+   "fetched_at": "2026-12-18T09:46:40+09:00",
+   "repeat_ratio": 0.0
   },
   "markets": {
    "level": "ok",
    "count": 5,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-17T10:49:27+09:00",
+   "fetched_at": "2026-12-18T09:46:40+09:00",
    "repeat_ratio": 1.0
   },
   "crypto": {
@@ -89,114 +87,107 @@
    "count": 10,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-17T10:49:30+09:00",
+   "fetched_at": "2026-12-18T09:46:42+09:00",
    "repeat_ratio": 1.0
   },
   "realestate": {
    "level": "warn",
-   "count": 8,
+   "count": 29,
    "warn": [
-    "한국경제 부동산 실패: HTTPError",
-    "LH·온비드 공공데이터 API: 키 없음(DATA_GO_KR_KEY) — 뉴스·바로가기만",
-    "어제와 동일 62%"
+    "LH·온비드 공공데이터 API: 키 없음(DATA_GO_KR_KEY) — 뉴스·바로가기만"
    ],
    "block": [],
-   "fetched_at": "2026-12-17T10:49:34+09:00",
-   "repeat_ratio": 0.625
+   "fetched_at": "2026-12-18T09:46:47+09:00",
+   "repeat_ratio": 0.103
   },
   "it": {
-   "level": "warn",
-   "count": 54,
-   "warn": [
-    "한국경제 IT 실패: HTTPError"
-   ],
+   "level": "ok",
+   "count": 60,
+   "warn": [],
    "block": [],
-   "fetched_at": "2026-12-17T10:49:36+09:00",
-   "repeat_ratio": 0.019
+   "fetched_at": "2026-12-18T09:46:49+09:00",
+   "repeat_ratio": 0.0
   },
   "auto": {
    "level": "warn",
    "count": 60,
    "warn": [
-    "어제와 동일 88%"
+    "어제와 동일 68%"
    ],
    "block": [],
-   "fetched_at": "2026-12-17T10:49:40+09:00",
-   "repeat_ratio": 0.883
+   "fetched_at": "2026-12-18T09:46:53+09:00",
+   "repeat_ratio": 0.683
   },
   "publicdata": {
-   "level": "warn",
+   "level": "ok",
    "count": 8,
-   "warn": [
-    "World Bank 실패",
-    "링크 확인 실패 1/3"
-   ],
+   "warn": [],
    "block": [],
-   "fetched_at": "2026-12-17T10:49:53+09:00",
+   "fetched_at": "2026-12-18T09:46:54+09:00",
    "repeat_ratio": 1.0
   },
   "leisure": {
    "level": "warn",
-   "count": 27,
+   "count": 30,
    "warn": [
     "고캠핑 API: 키 없음(DATA_GO_KR_KEY)",
-    "어제와 동일 93%"
+    "어제와 동일 80%"
    ],
    "block": [],
-   "fetched_at": "2026-12-17T10:49:56+09:00",
-   "repeat_ratio": 0.926
+   "fetched_at": "2026-12-18T09:46:57+09:00",
+   "repeat_ratio": 0.8
   }
  },
  "must_know": [
   {
    "module": "news",
    "item_ids": [
-    "c08a1364c4f1ea78"
+    "443a558049d98401"
    ],
-   "title": "삼성전자, 미 텍사스 투자 50조→180조…반도체 공장 3개 추가 건설",
-   "url": "https://www.hani.co.kr/arti/economy/marketing/1292393.html",
-   "why": "매체 2곳 · IT·국제·신기술",
-   "score": 11
-  },
-  {
-   "module": "news",
-   "item_ids": [
-    "4bd3211370d5ec4b"
-   ],
-   "title": "메리츠證 \"코스피 급락은 글로벌 반도체주 재평가 여파\" - 연합인포맥스",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1cUFrTVFXOHFzWnQ3NTNPTEpiWHFVUVpGV3dNSW94YnJIbXVvZmwtUWxhbmdFREcwbWdpWjFoLUp0dk9zUFZLbGt5Q1ZEamVtQU13YnFUWWU1MVdMVG5kWmlrMkwyQ040Q2YwSm95bWQ?oc=5",
-   "why": "매체 1곳 · IT·경제·국제",
-   "score": 10
-  },
-  {
-   "module": "news",
-   "item_ids": [
-    "a07c73e5601bfaa7"
-   ],
-   "title": "속보 수능 스마트기기 부정행위자 6명 내년부터 10년 응시 제한 - YTN",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB5ZHF3MkJiNmZJMlZiLUxFcHE1VS0xcVloWDh4Qlo4M1kxVlhVLU9MVjhCMXZSbWwyQlM2aU00VGIyVGtrSW1sWmNUYmtKeERXNDhiUVJrWnpNYzYtTnc?oc=5",
+   "title": "[속보] 中상무부 \"미중, 무역 휴전 합의 연장할 것\" - 한국경제",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jM1RKT2haUlpJejhxelp4RVZfeVhzdHN6VVpjVVdFSmxkQktkZnNWMDZST3diaEVaUFFobTVkNzVBcUx0ajVVTlUwZUlpblpsSUxQa0ctVHB6dw?oc=5",
    "why": "매체 1곳 · AI·IT·경제",
    "score": 10
   },
   {
    "module": "news",
    "item_ids": [
-    "b39856e5c39fc8fa"
+    "3698cb92c4d28b7c"
    ],
-   "title": "“찬물 틀었는데 온수 콸콸”…집 지하에 이 센터 들어서자 벌어진 일 [이윤정 기자의 소소월드]",
-   "url": "https://www.khan.co.kr/article/202612171011001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "why": "매체 1곳 · AI·IT·국제",
+   "title": "월세 170만원에도 빈방 없다는데…용인 산단 특공 경쟁률 ‘0.06대 1’",
+   "url": "https://www.chosun.com/economy/realty/realestate_news/2026/12/18/MQYWEN3GGM4DKZRWHA4WGMBXGI/",
+   "why": "매체 1곳 · IT·부동산·신기술",
    "score": 10
   },
   {
-   "module": "crypto",
+   "module": "news",
    "item_ids": [
-    "57aa32c31d992222"
+    "2ae894d21ffd26ed"
    ],
-   "title": "Hyperliquid (HYPE) ₩88,837",
-   "url": "https://www.coingecko.com/en/coins/hyperliquid",
-   "why": "큰 변동 · 24시간 +6.15% · 7일 +0.80% · 시총 10위 · 이슈: [ 코인 이슈 예측] 베리에이셔널(VAR) 연내 발행 확률 52%…하루 ",
-   "score": 0
+   "title": "말 한마디로 ‘만드는’ 사진…2026 ‘AI 사진 기술’ 결산",
+   "url": "https://www.hani.co.kr/arti/specialsection/esc_section/1292568.html",
+   "why": "매체 1곳 · AI·IT",
+   "score": 8
+  },
+  {
+   "module": "news",
+   "item_ids": [
+    "82db92a20fd6c172"
+   ],
+   "title": "美 반도체주 폭등에 환호했는데…삼전닉스 주가 왜 주춤하나",
+   "url": "https://www.hankyung.com/article/2026121880586",
+   "why": "매체 1곳 · IT·신기술",
+   "score": 8
+  },
+  {
+   "module": "news",
+   "item_ids": [
+    "04253636c4f7951e"
+   ],
+   "title": "김정은, 김정일 15주기 맞아 금수산태양궁전 참배·추모대회 개최",
+   "url": "https://www.hani.co.kr/arti/politics/politics_general/1292581.html",
+   "why": "매체 2곳",
+   "score": 7
   }
  ],
  "banned_hits": 0
