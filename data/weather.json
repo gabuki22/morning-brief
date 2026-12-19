@@ -1,6 +1,6 @@
 {
  "module": "weather",
- "fetched_at": "2026-12-19T09:41:09+09:00",
+ "fetched_at": "2026-12-20T08:55:03+09:00",
  "source": {
   "name": "Open-Meteo",
   "url": "https://open-meteo.com/",
@@ -8,101 +8,101 @@
  },
  "items": [
   {
-   "id": "f10d53dcf77c8bc7",
-   "title": "12/19 흐림 -5~1°",
+   "id": "a6a9a5671e4caef1",
+   "title": "12/20 흐림 -7~2°",
    "url": "https://open-meteo.com/en/docs?latitude=37.32&longitude=126.82&daily=temperature_2m_max%2Ctemperature_2m_min%2Cprecipitation_probability_max%2Cweather_code&timezone=Asia%2FSeoul&forecast_days=7",
-   "published_at": "2026-12-19",
-   "summary": "강수확률 0% · PM2.5 최대 23 · PM10 최대 26 ㎍/㎥",
+   "published_at": "2026-12-20",
+   "summary": "강수확률 0% · PM2.5 최대 20 · PM10 최대 20 ㎍/㎥",
    "tags": [
     "날씨",
     "집"
    ],
    "metrics": {
-    "tmax": 0.8,
-    "tmin": -5.4,
+    "tmax": 1.8,
+    "tmin": -6.7,
     "pop": 0,
     "code": 3,
     "label": "흐림",
     "series": [
      [
-      "2026-12-19",
-      0.8
-     ],
-     [
       "2026-12-20",
-      1.5
+      1.8
      ],
      [
       "2026-12-21",
-      4.5
+      3.6
      ],
      [
       "2026-12-22",
-      6.8
+      7.1
      ],
      [
       "2026-12-23",
-      8.9
+      9.4
      ],
      [
       "2026-12-24",
-      6.5
+      8.6
      ],
      [
       "2026-12-25",
-      4.3
+      2.7
+     ],
+     [
+      "2026-12-26",
+      -7.4
      ]
     ],
     "series2": [
      [
-      "2026-12-19",
-      -5.4
-     ],
-     [
       "2026-12-20",
-      -7.7
+      -6.7
      ],
      [
       "2026-12-21",
-      -5.7
+      -6.0
      ],
      [
       "2026-12-22",
-      -0.5
+      -1.5
      ],
      [
       "2026-12-23",
-      1.5
+      0.4
      ],
      [
       "2026-12-24",
-      -1.4
+      -1.5
      ],
      [
       "2026-12-25",
-      -5.3
+      -11.7
+     ],
+     [
+      "2026-12-26",
+      -13.2
      ]
     ],
-    "pm25_max": 23.3,
-    "pm10_max": 26.0
+    "pm25_max": 19.7,
+    "pm10_max": 20.4
    },
    "is_new": false,
    "streak_days": 6
   },
   {
-   "id": "a6a9a5671e4caef1",
-   "title": "12/20 흐림 -8~2°",
+   "id": "35bc0920dc094a26",
+   "title": "12/21 흐림 -6~4°",
    "url": "https://open-meteo.com/en/docs?latitude=37.32&longitude=126.82&daily=temperature_2m_max%2Ctemperature_2m_min%2Cprecipitation_probability_max%2Cweather_code&timezone=Asia%2FSeoul&forecast_days=7",
-   "published_at": "2026-12-20",
-   "summary": "강수확률 0%",
+   "published_at": "2026-12-21",
+   "summary": "강수확률 14%",
    "tags": [
     "날씨",
     "집"
    ],
    "metrics": {
-    "tmax": 1.5,
-    "tmin": -7.7,
-    "pop": 0,
+    "tmax": 3.6,
+    "tmin": -6.0,
+    "pop": 14,
     "code": 3,
     "label": "흐림"
    },
@@ -110,28 +110,8 @@
    "streak_days": 5
   },
   {
-   "id": "35bc0920dc094a26",
-   "title": "12/21 구름 조금 -6~4°",
-   "url": "https://open-meteo.com/en/docs?latitude=37.32&longitude=126.82&daily=temperature_2m_max%2Ctemperature_2m_min%2Cprecipitation_probability_max%2Cweather_code&timezone=Asia%2FSeoul&forecast_days=7",
-   "published_at": "2026-12-21",
-   "summary": "강수확률 2%",
-   "tags": [
-    "날씨",
-    "집"
-   ],
-   "metrics": {
-    "tmax": 4.5,
-    "tmin": -5.7,
-    "pop": 2,
-    "code": 2,
-    "label": "구름 조금"
-   },
-   "is_new": false,
-   "streak_days": 4
-  },
-  {
    "id": "3dadb7bbdd6a1fe2",
-   "title": "12/22 흐림 -0~7°",
+   "title": "12/22 구름 조금 -2~7°",
    "url": "https://open-meteo.com/en/docs?latitude=37.32&longitude=126.82&daily=temperature_2m_max%2Ctemperature_2m_min%2Cprecipitation_probability_max%2Cweather_code&timezone=Asia%2FSeoul&forecast_days=7",
    "published_at": "2026-12-22",
    "summary": "강수확률 2%",
@@ -140,9 +120,29 @@
     "집"
    ],
    "metrics": {
-    "tmax": 6.8,
-    "tmin": -0.5,
+    "tmax": 7.1,
+    "tmin": -1.5,
     "pop": 2,
+    "code": 2,
+    "label": "구름 조금"
+   },
+   "is_new": false,
+   "streak_days": 5
+  },
+  {
+   "id": "835460d287096dc3",
+   "title": "12/23 흐림 0~9°",
+   "url": "https://open-meteo.com/en/docs?latitude=37.32&longitude=126.82&daily=temperature_2m_max%2Ctemperature_2m_min%2Cprecipitation_probability_max%2Cweather_code&timezone=Asia%2FSeoul&forecast_days=7",
+   "published_at": "2026-12-23",
+   "summary": "강수확률 4%",
+   "tags": [
+    "날씨",
+    "집"
+   ],
+   "metrics": {
+    "tmax": 9.4,
+    "tmin": 0.4,
+    "pop": 4,
     "code": 3,
     "label": "흐림"
    },
@@ -150,61 +150,61 @@
    "streak_days": 4
   },
   {
-   "id": "835460d287096dc3",
-   "title": "12/23 흐림 2~9°",
+   "id": "85b8612327f8ff96",
+   "title": "12/24 안개 -2~9°",
    "url": "https://open-meteo.com/en/docs?latitude=37.32&longitude=126.82&daily=temperature_2m_max%2Ctemperature_2m_min%2Cprecipitation_probability_max%2Cweather_code&timezone=Asia%2FSeoul&forecast_days=7",
-   "published_at": "2026-12-23",
-   "summary": "강수확률 0%",
+   "published_at": "2026-12-24",
+   "summary": "강수확률 10%",
    "tags": [
     "날씨",
     "집"
    ],
    "metrics": {
-    "tmax": 8.9,
-    "tmin": 1.5,
-    "pop": 0,
-    "code": 3,
-    "label": "흐림"
+    "tmax": 8.6,
+    "tmin": -1.5,
+    "pop": 10,
+    "code": 45,
+    "label": "안개"
    },
    "is_new": false,
    "streak_days": 3
   },
   {
-   "id": "85b8612327f8ff96",
-   "title": "12/24 안개 -1~6°",
+   "id": "32143358a4b3772b",
+   "title": "12/25 눈 -12~3°",
    "url": "https://open-meteo.com/en/docs?latitude=37.32&longitude=126.82&daily=temperature_2m_max%2Ctemperature_2m_min%2Cprecipitation_probability_max%2Cweather_code&timezone=Asia%2FSeoul&forecast_days=7",
-   "published_at": "2026-12-24",
-   "summary": "강수확률 6%",
+   "published_at": "2026-12-25",
+   "summary": "강수확률 50%",
    "tags": [
     "날씨",
     "집"
    ],
    "metrics": {
-    "tmax": 6.5,
-    "tmin": -1.4,
-    "pop": 6,
-    "code": 45,
-    "label": "안개"
+    "tmax": 2.7,
+    "tmin": -11.7,
+    "pop": 50,
+    "code": 73,
+    "label": "눈"
    },
    "is_new": false,
    "streak_days": 2
   },
   {
-   "id": "32143358a4b3772b",
-   "title": "12/25 흐림 -5~4°",
+   "id": "98ea698a68d81fe8",
+   "title": "12/26 맑음 -13~-7°",
    "url": "https://open-meteo.com/en/docs?latitude=37.32&longitude=126.82&daily=temperature_2m_max%2Ctemperature_2m_min%2Cprecipitation_probability_max%2Cweather_code&timezone=Asia%2FSeoul&forecast_days=7",
-   "published_at": "2026-12-25",
-   "summary": "강수확률 35%",
+   "published_at": "2026-12-26",
+   "summary": "강수확률 9%",
    "tags": [
     "날씨",
     "집"
    ],
    "metrics": {
-    "tmax": 4.3,
-    "tmin": -5.3,
-    "pop": 35,
-    "code": 3,
-    "label": "흐림"
+    "tmax": -7.4,
+    "tmin": -13.2,
+    "pop": 9,
+    "code": 0,
+    "label": "맑음"
    },
    "is_new": true,
    "streak_days": 1
