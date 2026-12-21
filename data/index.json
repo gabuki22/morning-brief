@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-20T08:55:36+09:00",
- "date": "2026-12-20",
+ "built_at": "2026-12-21T09:30:54+09:00",
+ "date": "2026-12-21",
  "site": {
   "title": "모닝브리프",
   "locations": [
@@ -55,7 +55,7 @@
    "count": 7,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-20T08:55:03+09:00",
+   "fetched_at": "2026-12-21T09:30:23+09:00",
    "repeat_ratio": 0.857
   },
   "fx": {
@@ -63,7 +63,7 @@
    "count": 3,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-20T08:55:03+09:00",
+   "fetched_at": "2026-12-21T09:30:24+09:00",
    "repeat_ratio": 1.0
   },
   "news": {
@@ -71,7 +71,7 @@
    "count": 135,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-20T08:55:14+09:00",
+   "fetched_at": "2026-12-21T09:30:34+09:00",
    "repeat_ratio": 0.0
   },
   "markets": {
@@ -79,7 +79,7 @@
    "count": 5,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-20T08:55:15+09:00",
+   "fetched_at": "2026-12-21T09:30:35+09:00",
    "repeat_ratio": 1.0
   },
   "crypto": {
@@ -87,108 +87,108 @@
    "count": 10,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-20T08:55:17+09:00",
+   "fetched_at": "2026-12-21T09:30:36+09:00",
    "repeat_ratio": 1.0
   },
   "realestate": {
    "level": "warn",
-   "count": 27,
+   "count": 18,
    "warn": [
     "LH·온비드 공공데이터 API: 키 없음(DATA_GO_KR_KEY) — 뉴스·바로가기만",
-    "어제와 동일 30%"
+    "어제와 동일 33%"
    ],
    "block": [],
-   "fetched_at": "2026-12-20T08:55:21+09:00",
-   "repeat_ratio": 0.296
+   "fetched_at": "2026-12-21T09:30:41+09:00",
+   "repeat_ratio": 0.333
   },
   "it": {
    "level": "ok",
    "count": 60,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-20T08:55:24+09:00",
-   "repeat_ratio": 0.067
+   "fetched_at": "2026-12-21T09:30:46+09:00",
+   "repeat_ratio": 0.0
   },
   "auto": {
    "level": "warn",
    "count": 60,
    "warn": [
-    "어제와 동일 98%"
+    "어제와 동일 92%"
    ],
    "block": [],
-   "fetched_at": "2026-12-20T08:55:29+09:00",
-   "repeat_ratio": 0.983
+   "fetched_at": "2026-12-21T09:30:50+09:00",
+   "repeat_ratio": 0.917
   },
   "publicdata": {
    "level": "ok",
    "count": 8,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-20T08:55:33+09:00",
+   "fetched_at": "2026-12-21T09:30:50+09:00",
    "repeat_ratio": 1.0
   },
   "leisure": {
    "level": "warn",
-   "count": 27,
+   "count": 26,
    "warn": [
     "고캠핑 API: 키 없음(DATA_GO_KR_KEY)",
-    "어제와 동일 85%"
+    "어제와 동일 62%"
    ],
    "block": [],
-   "fetched_at": "2026-12-20T08:55:36+09:00",
-   "repeat_ratio": 0.852
+   "fetched_at": "2026-12-21T09:30:54+09:00",
+   "repeat_ratio": 0.615
   }
  },
  "must_know": [
   {
    "module": "news",
    "item_ids": [
-    "dff5069f097d7b4f"
+    "d5959bc1e4f2c19b"
    ],
-   "title": "“트럼프, 극단적 거래주의로 회귀…전작권 전환에도 대가 요구할 수도”",
-   "url": "https://www.hani.co.kr/arti/international/america/1292756.html",
-   "why": "매체 2곳 · 경제·국제",
-   "score": 9
+   "title": "12월 1~20일 수출 789억 달러로 역대 최대...반도체 237% 급증",
+   "url": "https://www.chosun.com/economy/economy_general/2026/12/21/KXOPPMGE5ZAYRBZD4DEF3IT6MU/",
+   "why": "매체 2곳 · IT·경제·신기술",
+   "score": 13
   },
   {
    "module": "news",
    "item_ids": [
-    "b9953681ca24b4c4"
+    "31141fb0bc4145a6"
    ],
-   "title": "10만원인 주식, 권리는 고작 40원? … ELW, 주가 올라도 돈 잃는 이유",
-   "url": "https://www.mk.co.kr/news/economy/12237893",
+   "title": "공공기관 지방 이전과 엔비디아 AI칩 수출통제까지 이시각 주요뉴스 - 연합인포맥스",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sUm5aOW1ucDJJbkhSNUZlb1NKSFBwWTk2YUFIMUh0M3J5MDkyMVhtUDlWNG0tSzJXemtiMTBsQS1JUEM0OXZVcDFIYlMtTnJYWWZHajh5QWN1dnM0WC1rcG1LYUhyWnk1NzZla1ZmX3PSAXRBVV95cUxOMExFOUdUXzRVem5QVE9KU01NZFMxUEVVSkdNTW9kOUZKUnc2X3VFM1YwaV9yQmZtQWhJQmhJLXRWWU5KX3BNcVBqbmlpamVrZ0kwSE9EMmsyVm1BV3FYNWR2SXotVS1Cd0V0NXY0eF9LQUFEcg?oc=5",
+   "why": "매체 1곳 · AI·IT·경제",
+   "score": 10
+  },
+  {
+   "module": "news",
+   "item_ids": [
+    "f002853046a92f83"
+   ],
+   "title": "한은 “긴축 이어가면 2028년 물가 안정”…반도체 호황이 변수",
+   "url": "https://www.donga.com/news/Economy/article/all/20261221/135232975/1",
+   "why": "매체 1곳 · IT·경제·신기술",
+   "score": 10
+  },
+  {
+   "module": "news",
+   "item_ids": [
+    "2010fe21c84eb418"
+   ],
+   "title": "교육은 그대로인데, AI만 윤리적으로?",
+   "url": "https://www.hani.co.kr/arti/economy/it/1292879.html",
    "why": "매체 1곳 · AI·IT",
    "score": 8
   },
   {
    "module": "news",
    "item_ids": [
-    "bfcd69f127696927"
+    "ea9674764b12e106"
    ],
-   "title": "AI의 “추천해요” 번역했더니…“네까짓 게 안사고 배겨?”였다 [Book]",
-   "url": "https://www.mk.co.kr/news/culture/12238466",
-   "why": "매체 1곳 · AI·IT·사회",
+   "title": "5대 은행 자영업자 대출 연체액 45% 늘어…부동산업은 두 배로",
+   "url": "https://www.khan.co.kr/article/202612210811001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "why": "매체 1곳 · 경제·부동산",
    "score": 8
-  },
-  {
-   "module": "news",
-   "item_ids": [
-    "4209e3c43a06f33a"
-   ],
-   "title": "BTS “무분별 폭력 희생 안 돼”…‘뉴욕 지하철 사망’ 재키 량 추모 - 한겨레",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5MRjl1SWJBdmtvZ0ttYlRRel93VEdmTUhUcmkyTEx6RDRlQW5waDNyNU1IZUtuS0JrcWlQaVQxVGdValVmXzY0U042Ukl0OVhTU3hXSk8ybGVMd094cEFidGlsaDdOVFJVVEtXLUZ0SlNWUQ?oc=5",
-   "why": "매체 2곳 · 국제",
-   "score": 7
-  },
-  {
-   "module": "news",
-   "item_ids": [
-    "16998702e9bec751"
-   ],
-   "title": "美, 세르비아 공장 폭발 배후로 러시아 지목… 우크라이나 무기 지원 보복 정황 - Chosunbiz",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPT2NkdnktaTdtcmFGNExiRTRQSE1EdU5mNWo1cGZKcnNmcGxVQU5OTlZwUHVPLWJCUVRqOGJNckRlV1FOaTBlaDJIRXJpUE14eFZ2ekhrcmYzS0lEb2dmVXNfWlBFczNyNnRrdHE5T2ZoY21BVTVqZWVwVnRrd3BfOXFvd01CaVlQZVNzc0dBdUNTTVpESmE1OEhDaUNsZ9IBsgFBVV95cUxPZmhuc0x3T2dhQk92a1Y2UlRkbF9paDBVLWtROTJXaXVNMVRYbXJkM0dLT2xoNzRSNk8xd3VLT2daOFgzUlFLRmdlUVdlZl9PUHB2LUxoVm5ibkQwb1lHZGxlOVkwWmRnYmR1V1poRkxOd256MzZqaEItcUZpZmNWTmhNNDFYQjAzREpYSWtTQlZwejFrRFJ0ZGU1MHQzMjFiTWpfaEoxVmw1OXJSZ0RzWnNn?oc=5",
-   "why": "매체 2곳 · 국제·사회",
-   "score": 7
   }
  ],
  "banned_hits": 0
