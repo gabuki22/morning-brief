@@ -1,6 +1,6 @@
 {
  "module": "crypto",
- "fetched_at": "2026-12-21T09:30:36+09:00",
+ "fetched_at": "2026-12-22T11:44:27+09:00",
  "source": {
   "name": "CoinGecko + Upbit + Bithumb + Binance",
   "url": "https://www.coingecko.com/ko",
@@ -9,23 +9,19 @@
  "items": [
   {
    "id": "e8a3d105df1c968b",
-   "title": "Bitcoin (BTC) ₩62,153,967",
+   "title": "Bitcoin (BTC) ₩60,875,612",
    "url": "https://www.coingecko.com/en/coins/bitcoin",
-   "published_at": "2026-12-21",
-   "summary": "24시간 -1.34% · 7일 -2.87% · 시총 1위 · 빗썸 ₩62,884,000",
+   "published_at": "2026-12-22",
+   "summary": "24시간 -0.74% · 7일 -1.63% · 시총 1위 · 빗썸 ₩61,758,000",
    "tags": [
     "코인"
    ],
    "metrics": {
-    "last": 62153967,
-    "chg_1d": -1.34,
-    "chg_7d": -2.87,
+    "last": 60875612,
+    "chg_1d": -0.74,
+    "chg_7d": -1.63,
     "market_cap_rank": 1,
     "series": [
-     [
-      "2026-11-22",
-      83560000.0
-     ],
      [
       "2026-11-23",
       83726000.0
@@ -140,35 +136,35 @@
      ],
      [
       "2026-12-21",
-      62826000.0
+      61074000.0
+     ],
+     [
+      "2026-12-22",
+      61716000.0
      ]
     ],
-    "bithumb_krw": 62884000.0,
+    "bithumb_krw": 61758000.0,
     "news": []
    },
    "is_new": false,
-   "streak_days": 80,
+   "streak_days": 81,
    "source_name": "CoinGecko"
   },
   {
    "id": "18c91f56d2cb940c",
-   "title": "Ethereum (ETH) ₩2,060,906",
+   "title": "Ethereum (ETH) ₩2,010,348",
    "url": "https://www.coingecko.com/en/coins/ethereum",
-   "published_at": "2026-12-21",
-   "summary": "24시간 -1.66% · 7일 +4.62% · 시총 2위",
+   "published_at": "2026-12-22",
+   "summary": "24시간 -0.22% · 7일 +6.83% · 시총 2위",
    "tags": [
     "코인"
    ],
    "metrics": {
-    "last": 2060906,
-    "chg_1d": -1.66,
-    "chg_7d": 4.62,
+    "last": 2010348,
+    "chg_1d": -0.22,
+    "chg_7d": 6.83,
     "market_cap_rank": 2,
     "series": [
-     [
-      "2026-11-22",
-      2352000.0
-     ],
      [
       "2026-11-23",
       2336000.0
@@ -283,94 +279,94 @@
      ],
      [
       "2026-12-21",
-      2083000.0
+      2016000.0
+     ],
+     [
+      "2026-12-22",
+      2040000.0
      ]
     ],
     "news": []
    },
    "is_new": false,
-   "streak_days": 80,
+   "streak_days": 81,
    "source_name": "CoinGecko"
   },
   {
    "id": "d543144fb48fe97c",
-   "title": "Tether (USDT) ₩1,344",
+   "title": "Tether (USDT) ₩1,337",
    "url": "https://www.coingecko.com/en/coins/tether",
-   "published_at": "2026-12-21",
-   "summary": "24시간 +0.07% · 7일 +0.00% · 시총 3위",
+   "published_at": "2026-12-22",
+   "summary": "24시간 -0.07% · 7일 -0.01% · 시총 3위",
    "tags": [
     "코인"
    ],
    "metrics": {
-    "last": 1343.71,
-    "chg_1d": 0.07,
-    "chg_7d": 0.0,
+    "last": 1337.02,
+    "chg_1d": -0.07,
+    "chg_7d": -0.01,
     "market_cap_rank": 3,
     "news": []
    },
    "is_new": false,
-   "streak_days": 80,
+   "streak_days": 81,
    "source_name": "CoinGecko"
   },
   {
    "id": "874db4135e3e22c0",
-   "title": "USDC (USDC) ₩1,344",
+   "title": "USDC (USDC) ₩1,338",
    "url": "https://www.coingecko.com/en/coins/usd-coin",
-   "published_at": "2026-12-21",
-   "summary": "24시간 +0.06% · 7일 +0.01% · 시총 4위",
+   "published_at": "2026-12-22",
+   "summary": "24시간 -0.04% · 7일 +0.00% · 시총 4위",
    "tags": [
     "코인"
    ],
    "metrics": {
-    "last": 1343.97,
-    "chg_1d": 0.06,
-    "chg_7d": 0.01,
+    "last": 1337.69,
+    "chg_1d": -0.04,
+    "chg_7d": 0.0,
     "market_cap_rank": 4,
     "news": []
    },
    "is_new": false,
-   "streak_days": 80,
+   "streak_days": 81,
    "source_name": "CoinGecko"
   },
   {
    "id": "651e4d5f72f77bc5",
-   "title": "BNB (BNB) ₩605,259",
+   "title": "BNB (BNB) ₩595,651",
    "url": "https://www.coingecko.com/en/coins/binancecoin",
-   "published_at": "2026-12-21",
-   "summary": "24시간 -0.56% · 7일 +0.22% · 시총 5위",
+   "published_at": "2026-12-22",
+   "summary": "24시간 -0.10% · 7일 +1.19% · 시총 5위",
    "tags": [
     "코인"
    ],
    "metrics": {
-    "last": 605259,
-    "chg_1d": -0.56,
-    "chg_7d": 0.22,
+    "last": 595651,
+    "chg_1d": -0.1,
+    "chg_7d": 1.19,
     "market_cap_rank": 5,
     "news": []
    },
    "is_new": false,
-   "streak_days": 80,
+   "streak_days": 81,
    "source_name": "CoinGecko"
   },
   {
    "id": "a73d767e1f056bc6",
-   "title": "XRP (XRP) ₩1,042",
+   "title": "XRP (XRP) ₩1,011",
    "url": "https://www.coingecko.com/en/coins/ripple",
-   "published_at": "2026-12-21",
-   "summary": "24시간 -1.89% · 7일 -1.03% · 시총 6위",
+   "published_at": "2026-12-22",
+   "summary": "24시간 -1.54% · 7일 +0.48% · 시총 6위",
    "tags": [
     "코인"
    ],
    "metrics": {
-    "last": 1042.18,
-    "chg_1d": -1.89,
-    "chg_7d": -1.03,
+    "last": 1010.95,
+    "chg_1d": -1.54,
+    "chg_7d": 0.48,
     "market_cap_rank": 6,
     "series": [
-     [
-      "2026-11-22",
-      1266.0
-     ],
      [
       "2026-11-23",
       1285.0
@@ -485,34 +481,34 @@
      ],
      [
       "2026-12-21",
-      1052.0
+      1023.0
+     ],
+     [
+      "2026-12-22",
+      1025.0
      ]
     ],
     "news": []
    },
    "is_new": false,
-   "streak_days": 80,
+   "streak_days": 81,
    "source_name": "CoinGecko"
   },
   {
    "id": "573eb6ed2f47508a",
-   "title": "Solana (SOL) ₩79,613",
+   "title": "Solana (SOL) ₩77,676",
    "url": "https://www.coingecko.com/en/coins/solana",
-   "published_at": "2026-12-21",
-   "summary": "24시간 -1.38% · 7일 +3.22% · 시총 7위",
+   "published_at": "2026-12-22",
+   "summary": "24시간 -1.37% · 7일 +3.16% · 시총 7위",
    "tags": [
     "코인"
    ],
    "metrics": {
-    "last": 79613,
-    "chg_1d": -1.38,
-    "chg_7d": 3.22,
+    "last": 77676,
+    "chg_1d": -1.37,
+    "chg_7d": 3.16,
     "market_cap_rank": 7,
     "series": [
-     [
-      "2026-11-22",
-      96450.0
-     ],
      [
       "2026-11-23",
       98400.0
@@ -627,73 +623,77 @@
      ],
      [
       "2026-12-21",
-      80450.0
+      78700.0
+     ],
+     [
+      "2026-12-22",
+      78850.0
      ]
     ],
     "news": []
    },
    "is_new": false,
-   "streak_days": 80,
+   "streak_days": 81,
    "source_name": "CoinGecko"
   },
   {
    "id": "f468bf6a4153c2a9",
-   "title": "Figure Heloc (FIGR_HELOC) ₩1,446",
+   "title": "Figure Heloc (FIGR_HELOC) ₩1,340",
    "url": "https://www.coingecko.com/en/coins/figure-heloc",
-   "published_at": "2026-12-21",
-   "summary": "24시간 +1.00% · 7일 +0.95% · 시총 8위",
+   "published_at": "2026-12-22",
+   "summary": "24시간 +0.00% · 7일 -0.13% · 시총 8위",
    "tags": [
     "코인"
    ],
    "metrics": {
-    "last": 1445.67,
-    "chg_1d": 1.0,
-    "chg_7d": 0.95,
+    "last": 1339.89,
+    "chg_1d": 0.0,
+    "chg_7d": -0.13,
     "market_cap_rank": 8,
     "news": []
    },
    "is_new": false,
-   "streak_days": 80,
+   "streak_days": 81,
    "source_name": "CoinGecko"
   },
   {
    "id": "4be1c74bd1e2a3d3",
-   "title": "TRON (TRX) ₩376",
+   "title": "TRON (TRX) ₩372",
    "url": "https://www.coingecko.com/en/coins/tron",
-   "published_at": "2026-12-21",
-   "summary": "24시간 -1.04% · 7일 +1.32% · 시총 9위",
+   "published_at": "2026-12-22",
+   "summary": "24시간 -0.56% · 7일 -0.48% · 시총 9위",
    "tags": [
     "코인"
    ],
    "metrics": {
-    "last": 376.11,
-    "chg_1d": -1.04,
-    "chg_7d": 1.32,
+    "last": 372.19,
+    "chg_1d": -0.56,
+    "chg_7d": -0.48,
     "market_cap_rank": 9,
     "news": []
    },
    "is_new": false,
-   "streak_days": 80,
+   "streak_days": 81,
    "source_name": "CoinGecko"
   },
   {
    "id": "57aa32c31d992222",
-   "title": "Hyperliquid (HYPE) ₩90,126",
+   "title": "Hyperliquid (HYPE) ₩87,389",
    "url": "https://www.coingecko.com/en/coins/hyperliquid",
-   "published_at": "2026-12-21",
-   "summary": "24시간 +0.48% · 7일 +9.05% · 시총 10위",
+   "published_at": "2026-12-22",
+   "summary": "24시간 -3.18% · 7일 +7.46% · 시총 10위",
    "tags": [
     "코인"
    ],
    "metrics": {
-    "last": 90126,
-    "chg_1d": 0.48,
-    "chg_7d": 9.05,
+    "last": 87389,
+    "chg_1d": -3.18,
+    "chg_7d": 7.46,
     "market_cap_rank": 10,
     "news": []
    },
    "is_new": false,
-   "streak_days": 15,
+   "streak_days": 16,
    "source_name": "CoinGecko"
   }
  ],
