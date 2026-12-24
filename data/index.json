@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-23T10:28:36+09:00",
- "date": "2026-12-23",
+ "built_at": "2026-12-24T10:34:32+09:00",
+ "date": "2026-12-24",
  "site": {
   "title": "모닝브리프",
   "locations": [
@@ -55,7 +55,7 @@
    "count": 7,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-23T10:28:16+09:00",
+   "fetched_at": "2026-12-24T10:34:06+09:00",
    "repeat_ratio": 0.857
   },
   "fx": {
@@ -63,7 +63,7 @@
    "count": 3,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-23T10:28:16+09:00",
+   "fetched_at": "2026-12-24T10:34:06+09:00",
    "repeat_ratio": 1.0
   },
   "news": {
@@ -71,7 +71,7 @@
    "count": 135,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-23T10:28:21+09:00",
+   "fetched_at": "2026-12-24T10:34:13+09:00",
    "repeat_ratio": 0.0
   },
   "markets": {
@@ -79,7 +79,7 @@
    "count": 5,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-23T10:28:22+09:00",
+   "fetched_at": "2026-12-24T10:34:13+09:00",
    "repeat_ratio": 1.0
   },
   "crypto": {
@@ -87,108 +87,107 @@
    "count": 10,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-23T10:28:24+09:00",
+   "fetched_at": "2026-12-24T10:34:15+09:00",
    "repeat_ratio": 1.0
   },
   "realestate": {
    "level": "warn",
-   "count": 24,
+   "count": 20,
    "warn": [
-    "LH·온비드 공공데이터 API: 키 없음(DATA_GO_KR_KEY) — 뉴스·바로가기만",
-    "어제와 동일 21%"
+    "LH·온비드 공공데이터 API: 키 없음(DATA_GO_KR_KEY) — 뉴스·바로가기만"
    ],
    "block": [],
-   "fetched_at": "2026-12-23T10:28:28+09:00",
-   "repeat_ratio": 0.208
+   "fetched_at": "2026-12-24T10:34:20+09:00",
+   "repeat_ratio": 0.15
   },
   "it": {
    "level": "ok",
    "count": 60,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-23T10:28:30+09:00",
+   "fetched_at": "2026-12-24T10:34:23+09:00",
    "repeat_ratio": 0.0
   },
   "auto": {
    "level": "warn",
    "count": 60,
    "warn": [
-    "어제와 동일 67%"
+    "어제와 동일 73%"
    ],
    "block": [],
-   "fetched_at": "2026-12-23T10:28:33+09:00",
-   "repeat_ratio": 0.667
+   "fetched_at": "2026-12-24T10:34:28+09:00",
+   "repeat_ratio": 0.733
   },
   "publicdata": {
    "level": "ok",
    "count": 8,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-23T10:28:34+09:00",
+   "fetched_at": "2026-12-24T10:34:29+09:00",
    "repeat_ratio": 1.0
   },
   "leisure": {
    "level": "warn",
-   "count": 28,
+   "count": 29,
    "warn": [
     "고캠핑 API: 키 없음(DATA_GO_KR_KEY)",
-    "어제와 동일 64%"
+    "어제와 동일 90%"
    ],
    "block": [],
-   "fetched_at": "2026-12-23T10:28:36+09:00",
-   "repeat_ratio": 0.643
+   "fetched_at": "2026-12-24T10:34:32+09:00",
+   "repeat_ratio": 0.897
   }
  },
  "must_know": [
   {
    "module": "news",
    "item_ids": [
-    "76865a73c90ebda1"
+    "9edbb1dcc3a2fcfa"
    ],
-   "title": "[속보] 산은·수은·기은 '3대 국책은행', 금감원 등 서울 잔류",
-   "url": "https://www.hankyung.com/article/2026122372307",
-   "why": "매체 3곳 · 경제",
+   "title": "소비심리 석 달 연속 악화… 집값 상승 기대도 크게 꺾여",
+   "url": "https://www.chosun.com/economy/stock-finance/2026/12/24/ZR5N2RPRTRFOJB55PRCXAFBMXM/",
+   "why": "매체 1곳 · IT·경제·부동산",
    "score": 12
   },
   {
    "module": "news",
    "item_ids": [
-    "1f0d32d50f429afa"
+    "69180c6c925a0b1d"
    ],
-   "title": "경찰, 연세대 수시 논술 ‘AI 안경’ 부정행위 수사",
-   "url": "https://www.hani.co.kr/arti/society/society_general/1293270.html",
-   "why": "매체 2곳 · AI·IT·사회",
-   "score": 11
+   "title": "[1보] 대법 \"최태원, 노소영에 9천440억원 현금 지급\" 확정",
+   "url": "https://www.yna.co.kr/view/AKR20261224057300004",
+   "why": "매체 3곳",
+   "score": 10
   },
   {
    "module": "news",
    "item_ids": [
-    "08e95f8c4cf9ec5d"
+    "1dcede2f96aa48e9"
    ],
-   "title": "美 대중 반도체 수출 규제에 코스피 하락…외인 13거래일 연속 '팔자' - 머니투데이",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SRV9aQUNqRWk4SFNMVEpXYS1UVmxZMFA3cEh3OE9vZm5xOGtCVkpmQXBwa19jVmhJcTdmUGpXMGxPeU9sTDBfckxRdThxUVEwRE1WVVFnYVY3SGFuY0R4ZjYxZThwQTRY0gFuQVVfeXFMTUNtVEJmN2JjOFVlclp6RnFhU2dLVHk0LXotRnA0LXBTN25pT2xScTItQ1hsUXp3RmZYLWd5VGlYY2RGT3hoaHBGRWNtQjZrLUpaRmhaWnhnSHRnWGo4RkxQQWMxUTd0VTQzZUpQQ0E?oc=5",
+   "title": "“AI로 일자리 사라지면 직무전환 교육은?” AI 녹서 국민 질문 1위",
+   "url": "https://www.khan.co.kr/article/202612241014001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
    "why": "매체 1곳 · AI·IT·경제",
    "score": 10
   },
   {
    "module": "news",
    "item_ids": [
-    "15c3a9030e4c3912"
+    "d1e5848fad1fc592"
    ],
-   "title": "코스피, 美 반도체주 급락에도 2.6% 급등…5,300선 회복 - 연합인포맥스",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kb3RFX0VEX2lLZEkzaXI5LS1MTjQxUkNGaTkxR3pKNnpzaUxrQW51U1Jtbi1WaFRMZUpCSzBBMTYyRXQzSVVORDhRWW1rUzVDVGxtcEFYeUtLZUJmQVVYVmV5UW1DVnJmNlM4MmNfeF8?oc=5",
-   "why": "매체 1곳 · IT·경제·국제",
+   "title": "[경제스냅] 예보, 대화형 인공지능 서비스 '예솜AI' 선보여",
+   "url": "https://www.yna.co.kr/view/AKR20261224056000002",
+   "why": "매체 1곳 · AI·IT·경제",
    "score": 10
   },
   {
-   "module": "crypto",
+   "module": "news",
    "item_ids": [
-    "e8a3d105df1c968b"
+    "aa96252663d17b73"
    ],
-   "title": "Bitcoin (BTC) ₩63,375,921",
-   "url": "https://www.coingecko.com/en/coins/bitcoin",
-   "why": "큰 변동 · 24시간 +5.84% · 7일 +7.31% · 시총 1위 · 빗썸 ₩63,933,000 · 이슈: 코인 베이스, 수탁 자산 76% 양자내성 확보…비트 코인 적용률 92%",
-   "score": 0
+   "title": "[속보] 법원, 배현진 ‘당원권 1년 정지’ 징계 ‘무효’ 판단",
+   "url": "https://www.hani.co.kr/arti/society/society_general/1293490.html",
+   "why": "매체 4곳 · 사회·정치",
+   "score": 9
   }
  ],
  "banned_hits": 0

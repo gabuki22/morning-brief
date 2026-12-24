@@ -1,12 +1,71 @@
 {
  "module": "leisure",
- "fetched_at": "2026-12-23T10:28:36+09:00",
+ "fetched_at": "2026-12-24T10:34:32+09:00",
  "source": {
   "name": "Naver 뉴스 검색 + 고캠핑",
   "url": "https://www.gocamping.or.kr/",
   "kind": "api"
  },
  "items": [
+  {
+   "id": "15527de76c37b8b9",
+   "title": "[패트롤] 이천시-경기광주시-성남시-여주시-용인시",
+   "url": "https://www.ekn.kr/web/view.php?key=20261224023587622",
+   "published_at": "2026-12-24T01:06:00+09:00",
+   "summary": "경기광주역~용인 남사 37.97㎞ 국가철도망 신규 사업 반영·JTX 민자 적격성조사 신속 추진 촉구 광주... 금은모래 캠핑장 방문객들에게 특별한 추억과 경품 혜택을 제공하는 고객 참여 행사를 마련했다. 여주도시공사...",
+   "tags": [
+    "캠핑",
+    "신규 캠핑장"
+   ],
+   "metrics": {},
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "Naver 뉴스"
+  },
+  {
+   "id": "482295a98f10077e",
+   "title": "고캠핑 — 전국 캠핑장 검색",
+   "url": "https://www.gocamping.or.kr/",
+   "published_at": "2026-12-24",
+   "summary": "한국관광공사 등록 캠핑장",
+   "tags": [
+    "바로가기"
+   ],
+   "metrics": {},
+   "is_new": false,
+   "streak_days": 95,
+   "source_name": "바로가기"
+  },
+  {
+   "id": "04e47676eda35764",
+   "title": "[경북시군소식]영천시의회, 한국마사회 영천 유치에 큰 역할 등",
+   "url": "https://www.wikitree.co.kr/articles/1185760",
+   "published_at": "2026-12-23T14:58:00+09:00",
+   "summary": "이어 9월 ‘렛츠런파크 영천’이 성공적으로 개장 하자, 의회는 이를 본사 이전의 당위성을 증명하는 핵심... 이외 구미 대표 명소 낙동강 캠핑장 , 구미에코랜드 등을 방문해 구미 명소 즐기기와 구미라면축제 즐기기도...",
+   "tags": [
+    "캠핑",
+    "캠핑장 개장"
+   ],
+   "metrics": {},
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "Naver 뉴스"
+  },
+  {
+   "id": "2dd7bed767b0fd41",
+   "title": "구미시, 반도체 폐기물로 이차전지 소재 만든다...354억 전액 국비 녹색...",
+   "url": "https://www.pressian.com/pages/articles/2026122309335727316?utm_source=naver&utm_medium=search",
+   "published_at": "2026-12-23T12:06:00+09:00",
+   "summary": "당시 기후부는 녹색융합클러스터 기본계획에 구미를 신규 사업 대상지로 반영했다. 이후 조성계획과 단계별... ◆ 낙동강 캠핑장 부터 라면축제까지...구미의 매력 재발견 아홉 번째는 '구미 명소 즐기기'로, 낙동강...",
+   "tags": [
+    "캠핑",
+    "신규 캠핑장"
+   ],
+   "metrics": {},
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "Naver 뉴스"
+  },
   {
    "id": "4b060eea4eb4e777",
    "title": "[한국 명(소)장(인)을 찾아서-286] 감악산 정상에 펼쳐지는 보랏빛 가을...",
@@ -18,8 +77,8 @@
     "캠핑장 개장"
    ],
    "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
+   "is_new": false,
+   "streak_days": 2,
    "source_name": "Naver 뉴스"
   },
   {
@@ -33,8 +92,8 @@
     "글램핑 오픈"
    ],
    "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
+   "is_new": false,
+   "streak_days": 2,
    "source_name": "Naver 뉴스"
   },
   {
@@ -48,23 +107,9 @@
     "글램핑 오픈"
    ],
    "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "Naver 뉴스"
-  },
-  {
-   "id": "482295a98f10077e",
-   "title": "고캠핑 — 전국 캠핑장 검색",
-   "url": "https://www.gocamping.or.kr/",
-   "published_at": "2026-12-23",
-   "summary": "한국관광공사 등록 캠핑장",
-   "tags": [
-    "바로가기"
-   ],
-   "metrics": {},
    "is_new": false,
-   "streak_days": 94,
-   "source_name": "바로가기"
+   "streak_days": 2,
+   "source_name": "Naver 뉴스"
   },
   {
    "id": "2c96bf87356c70ec",
@@ -77,8 +122,8 @@
     "글램핑 오픈"
    ],
    "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
+   "is_new": false,
+   "streak_days": 2,
    "source_name": "Naver 뉴스"
   },
   {
@@ -92,8 +137,8 @@
     "캠핑장 개장"
    ],
    "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
+   "is_new": false,
+   "streak_days": 2,
    "source_name": "Naver 뉴스"
   },
   {
@@ -107,8 +152,8 @@
     "글램핑 오픈"
    ],
    "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
+   "is_new": false,
+   "streak_days": 2,
    "source_name": "Naver 뉴스"
   },
   {
@@ -122,8 +167,8 @@
     "신규 캠핑장"
    ],
    "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
+   "is_new": false,
+   "streak_days": 2,
    "source_name": "Naver 뉴스"
   },
   {
@@ -137,8 +182,8 @@
     "글램핑 오픈"
    ],
    "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
+   "is_new": false,
+   "streak_days": 2,
    "source_name": "Naver 뉴스"
   },
   {
@@ -152,8 +197,8 @@
     "신규 캠핑장"
    ],
    "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
+   "is_new": false,
+   "streak_days": 2,
    "source_name": "Naver 뉴스"
   },
   {
@@ -167,8 +212,8 @@
     "신규 캠핑장"
    ],
    "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
+   "is_new": false,
+   "streak_days": 2,
    "source_name": "Naver 뉴스"
   },
   {
@@ -183,7 +228,7 @@
    ],
    "metrics": {},
    "is_new": false,
-   "streak_days": 2,
+   "streak_days": 3,
    "source_name": "Naver 뉴스"
   },
   {
@@ -198,7 +243,7 @@
    ],
    "metrics": {},
    "is_new": false,
-   "streak_days": 2,
+   "streak_days": 3,
    "source_name": "Naver 뉴스"
   },
   {
@@ -213,7 +258,7 @@
    ],
    "metrics": {},
    "is_new": false,
-   "streak_days": 2,
+   "streak_days": 3,
    "source_name": "Naver 뉴스"
   },
   {
@@ -228,7 +273,7 @@
    ],
    "metrics": {},
    "is_new": false,
-   "streak_days": 2,
+   "streak_days": 3,
    "source_name": "Naver 뉴스"
   },
   {
@@ -243,7 +288,7 @@
    ],
    "metrics": {},
    "is_new": false,
-   "streak_days": 2,
+   "streak_days": 3,
    "source_name": "Naver 뉴스"
   },
   {
@@ -258,22 +303,7 @@
    ],
    "metrics": {},
    "is_new": false,
-   "streak_days": 2,
-   "source_name": "Naver 뉴스"
-  },
-  {
-   "id": "7350aaa59c7ae1bf",
-   "title": "전북특별자치도, '부안 줄포만, 국가생태관광지역 신규 지정되다'",
-   "url": "http://www.queen.co.kr/news/articleView.html?idxno=468314",
-   "published_at": "2026-12-21T17:00:00+09:00",
-   "summary": "숙박시설과 캠핑장 등을 조성하는 약 100억 원 규모의 에코촌 사업에도 신청할 수 있게 됐다. 고창 운곡습지의 '오감만족 동행'은 올해 처음 도입된 국가 우수생태관광프로그램 인증 대상 전국 5곳에 포함됐다. 주변 6개...",
-   "tags": [
-    "캠핑",
-    "신규 캠핑장"
-   ],
-   "metrics": {},
-   "is_new": false,
-   "streak_days": 2,
+   "streak_days": 3,
    "source_name": "Naver 뉴스"
   },
   {
@@ -288,7 +318,7 @@
    ],
    "metrics": {},
    "is_new": false,
-   "streak_days": 2,
+   "streak_days": 3,
    "source_name": "Naver 뉴스"
   },
   {
@@ -303,22 +333,7 @@
    ],
    "metrics": {},
    "is_new": false,
-   "streak_days": 2,
-   "source_name": "Naver 뉴스"
-  },
-  {
-   "id": "522468c246b36d62",
-   "title": "전주시, 청년참여예산 지원사업 성과공유회…임실군, 크리스마스 테마...",
-   "url": "https://www.sisaon.co.kr/news/articleView.html?idxno=207121",
-   "published_at": "2026-12-21T10:52:00+09:00",
-   "summary": "장수군, 2028~2029년 국·도비 신규 사업 32건 발굴 장수군은 군청 회의실에서 최훈식 군수 주재로 국·과장 등... 옥산파크골프장 조성사업에 대해서는 기존 캠핑장 의 용도 변경 타당성과 부지의 장기적인 활용방안에 대한...",
-   "tags": [
-    "캠핑",
-    "신규 캠핑장"
-   ],
-   "metrics": {},
-   "is_new": false,
-   "streak_days": 2,
+   "streak_days": 3,
    "source_name": "Naver 뉴스"
   },
   {
@@ -333,7 +348,7 @@
    ],
    "metrics": {},
    "is_new": false,
-   "streak_days": 3,
+   "streak_days": 4,
    "source_name": "Naver 뉴스"
   },
   {
@@ -341,14 +356,14 @@
    "title": "성낙인 창녕군수 \"우포늪 야영장, 새로운 관광 명소로 육성\"",
    "url": "https://www.pressian.com/pages/articles/2026121816391445077?utm_source=naver&utm_medium=search",
    "published_at": "2026-12-21T07:34:00+09:00",
-   "summary": "오토 캠핑장 ·글램핑·카라반 등 27면·동 갖춰...체류형 생태관광 거점 기대 경남 창녕군이 우포늪의... 하면서 \"이번 개장 이 지역 관광에 새로운 활력을 불어넣고 지역경제 활성화로 이어지기를 기대한다\"고 강조했다.",
+   "summary": "오토캠핑장 ·글램핑·카라반 등 27면·동 갖춰...체류형 생태관광 거점 기대 경남 창녕군이 우포늪의 자연경관을 활용한 체류형 관광 기반시설인 우포늪 야영장을 조성하고 본격적인 운영에 들어간다고 17일 밝혔다. 우포늪...",
    "tags": [
     "캠핑",
-    "캠핑장 개장"
+    "오토캠핑장"
    ],
    "metrics": {},
    "is_new": false,
-   "streak_days": 3,
+   "streak_days": 4,
    "source_name": "Naver 뉴스"
   },
   {
@@ -363,7 +378,7 @@
    ],
    "metrics": {},
    "is_new": false,
-   "streak_days": 3,
+   "streak_days": 4,
    "source_name": "Naver 뉴스"
   },
   {
@@ -378,7 +393,7 @@
    ],
    "metrics": {},
    "is_new": false,
-   "streak_days": 3,
+   "streak_days": 4,
    "source_name": "Naver 뉴스"
   },
   {
@@ -393,7 +408,7 @@
    ],
    "metrics": {},
    "is_new": false,
-   "streak_days": 3,
+   "streak_days": 4,
    "source_name": "Naver 뉴스"
   },
   {
@@ -408,7 +423,7 @@
    ],
    "metrics": {},
    "is_new": false,
-   "streak_days": 6,
+   "streak_days": 7,
    "source_name": "Naver 뉴스"
   },
   {
@@ -423,16 +438,16 @@
    ],
    "metrics": {},
    "is_new": false,
-   "streak_days": 14,
+   "streak_days": 15,
    "source_name": "Naver 뉴스"
   }
  ],
  "status": {
   "ok": true,
-  "count": 28,
+  "count": 29,
   "warn": [
    "고캠핑 API: 키 없음(DATA_GO_KR_KEY)",
-   "어제와 동일 64%"
+   "어제와 동일 90%"
   ],
   "error": null,
   "level": "warn",
