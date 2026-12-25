@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-24T10:34:32+09:00",
- "date": "2026-12-24",
+ "built_at": "2026-12-25T10:27:09+09:00",
+ "date": "2026-12-25",
  "site": {
   "title": "모닝브리프",
   "locations": [
@@ -55,7 +55,7 @@
    "count": 7,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-24T10:34:06+09:00",
+   "fetched_at": "2026-12-25T10:26:51+09:00",
    "repeat_ratio": 0.857
   },
   "fx": {
@@ -63,7 +63,7 @@
    "count": 3,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-24T10:34:06+09:00",
+   "fetched_at": "2026-12-25T10:26:51+09:00",
    "repeat_ratio": 1.0
   },
   "news": {
@@ -71,15 +71,15 @@
    "count": 135,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-24T10:34:13+09:00",
-   "repeat_ratio": 0.0
+   "fetched_at": "2026-12-25T10:26:56+09:00",
+   "repeat_ratio": 0.007
   },
   "markets": {
    "level": "ok",
    "count": 5,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-24T10:34:13+09:00",
+   "fetched_at": "2026-12-25T10:26:56+09:00",
    "repeat_ratio": 1.0
   },
   "crypto": {
@@ -87,25 +87,26 @@
    "count": 10,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-24T10:34:15+09:00",
+   "fetched_at": "2026-12-25T10:26:58+09:00",
    "repeat_ratio": 1.0
   },
   "realestate": {
    "level": "warn",
-   "count": 20,
+   "count": 23,
    "warn": [
-    "LH·온비드 공공데이터 API: 키 없음(DATA_GO_KR_KEY) — 뉴스·바로가기만"
+    "LH·온비드 공공데이터 API: 키 없음(DATA_GO_KR_KEY) — 뉴스·바로가기만",
+    "어제와 동일 26%"
    ],
    "block": [],
-   "fetched_at": "2026-12-24T10:34:20+09:00",
-   "repeat_ratio": 0.15
+   "fetched_at": "2026-12-25T10:27:01+09:00",
+   "repeat_ratio": 0.261
   },
   "it": {
    "level": "ok",
    "count": 60,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-24T10:34:23+09:00",
+   "fetched_at": "2026-12-25T10:27:03+09:00",
    "repeat_ratio": 0.0
   },
   "auto": {
@@ -115,7 +116,7 @@
     "어제와 동일 73%"
    ],
    "block": [],
-   "fetched_at": "2026-12-24T10:34:28+09:00",
+   "fetched_at": "2026-12-25T10:27:05+09:00",
    "repeat_ratio": 0.733
   },
   "publicdata": {
@@ -123,71 +124,71 @@
    "count": 8,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-24T10:34:29+09:00",
+   "fetched_at": "2026-12-25T10:27:07+09:00",
    "repeat_ratio": 1.0
   },
   "leisure": {
    "level": "warn",
-   "count": 29,
+   "count": 30,
    "warn": [
     "고캠핑 API: 키 없음(DATA_GO_KR_KEY)",
-    "어제와 동일 90%"
+    "어제와 동일 83%"
    ],
    "block": [],
-   "fetched_at": "2026-12-24T10:34:32+09:00",
-   "repeat_ratio": 0.897
+   "fetched_at": "2026-12-25T10:27:09+09:00",
+   "repeat_ratio": 0.833
   }
  },
  "must_know": [
   {
    "module": "news",
    "item_ids": [
-    "9edbb1dcc3a2fcfa"
+    "7703e3e6a329f314"
    ],
-   "title": "소비심리 석 달 연속 악화… 집값 상승 기대도 크게 꺾여",
-   "url": "https://www.chosun.com/economy/stock-finance/2026/12/24/ZR5N2RPRTRFOJB55PRCXAFBMXM/",
-   "why": "매체 1곳 · IT·경제·부동산",
-   "score": 12
+   "title": "[부고] 박성재(로폼 AI센터장)씨 모친상",
+   "url": "https://www.hankyung.com/article/202612251860i",
+   "why": "매체 1곳 · AI·IT",
+   "score": 8
   },
   {
    "module": "news",
    "item_ids": [
-    "69180c6c925a0b1d"
+    "15b3fd36a876e2cd"
    ],
-   "title": "[1보] 대법 \"최태원, 노소영에 9천440억원 현금 지급\" 확정",
-   "url": "https://www.yna.co.kr/view/AKR20261224057300004",
-   "why": "매체 3곳",
-   "score": 10
+   "title": "삼성전자는 팔고 SK하이닉스는 샀다…반도체 투톱 경영진의 엇갈린 선택",
+   "url": "https://www.hankyung.com/article/202612241223i",
+   "why": "매체 1곳 · IT·신기술",
+   "score": 8
   },
   {
    "module": "news",
    "item_ids": [
-    "1dcede2f96aa48e9"
+    "a482f58c72675072"
    ],
-   "title": "“AI로 일자리 사라지면 직무전환 교육은?” AI 녹서 국민 질문 1위",
-   "url": "https://www.khan.co.kr/article/202612241014001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "why": "매체 1곳 · AI·IT·경제",
-   "score": 10
+   "title": "\"통장에 40만원 꽂힌다\"…AI 호황에 전국민 '보너스' 쏜다",
+   "url": "https://www.hankyung.com/article/2026122518547",
+   "why": "매체 1곳 · AI·IT",
+   "score": 8
   },
   {
    "module": "news",
    "item_ids": [
-    "d1e5848fad1fc592"
+    "c6cb316b76f1870a"
    ],
-   "title": "[경제스냅] 예보, 대화형 인공지능 서비스 '예솜AI' 선보여",
-   "url": "https://www.yna.co.kr/view/AKR20261224056000002",
-   "why": "매체 1곳 · AI·IT·경제",
-   "score": 10
+   "title": "‘승진 뇌물’ 6000만원 받은 농협 조합장 징역 5년 확정",
+   "url": "https://www.donga.com/news/Society/article/all/20261225/135265666/1",
+   "why": "매체 2곳 · 사회",
+   "score": 7
   },
   {
    "module": "news",
    "item_ids": [
-    "aa96252663d17b73"
+    "664e52bd175f89ee"
    ],
-   "title": "[속보] 법원, 배현진 ‘당원권 1년 정지’ 징계 ‘무효’ 판단",
-   "url": "https://www.hani.co.kr/arti/society/society_general/1293490.html",
-   "why": "매체 4곳 · 사회·정치",
-   "score": 9
+   "title": "삼성·현대차 '로봇 동맹' 시나리오…중국 제칠 승부수 [강경주의 테크X]",
+   "url": "https://www.hankyung.com/article/2026122497156",
+   "why": "매체 1곳 · 국제·신기술·자동차",
+   "score": 7
   }
  ],
  "banned_hits": 0

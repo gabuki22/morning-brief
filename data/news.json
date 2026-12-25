@@ -1,6 +1,6 @@
 {
  "module": "news",
- "fetched_at": "2026-12-24T10:34:13+09:00",
+ "fetched_at": "2026-12-25T10:26:56+09:00",
  "source": {
   "name": "매체 RSS 9곳",
   "url": "https://news.google.com/?hl=ko&gl=KR",
@@ -8,17 +8,17 @@
  },
  "items": [
   {
-   "id": "aa96252663d17b73",
-   "title": "[속보] 법원, 배현진 ‘당원권 1년 정지’ 징계 ‘무효’ 판단",
-   "url": "https://www.hani.co.kr/arti/society/society_general/1293490.html",
-   "published_at": "2026-12-24",
+   "id": "90484cd519a7a2ec",
+   "title": "충청권 대학 10여곳도 대법원장 탄핵 규탄 학생총회 예고",
+   "url": "https://www.hani.co.kr/arti/area/chungcheong/1293645.html",
+   "published_at": "2026-12-25",
    "summary": "",
    "tags": [
     "사회"
    ],
    "metrics": {
-    "cluster": 27,
-    "outlets": 4,
+    "cluster": 8,
+    "outlets": 3,
     "cluster_tags": [
      "사회",
      "정치"
@@ -29,192 +29,20 @@
    "source_name": "한겨레"
   },
   {
-   "id": "8e108530320a2a71",
-   "title": "[속보] 배현진, 당원권 정지 1년 징계 무효 소송 1심 승소",
-   "url": "https://www.chosun.com/politics/assembly/2026/12/24/B3NQQFUWVVEQZKPPCNMZIXMK2Y/",
-   "published_at": "2026-12-24T10:16:19+09:00",
-   "summary": "국민의힘이 배현진 의원에게 내린 당원권 정지 1년 징계에 대해 법원이 무효라고 판단했다.",
+   "id": "05f3417fa776bc18",
+   "title": "명지대, '대법원장 탄핵 규탄' 학생총회 28∼29일 예고",
+   "url": "https://www.yna.co.kr/view/AKR20261225020800004",
+   "published_at": "2026-12-25T09:44:55+09:00",
+   "summary": "(서울=연합뉴스) 이민영 기자 = 조희대 대법원장 탄핵소추를 둘러싼 대학가 움직임이 확산하는 가운데 명지대도 학생총회 개최를 예고했다.",
    "tags": [
-    "정치",
     "사회"
    ],
    "metrics": {
-    "cluster": 27,
-    "outlets": 4,
+    "cluster": 8,
+    "outlets": 3,
     "cluster_tags": [
      "사회",
      "정치"
-    ]
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "조선일보"
-  },
-  {
-   "id": "83f2dbe50f9c57e1",
-   "title": "[속보]‘당원권 1년 정지’ 배현진, 징계무효 소송 1심 승소",
-   "url": "https://www.khan.co.kr/article/202612241017001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "published_at": "2026-12-24T10:17:00+09:00",
-   "summary": "국민의힘 배현진 의원이 지난달 17일 국회 소통관에서 기자회견을 열고 자신에 대한 당 윤리위원회의 징계 조작 의혹을 제기하며 장동혁 대표의 해명을 촉구하고 있다. 연합뉴스배현진 국민의힘 의원이 당원권 1년 정지 처분을 무효로 해달라며 낸 소송 1심에서 승소했다.서울남부지법 민사합의15부",
-   "tags": [
-    "정치"
-   ],
-   "metrics": {
-    "cluster": 27,
-    "outlets": 4,
-    "cluster_tags": [
-     "사회",
-     "정치"
-    ]
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "경향신문"
-  },
-  {
-   "id": "b2fefe01327b71ca",
-   "title": "[속보]배현진, ‘당원권 1년 정지 무효’ 소송 1심 승소",
-   "url": "https://www.donga.com/news/Politics/article/all/20261224/135260607/1",
-   "published_at": "2026-12-24T10:19:00+09:00",
-   "summary": "법원이 국민의힘 배현진 의원에게 내려진 국민의힘 당원권 정지 1년의 징계가 무효라고 판단했다.서울남부지법 민사합의15부(부장판사 윤찬영)는 24일 배 의원이 국민의힘을 상대로 낸 징계무효확인 소송에서 원고 승소 판결했다. 소송 비용도 국민의힘이 부담하도록 했다.앞서 배 의원은 올해 1월",
-   "tags": [
-    "정치",
-    "사회"
-   ],
-   "metrics": {
-    "cluster": 27,
-    "outlets": 4,
-    "cluster_tags": [
-     "사회",
-     "정치"
-    ]
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "동아일보"
-  },
-  {
-   "id": "69180c6c925a0b1d",
-   "title": "[1보] 대법 \"최태원, 노소영에 9천440억원 현금 지급\" 확정",
-   "url": "https://www.yna.co.kr/view/AKR20261224057300004",
-   "published_at": "2026-12-24T10:24:27+09:00",
-   "summary": "(",
-   "tags": [],
-   "metrics": {
-    "cluster": 4,
-    "outlets": 3,
-    "cluster_tags": []
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "연합뉴스"
-  },
-  {
-   "id": "bb846f9291d7b946",
-   "title": "[속보]대법 “최태원, 노소영에 9440억원 현금 지급” 확정",
-   "url": "https://www.donga.com/news/Society/article/all/20261224/135260743/1",
-   "published_at": "2026-12-24T10:28:00+09:00",
-   "summary": "대법 “최태원, 노소영에 9440억원 현금 지급” 확정",
-   "tags": [],
-   "metrics": {
-    "cluster": 4,
-    "outlets": 3,
-    "cluster_tags": []
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "동아일보"
-  },
-  {
-   "id": "2bff9cee29ccb53f",
-   "title": "[속보] 대법 “최태원, 노소영에 9440억원 현금 지급” 확정",
-   "url": "https://www.mk.co.kr/news/society/12241997",
-   "published_at": "2026-12-24T19:26:54+09:00",
-   "summary": "",
-   "tags": [],
-   "metrics": {
-    "cluster": 4,
-    "outlets": 3,
-    "cluster_tags": []
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "매일경제"
-  },
-  {
-   "id": "252efc3d5e117809",
-   "title": "“담뱃불 실수” 주장 서대문 빌라 화재 피의자···경찰 “고의성” 판단 ‘방화 혐의’로 공소청 송치",
-   "url": "https://www.khan.co.kr/article/202612240957001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "published_at": "2026-12-24T09:57:00+09:00",
-   "summary": "서울 서대문구 주택에서 담배를 피우다 큰불을 낸 혐의를 받는 20대 여성 A씨가 지난 18일 서울서부지방법원에서 열린 구속 전 피의자 심문(영장실질심사)에 출석하고 있다. 연합뉴스화재로 입주자 2명 사망·5명 부상서울 서대문경찰서는 24일 자신이 거주하던 빌라에 불을 낸 20대 여성 A",
-   "tags": [
-    "사회"
-   ],
-   "metrics": {
-    "cluster": 53,
-    "outlets": 2,
-    "cluster_tags": [
-     "사회"
-    ]
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "경향신문"
-  },
-  {
-   "id": "5ef094c3d010c6f8",
-   "title": "[속보] 조희대 측 “재판관 기피 신청 보류, 직무정지 가처분은 추후 결론”",
-   "url": "https://www.chosun.com/national/court_law/2026/12/24/KBT3UFEJZFCXFBN6RU2B5ZKGQY/",
-   "published_at": "2026-12-24T10:06:40+09:00",
-   "summary": "조희대 대법원장 측이 헌법재판관들에 대한 기피 신청을 하는 방안을 보류한다. 탄핵소추에 따른 권한 정지 효력을 다투는 가처분 신청은 29일 예정된 변론준비기일 등 재판 과정을 지켜본 후 결정할 방침이다.",
-   "tags": [
-    "사회"
-   ],
-   "metrics": {
-    "cluster": 1,
-    "outlets": 2,
-    "cluster_tags": [
-     "사회"
-    ]
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "조선일보"
-  },
-  {
-   "id": "5298507aa540712b",
-   "title": "서대문 빌라 화재 20대 ‘방화’로 혐의 변경…경찰 “감식 통해 고의성 판단”",
-   "url": "https://www.donga.com/news/Society/article/all/20261224/135260675/1",
-   "published_at": "2026-12-24T10:21:27+09:00",
-   "summary": "서울 서대문구의 한 빌라에 불을 내 주민 2명을 숨지게 한 혐의를 받는 20대 여성이 구속 상태로 공소청에 넘겨졌다. 경찰은 화재 감식 결과 등을 토대로 방화의 고의성이 있다고 판단했으나 해당 여성은 혐의를 부인하고 있는 것으로 파악됐다.서울 서대문경찰서는 24일 오전 20대 여성 A씨",
-   "tags": [
-    "사회"
-   ],
-   "metrics": {
-    "cluster": 53,
-    "outlets": 2,
-    "cluster_tags": [
-     "사회"
-    ]
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "동아일보"
-  },
-  {
-   "id": "0a0898d4ad646c6f",
-   "title": "조희대측, 재판관 기피신청 보류…직무정지 가처분은 추후 결론",
-   "url": "https://www.yna.co.kr/view/AKR20261224056900004",
-   "published_at": "2026-12-24T10:26:26+09:00",
-   "summary": "(서울=연합뉴스) 최윤선 기자 = 조희대 대법원장 측이 탄핵심판 초기 쟁점사안인 재판관 기피 신청과 대법원장 직무정지 해제 가처분 신청을 당분간...",
-   "tags": [
-    "사회"
-   ],
-   "metrics": {
-    "cluster": 1,
-    "outlets": 2,
-    "cluster_tags": [
-     "사회"
     ]
    },
    "is_new": true,
@@ -222,50 +50,20 @@
    "source_name": "연합뉴스"
   },
   {
-   "id": "1149d5c4a0a29b60",
-   "title": "‘가짜 뉴스’로 선조의 ‘의심병’을 키운 반역자, 이몽학",
-   "url": "https://www.chosun.com/national/incident/2026/01/14/U5FEEM36RVABFP72I7OVS3J7QM/",
-   "published_at": "2026-01-14T03:00:00+09:00",
-   "summary": ".pre_wrap{ display: flex; flex-wrap: wrap; } .pre_img { width: 100%; } .pre_img { display: block !important; } .pre_img_mobile { display: none !important;} @med",
-   "tags": [],
-   "metrics": {
-    "cluster": 28,
-    "outlets": 1,
-    "cluster_tags": []
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "조선일보"
-  },
-  {
-   "id": "f0f312e55b624b6d",
-   "title": "충남 서천서 규모 3.6 지진…올해 가장 큰 규모 - 한겨레",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9DSVQxRDNSMUpyNVhTRmt0OHJ1Vzg2T3hVNDlFbnV4V29HX3hmVV9NNjE5Y1VrTV9NZGxVR3lJbW5MQV9VcXhLcjNESWVKUjMzZHhhTWlISUlTNzQ4SkFJSnI1MUp3bml4bVYwdGxieWRlUQ?oc=5",
-   "published_at": "2026-12-23T06:55:00+09:00",
-   "summary": "충남 서천서 규모 3.6 지진…올해 가장 큰 규모 한겨레 서천 규모 3.6 지진…한 달 새 올해 최대 규모 두 차례 KBS 뉴스 서천군 지진 발생에 따른 전문가 회의 개최 서울Pn 서천 지진에 국가유산청 \"현재까지 피해 없어…현장점검\" 연합뉴스 서천이 흔들린 밤, 대한민국의 안전은 아직",
-   "tags": [],
-   "metrics": {
-    "cluster": 121,
-    "outlets": 1,
-    "cluster_tags": []
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "구글뉴스 KR"
-  },
-  {
-   "id": "faf8d5d330db1c6c",
-   "title": "李대통령 국정지지도·與지지율 모두 첫 20%대…동반 하락[KSOI] - 연합뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBobWVLNnFPZ1FhTUlRdVBtSHFFWnRnemx1T3hjY1A5bVpZemF0d2toWmdiQXpDNnlmbHhia2NBWjZua2VZNmw5QVRUNmZoYXltal92TVF6T0N3dU3SAWBBVV95cUxOWjJBT3FSMTJ0MkpRWWJKNXZPeFpnUUphQk5lWDR6ZHQ1T3RGSEdUT0I3a2pEeUZZZnhlLVhORXp4VlJxVWZIWkYzd2FYY3BneGVWZVFLTS1FNktEam42Y1M?oc=5",
-   "published_at": "2026-12-23T10:57:02+09:00",
-   "summary": "李대통령 국정지지도·與지지율 모두 첫 20%대…동반 하락[KSOI] 연합뉴스 이재명 대통령 지지율 28.1%‥2주 전보다 10%p 가까이 하락 [KSOI] MBC 뉴스 이 대통령 지지율 20%대로 하락…조희대 탄핵은 기각 전망 우세 JTBC 여론과 반대로 가는 李…지지율 28%로 급락,",
+   "id": "a8389f7c5acb5781",
+   "title": "충청권 대학 10여곳도 대법원장 탄핵 규탄 학생총회 예고 - 한겨레",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wd3g2bHBWR2pkaF9qRVBfZUVxZEVuSy0zWmNSdUxXdDlxODFuYkIzcnBxSExUYktDYmhaZFhtMEpMaEJlVEhwbkE2alprc3plOVUzTHh4dlZVX01IVk1YMWtLNGtWcU5I?oc=5",
+   "published_at": "2026-12-25T09:54:00+09:00",
+   "summary": "충청권 대학 10여곳도 대법원장 탄핵 규탄 학생총회 예고 한겨레 [기자수첩] 단상서 울먹인 전남대생 \"여긴 특정 정당 중심지 아니다\" 조선일보 윤석열 때 입틀막 겪은 카이스트도 ‘조희대 탄핵 규탄’ 학생총회 주간경향 운동권 여당 의원들 “86세대 낡은정치, 떠날 때 됐다” 중앙일보 명지",
    "tags": [
-    "정치"
+    "정치",
+    "사회"
    ],
    "metrics": {
-    "cluster": 118,
-    "outlets": 1,
+    "cluster": 8,
+    "outlets": 3,
     "cluster_tags": [
+     "사회",
      "정치"
     ]
    },
@@ -274,19 +72,18 @@
    "source_name": "구글뉴스 KR"
   },
   {
-   "id": "a061b972924fd266",
-   "title": "[2보] 헌재, 재판소원 첫 인용…\"대법원, 상고심법 자의적 해석\" - 연합뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfVFMzdjZoOVRjN0lBaXB1b1hZZl9TYkJIZFZzQUlldDQ5R29kdDN4WmJVZG9jNmc3T2VuZ2tqZTA0NG1CZ0laRTdxSHVIQWhJUF84UTRyM2NaaDDSAWBBVV95cUxPMXF0UXlaWnlkeEVDdVl3YklZaUtCVFNpejlfVzdqM3NvSU1JNUY0OXpmTml6NXpmc0gwbFZYYVVrcWJsUkN6Ri1LQ3hwN2tjaWU2bnRCUy1EQjRpRFR1T1g?oc=5",
-   "published_at": "2026-12-23T15:42:13+09:00",
-   "summary": "[2보] 헌재, 재판소원 첫 인용…\"대법원, 상고심법 자의적 해석\" 연합뉴스 대법원 확정판결에 \"위헌\"…헌재, 재판소원 첫 인용 JTBC [1보] 헌재, 재판소원 첫 인용…\"자의적 심리불속행은 헌법 위반\" 연합뉴스 대법원의 확정 판결, 헌재가 취소 조선일보 [사설]재판소원 첫 인용… 헌",
-   "tags": [
-    "사회"
-   ],
+   "id": "a525dfbd7c71131e",
+   "title": "’징계 무효’ 배현진 “장동혁 지도부, 일괄 사퇴하라“ - 연합뉴스TV",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hMXgtN2JkZHNsVVVQVVRHMWl1cGxzNjFhUnFiTHdQX0lkbFhlVnRMN2hwWlMweWYxVWpxYUJmRmd1eDkxMFZWNXV6UnVVYWcxMVFNUFE3SEEwdVZhODVyNGRNaFVMNnM?oc=5",
+   "published_at": "2026-12-24T14:01:00+09:00",
+   "summary": "’징계 무효’ 배현진 “장동혁 지도부, 일괄 사퇴하라“ 연합뉴스TV 배현진 당원권 정지 무효… 장동혁 ‘하명 징계’ 커지는 책임론 동아일보 ‘당원권 정지 무효’ 1심서 승소한 배현진 “장동혁 사퇴하고, 한동훈 징계 철회해야” 주간경향 성탄절에도 ‘각개전투’ 국민의힘…징계무효 판결에 계파",
+   "tags": [],
    "metrics": {
-    "cluster": 120,
-    "outlets": 1,
+    "cluster": 102,
+    "outlets": 2,
     "cluster_tags": [
-     "사회"
+     "사회",
+     "정치"
     ]
    },
    "is_new": true,
@@ -294,72 +91,38 @@
    "source_name": "구글뉴스 KR"
   },
   {
-   "id": "f6543c86d89bde7f",
-   "title": "방미심위, 세종 이전 제외 공식 요청…노조도 강력 반발",
-   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907422",
-   "published_at": "2026-12-23T20:43:00+09:00",
-   "summary": "▲ 방미심위 등이 입주한 한국방송회관방송미디어통신심의위원회가 세종 이전 대상 기관으로 포함된 데 대해 법적 지위와 업무 특수성을 고려…",
-   "tags": [],
-   "metrics": {
-    "cluster": 109,
-    "outlets": 1,
-    "cluster_tags": []
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "SBS"
-  },
-  {
-   "id": "450f3fa3e237ced0",
-   "title": "[파고파고] 북한이 엔비디아 GPU를…핵개발하듯 AI도? (ft. 김아영 외교북한전문기자)",
-   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008903225",
-   "published_at": "2026-12-23T21:01:00+09:00",
-   "summary": "북한판 챗GPT '지혜의 샘'에는 \"사회정치적 질문을 했다간 후과를 책임져야 한다\"는 살벌한 경고문이 붙어 있습니다…",
+   "id": "07bc66cb1c042bbc",
+   "title": "이 대통령, 성탄 메시지 “매 순간 더 치열하게 국정 임하겠다”",
+   "url": "https://www.hani.co.kr/arti/politics/bluehouse/1293654.html",
+   "published_at": "2026-12-25",
+   "summary": "",
    "tags": [
-    "IT",
-    "AI"
+    "정치"
    ],
    "metrics": {
-    "cluster": 108,
-    "outlets": 1,
+    "cluster": 46,
+    "outlets": 2,
     "cluster_tags": [
-     "AI",
-     "IT"
+     "정치"
     ]
    },
    "is_new": true,
    "streak_days": 1,
-   "source_name": "SBS"
+   "source_name": "한겨레"
   },
   {
-   "id": "0f956994ed1c3288",
-   "title": "한은은 세종, 농협은 전북…공공기관 174곳 지방으로",
-   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907316",
-   "published_at": "2026-12-23T21:56:00+09:00",
-   "summary": "수도권 공공기관들이 대거 지방으로 이동합니다. 이전 대상은 모두 174곳으로 직원 3만 5천여 명의 근무지에도 변화가 예상됩니다. 논란이 이어졌던 한국은행은 세종으로, 농협은 전북으로 옮기는 반면, 한국산업은행 등 국책 은행은 대상에서 빠졌습니다.먼저 노동규 기자가 보도합니다.",
-   "tags": [],
-   "metrics": {
-    "cluster": 106,
-    "outlets": 1,
-    "cluster_tags": []
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "SBS"
-  },
-  {
-   "id": "4efb5d96ef0cdd0f",
-   "title": "국회 내 남은 의원들…\"엄중히\" 청와대는 여전히 침묵",
-   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907314",
-   "published_at": "2026-12-23T21:56:00+09:00",
-   "summary": "대통령과 여당 지지율 하락 속에 연말 정국도 복잡하게 전개되고 있습니다. 이런 가운데 오늘 대학생들은 대법원장 탄핵 사태에 항의하며 국회로 향하고 있죠.",
+   "id": "43b0979d28ef65c6",
+   "title": "배현진 징계 무효…수세 몰린 장동혁",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909370",
+   "published_at": "2026-12-25T07:06:00+09:00",
+   "summary": "국민의힘 장동혁 지도부 체제에서 징계를 받은 배현진 의원이 법원에서 이 징계가 무효라는 판결을 받았습니다. 장 대표의 리더십에 타격이 불가피한 상황인데, 이제 제명 징계를 받았던 한동훈 의원의 불복 소송 결과가 어떻게 나올지에 관심이 쏠리고 있습니다.박찬범 기자입니다.",
    "tags": [
     "정치",
     "사회"
    ],
    "metrics": {
-    "cluster": 110,
-    "outlets": 1,
+    "cluster": 102,
+    "outlets": 2,
     "cluster_tags": [
      "사회",
      "정치"
@@ -370,649 +133,121 @@
    "source_name": "SBS"
   },
   {
-   "id": "bc03b4e02fe892d9",
-   "title": "국회 향하는 대학생들…\"억지 만남은 안돼\" 역풍 우려",
-   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907312",
-   "published_at": "2026-12-23T21:56:00+09:00",
-   "summary": "여론 총력전에 나선 국민의힘은 대학생들과의 접촉은 피하겠다고 밝혔습니다. 자칫 편승하는 것처럼 보일 수 있으니 멀리서 응원만 하겠다는 겁니다. 하지만 정국의 분수령이 될 오늘 같은 날에도, 전직 대표 제명 문제를 놓고 집안싸움을 이어갔습니다.이어서 박찬범 기자입니다.",
-   "tags": [
-    "정치"
-   ],
-   "metrics": {
-    "cluster": 111,
-    "outlets": 1,
-    "cluster_tags": [
-     "정치"
-    ]
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "SBS"
-  },
-  {
-   "id": "621be6d45db5d214",
-   "title": "Nvidia details new succession plan as firm’s credit rating is downgraded",
-   "url": "https://www.hani.co.kr/arti/english_edition/e_business/1293489.html",
-   "published_at": "2026-12-24",
-   "summary": "",
-   "tags": [],
-   "metrics": {
-    "cluster": 84,
-    "outlets": 1,
-    "cluster_tags": []
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "한겨레"
-  },
-  {
-   "id": "efd8c8ee0ca649bd",
-   "title": "학교 피습 막는다…세종시·교육청·경찰, 지능형 CCTV 확충 협약",
-   "url": "https://www.hani.co.kr/arti/area/chungcheong/1293488.html",
-   "published_at": "2026-12-24",
-   "summary": "",
-   "tags": [
-    "사회"
-   ],
-   "metrics": {
-    "cluster": 85,
-    "outlets": 1,
-    "cluster_tags": [
-     "사회"
-    ]
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "한겨레"
-  },
-  {
-   "id": "e464c0155240ec00",
-   "title": "강남세브란스, 상급종합병원 47곳서 탈락…의정부성모·제주대병원 첫 진입",
-   "url": "https://www.hani.co.kr/arti/society/health/1293487.html",
-   "published_at": "2026-12-24",
-   "summary": "",
-   "tags": [
-    "사회"
-   ],
-   "metrics": {
-    "cluster": 86,
-    "outlets": 1,
-    "cluster_tags": [
-     "사회"
-    ]
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "한겨레"
-  },
-  {
-   "id": "a68101322cf99fcb",
-   "title": "북한, 일본 ‘안보 3문서’ 개정 연일 비난…“악의 제국 미 업고 재침 발판”",
-   "url": "https://www.hani.co.kr/arti/politics/defense/1293486.html",
-   "published_at": "2026-12-24",
-   "summary": "",
-   "tags": [
-    "국제"
-   ],
-   "metrics": {
-    "cluster": 87,
-    "outlets": 1,
-    "cluster_tags": [
-     "국제"
-    ]
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "한겨레"
-  },
-  {
-   "id": "a8e566c801c69d94",
-   "title": "선의가 공격의 빌미로…아이유 댓글 테러로 댓글창 닫아",
-   "url": "https://www.hani.co.kr/arti/culture/culture_general/1293485.html",
-   "published_at": "2026-12-24",
-   "summary": "",
-   "tags": [],
-   "metrics": {
-    "cluster": 88,
-    "outlets": 1,
-    "cluster_tags": []
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "한겨레"
-  },
-  {
-   "id": "0f665fdffc19c8a6",
-   "title": "김민석, 조희대 탄핵 규탄 여론에 “헌재 본안 들어가면 국면 바뀔 것”",
-   "url": "https://www.hani.co.kr/arti/politics/politics_general/1293484.html",
-   "published_at": "2026-12-24",
-   "summary": "",
-   "tags": [],
-   "metrics": {
-    "cluster": 89,
-    "outlets": 1,
-    "cluster_tags": []
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "한겨레"
-  },
-  {
-   "id": "ebdb5215b69d5302",
-   "title": "AI가 앗아가는 내 일자리는?…국민 의견 놓고 머리 맞댄다",
-   "url": "https://www.hani.co.kr/arti/society/labor/1293483.html",
-   "published_at": "2026-12-24",
-   "summary": "",
-   "tags": [
-    "IT",
-    "AI"
-   ],
-   "metrics": {
-    "cluster": 90,
-    "outlets": 1,
-    "cluster_tags": [
-     "AI",
-     "IT"
-    ]
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "한겨레"
-  },
-  {
-   "id": "5220e9a3e944f487",
-   "title": "‘2명 사망’ 대학가 화재…실화 아닌 ‘방화 혐의’ 적용",
-   "url": "https://www.hani.co.kr/arti/society/society_general/1293482.html",
-   "published_at": "2026-12-24",
-   "summary": "",
-   "tags": [
-    "사회"
-   ],
-   "metrics": {
-    "cluster": 91,
-    "outlets": 1,
-    "cluster_tags": [
-     "사회"
-    ]
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "한겨레"
-  },
-  {
-   "id": "cf85573a50c5abe4",
-   "title": "내년 대학 등록금 최대 2.84% 오른다…5년 만에 3% 아래로",
-   "url": "https://www.hani.co.kr/arti/society/schooling/1293481.html",
-   "published_at": "2026-12-24",
-   "summary": "",
-   "tags": [],
-   "metrics": {
-    "cluster": 92,
-    "outlets": 1,
-    "cluster_tags": []
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "한겨레"
-  },
-  {
-   "id": "7ea4b06dc06fc848",
-   "title": "‘키 크듯 빠른’ 어린이 근시…풍선 불며 배우니 “이해 잘 돼요” [건강한겨레]",
-   "url": "https://www.hani.co.kr/arti/hanihealth/healthlife/1293480.html",
-   "published_at": "2026-12-24",
-   "summary": "",
-   "tags": [],
-   "metrics": {
-    "cluster": 93,
-    "outlets": 1,
-    "cluster_tags": []
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "한겨레"
-  },
-  {
-   "id": "dc4f521c8a226c69",
-   "title": "식품·뷰티·의료기기까지…전통에 ‘새로운 성장 동력’을 더하다 [건강한겨레]",
-   "url": "https://www.hani.co.kr/arti/hanihealth/pharm/1293479.html",
-   "published_at": "2026-12-24",
-   "summary": "",
-   "tags": [],
-   "metrics": {
-    "cluster": 94,
-    "outlets": 1,
-    "cluster_tags": []
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "한겨레"
-  },
-  {
-   "id": "dd2e373fea60ec21",
-   "title": "“초록마을, ‘믿고 찾는 동네 친환경 가게’로 다시 도약” [건강한겨레]",
-   "url": "https://www.hani.co.kr/arti/hanihealth/healthlife/1293478.html",
-   "published_at": "2026-12-24",
-   "summary": "",
-   "tags": [],
-   "metrics": {
-    "cluster": 95,
-    "outlets": 1,
-    "cluster_tags": []
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "한겨레"
-  },
-  {
-   "id": "0052c3331df6af7e",
-   "title": "병원 너무 자주 가면 진료비 90% 내야 한다? 2027년 달라지는 제도 [건강한겨레]",
-   "url": "https://www.hani.co.kr/arti/hanihealth/medical/1293477.html",
-   "published_at": "2026-12-24",
-   "summary": "",
-   "tags": [
-    "사회"
-   ],
-   "metrics": {
-    "cluster": 96,
-    "outlets": 1,
-    "cluster_tags": [
-     "사회"
-    ]
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "한겨레"
-  },
-  {
-   "id": "322dfd2400bb1627",
-   "title": "‘온열 치료’ 배제 과연 맞을까?…‘재평가 결과’ 나올 때까지 환자 치료 기회 보장해야 [건강한겨레]",
-   "url": "https://www.hani.co.kr/arti/hanihealth/healthcolumn/1293476.html",
-   "published_at": "2026-12-24",
-   "summary": "",
-   "tags": [],
-   "metrics": {
-    "cluster": 97,
-    "outlets": 1,
-    "cluster_tags": []
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "한겨레"
-  },
-  {
-   "id": "37242dfa558d18ad",
-   "title": "대학생 국회 앞 집결에 '촉각'…민생 법안은 '차질'",
-   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907532",
-   "published_at": "2026-12-24T00:07:00+09:00",
-   "summary": "대학생들이 국회 앞에서 집결하는 동안, 여야 의원들은 국회 안에서 학생들의 목소리에 귀를 기울였습니다. 탄핵을 둘러싼 여야의 대치가 이어지면서 민생 법안 처리에는 차질이 빚어졌습니다.이 소식은 전연남 기자입니다.",
-   "tags": [
-    "정치"
-   ],
-   "metrics": {
-    "cluster": 107,
-    "outlets": 1,
-    "cluster_tags": [
-     "정치"
-    ]
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "SBS"
-  },
-  {
-   "id": "ef811c538734bbee",
-   "title": "한은은 세종, 농협은 전북…공공기관 174곳 지방으로",
-   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907534",
-   "published_at": "2026-12-24T00:12:00+09:00",
-   "summary": "정부가 수도권 공공기관 174곳을 지방으로 옮기는 계획을 발표했습니다. 논란이 됐던 한국은행은 세종, 농협은 전북으로 옮긴다는 내용입니다.노동규…",
-   "tags": [],
-   "metrics": {
-    "cluster": 106,
-    "outlets": 1,
-    "cluster_tags": []
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "SBS"
-  },
-  {
-   "id": "51a5f23be5540df7",
-   "title": "ワイングラスに口紅の跡が付かないようにするには",
-   "url": "https://www.chosun.com/jp/culture-life-jp/2026/12/24/POV7IJ4JV5BBHCR2SP7LFYEYSY/",
-   "published_at": "2026-12-24T00:38:00+09:00",
-   "summary": "ワインを飲む前に、ワイングラスの縁を水で軽くぬらしてみよう。薄い水分の膜ができ、油分の多い口紅が付きにくくなる。",
-   "tags": [],
-   "metrics": {
-    "cluster": 20,
-    "outlets": 1,
-    "cluster_tags": []
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "조선일보"
-  },
-  {
-   "id": "b6a3fe6a3618d632",
-   "title": "安倍首相を退陣に追い込んだ「文春砲」…次のターゲットは小泉防衛相",
-   "url": "https://www.chosun.com/jp/international-jp/2026/12/24/DDJ47NJR4VFEZN7FTZSUMMS57Y/",
-   "published_at": "2026-12-24T00:40:00+09:00",
-   "summary": "元自衛官主催のイベントで3等陸尉が暴行を受け死亡した事件を把握していなかったとして、苦境に立たされている小泉進次郎防衛大臣が、さらに大きな危機に直面している。執拗で攻撃的な取材により、日本の有力者たちの「死神」とも言われる週刊誌「週刊文春」の標的になったためだ。週刊文春は最新号（12月24日号）で、「拳を振り上げるだけ",
-   "tags": [],
-   "metrics": {
-    "cluster": 16,
-    "outlets": 1,
-    "cluster_tags": []
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "조선일보"
-  },
-  {
-   "id": "9ecc52b850dbab94",
-   "title": "韓国銀行は世宗市、農協中央会は全羅北道…174の公共機関が地方移転",
-   "url": "https://www.chosun.com/jp/economy-jp/2026/12/24/MBHN36EMNBCXVM3U2RGFJGVNTY/",
-   "published_at": "2026-12-24T00:45:00+09:00",
-   "summary": "韓国首都圏の174の公共機関が来年下半期から順次、地方へ移転する。韓国銀行は世宗市、農業協同組合中央会は全羅北道へ移転し、産業銀行（産銀）など国策銀行はソウルに残る。盧武鉉（ノ・ムヒョン）政権時代の2005年に公共機関の第1次移転計画が策定されて以来、21年ぶりに大規模な地方移転が再び進められることになるが、機関の選定",
-   "tags": [],
-   "metrics": {
-    "cluster": 25,
-    "outlets": 1,
-    "cluster_tags": []
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "조선일보"
-  },
-  {
-   "id": "5774ac634f388b6c",
-   "title": "AI가 지어낸 가짜 참고 문헌 12만8000건 인용… 학술지 검증도 뚫었다",
-   "url": "https://www.chosun.com/economy/science/2026/12/24/YGPT3LQRJZD5ZNJWUTCKHXBR2M/",
-   "published_at": "2026-12-24T01:10:00+09:00",
-   "summary": "생성형 인공지능(AI)이 지어낸 가짜 참고 문헌이 과학계에 광범위하게 퍼지고 있다. 세계 과학 논문 약 550만 편을 분석한 결과, 지난해에만 AI가 지어낸 것으로 추정되는 가짜 문헌의 인용 건수가 12만8000건을 넘는 것으로 나타났다.",
+   "id": "f243e57ac6749659",
+   "title": "'징계 무효' 배현진 \"원흉 사퇴하라\"…수세 몰린 장동혁",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909116",
+   "published_at": "2026-12-25T08:51:00+09:00",
+   "summary": "대학생들의 열망을 이어받겠다며, 국민의힘 장동혁 대표는 대법원장 탄핵소추에 반대하는 도보 행진에 동참했습니다. 공교롭게 오늘, 징계를 받았던 배현진 의원이 법원에서 징계 무효 판결을 받으면서, 장 대표 리더십엔 또 한 번 금이 갔습니다.이 내용은 박찬범 기자가 전하겠습니다.",
    "tags": [
     "정치",
-    "IT",
-    "AI"
+    "사회"
    ],
    "metrics": {
-    "cluster": 15,
-    "outlets": 1,
+    "cluster": 102,
+    "outlets": 2,
     "cluster_tags": [
-     "AI",
-     "IT",
+     "사회",
      "정치"
     ]
    },
    "is_new": true,
    "streak_days": 1,
-   "source_name": "조선일보"
+   "source_name": "SBS"
   },
   {
-   "id": "0965a2b0fc49daeb",
-   "title": "엘니뇨 강타 남미…페루 산사태 사망자 54명·파라과이 재앙 선포 - 뉴스1",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1uajNoZGZrV0VyNVZFd3ZSYm9vaGVYdDFfVElneVpzSlA0OVVYU0Y4ckFreVZTS3BkOWROb0xrTlRRX1ZpZjFCOWxPYVdwUUhvaWlYM1Z4Q2EzX0xw?oc=5",
-   "published_at": "2026-12-24T03:51:13+09:00",
-   "summary": "엘니뇨 강타 남미…페루 산사태 사망자 54명·파라과이 재앙 선포 뉴스1 ‘최악 엘니뇨’ 남미 사망자 속출…파라과이 ‘기후 재앙’ 선포 KBS 뉴스 페루 산사태 현장서 희생자 시신 옮기는 구조대 뉴시스 엘니뇨 폭우 덮친 남미…페루 또 산사태·볼리비아 광부들 고립(종합) 연합뉴스 엘니뇨 영",
-   "tags": [],
-   "metrics": {
-    "cluster": 124,
-    "outlets": 1,
-    "cluster_tags": []
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "구글뉴스 KR"
-  },
-  {
-   "id": "03e875fb980cc0e8",
-   "title": "[단독] 서울대, 내년 상반기 중 반도체 계약학과 신설 결정",
-   "url": "https://www.chosun.com/national/national_general/2026/12/24/Y2MTFGPOAFEIPMNP6D7K3F7RFA/",
-   "published_at": "2026-12-24T05:00:00+09:00",
-   "summary": "서울대가 2028학년도 대학 입시 전형에서 신설할 반도체 계약학과 입학 정원을 40명 수준으로 잠정 확정한 것으로 23일 알려졌다. 신설 반도체 계약학과는 삼성전자와 SK하이닉스가 각각 700억원씩 총 1400억원을 지원해 운영한다. 서울대 반도체 계약학과 입학생은 2학년 때 두 회사 ",
-   "tags": [
-    "IT",
-    "신기술"
-   ],
-   "metrics": {
-    "cluster": 17,
-    "outlets": 1,
-    "cluster_tags": [
-     "IT",
-     "신기술"
-    ]
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "조선일보"
-  },
-  {
-   "id": "2f0bf0df750a1882",
-   "title": "유럽 언론 “한국 대학생들, 삼권분립 수호 위해 권력에 맞서”",
-   "url": "https://www.chosun.com/international/international_general/2026/12/24/DA7PXXJ3IRBJVEBR4TTMW4IVWQ/",
-   "published_at": "2026-12-24T05:21:56+09:00",
-   "summary": "영국 로이터, 프랑스 AFP, 스페인 EFE, 독일 dpa 등 유럽 주요 통신사는 23일(현지 시각) 조희대 대법원장 탄핵에 대한 한국 대학생들의 총궐기 움직임을 상세히 보도했다. 유럽 언론들은 “2년 전 행정부의 권력 남용이었던 비상 계엄에 항의했던 한국의 대학생들이 이번에는 입법부의",
-   "tags": [
-    "사회",
-    "국제"
-   ],
-   "metrics": {
-    "cluster": 18,
-    "outlets": 1,
-    "cluster_tags": [
-     "국제",
-     "사회"
-    ]
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "조선일보"
-  },
-  {
-   "id": "fdcba78444b1bdb4",
-   "title": "트럼프 일가에 6700억 투자한 UAE 왕실 실세…민주당이 美 의회 장악하자 전액 기부하고 손 뗐다",
-   "url": "https://www.chosun.com/international/international_general/2026/12/24/FZJ7PWAXEVFH3H2WPWSTVBE7LE/",
-   "published_at": "2026-12-24T05:57:20+09:00",
-   "summary": "도널드 트럼프 미국 대통령의 취임을 나흘 앞두고 트럼프 일가의 가상화폐 사업에 5억달러(약 6700억원)를 투자하기로 했던 아랍에미리트(UAE) 왕실 실세가 2년도 채 안 돼 지분을 몽땅 기부하고 손을 뗐다. 공교롭게도 이 지분을 넘겨받은 자선단체를 이끄는 인물은 미국 민주당에서 30년",
-   "tags": [
-    "정치",
-    "국제"
-   ],
-   "metrics": {
-    "cluster": 19,
-    "outlets": 1,
-    "cluster_tags": [
-     "국제",
-     "정치"
-    ]
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "조선일보"
-  },
-  {
-   "id": "9edbb1dcc3a2fcfa",
-   "title": "소비심리 석 달 연속 악화… 집값 상승 기대도 크게 꺾여",
-   "url": "https://www.chosun.com/economy/stock-finance/2026/12/24/ZR5N2RPRTRFOJB55PRCXAFBMXM/",
-   "published_at": "2026-12-24T06:00:00+09:00",
-   "summary": "국내외 증시 조정과 반도체 업황에 대한 불확실성 등으로 소비자심리가 석 달 연속 악화됐다. 정부의 부동산 대책과 대출 금리 상승 등의 영향으로 집값 상승 기대감도 크게 꺾였다.",
-   "tags": [
-    "경제",
-    "부동산",
-    "IT",
-    "신기술"
-   ],
-   "metrics": {
-    "cluster": 23,
-    "outlets": 1,
-    "cluster_tags": [
-     "IT",
-     "경제",
-     "부동산",
-     "신기술"
-    ]
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "조선일보"
-  },
-  {
-   "id": "09238f53699c0c2d",
-   "title": "강남세브란스·이대목동 등 5곳 상급종합병원 탈락… 제주·경기 북부엔 첫 지정 - 조선일보",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQklpM0wtcUlKWXNjOWZ6RFRBck0zczlHMmJZNVhXTWIzMXhfM3N0WmtaYW5jSWVSVncxN1BFUWNSV0xUWTVsenhoaGluc0pXQjBHM3o4RE5jdzFSQk1aSlVWVmQ2MG5RUENVLURHMVlvcTBqTmJKdU1SRWdydDVhMjh1Ukw0dkc4dU4zX0p6WQ?oc=5",
-   "published_at": "2026-12-24T06:00:00+09:00",
-   "summary": "강남세브란스·이대목동 등 5곳 상급종합병원 탈락… 제주·경기 북부엔 첫 지정 조선일보 강남세브란스·이대목동 탈락…6기 상급종병 판도 '지각변동' 데일리팜 단국대병원, 상급종합병원 6회 연속 지정…충남 유일 연합뉴스 6기 상급종합병원 발표…해운대백병원 지정, 고신대복음병원 탈락 부산일보 ",
+   "id": "c6cb316b76f1870a",
+   "title": "‘승진 뇌물’ 6000만원 받은 농협 조합장 징역 5년 확정",
+   "url": "https://www.donga.com/news/Society/article/all/20261225/135265666/1",
+   "published_at": "2026-12-25T09:07:00+09:00",
+   "summary": "인사 청탁을 대가로 금품을 수수하고 직원 채용에 부당하게 개입한 광주권 단위 농업협동조합 전 조합장이 징역 5년을 확정받았다.25일 법조계에 따르면 대법원 3부(주심 이숙연 대법관)는 이달 3일 특정범죄 가중처벌 등에 관한 법률 위반(뇌물), 뇌물수수, 업무방해 등 혐의로 기소된 전 조",
    "tags": [
     "사회"
    ],
    "metrics": {
-    "cluster": 117,
-    "outlets": 1,
+    "cluster": 51,
+    "outlets": 2,
     "cluster_tags": [
      "사회"
     ]
    },
    "is_new": true,
    "streak_days": 1,
-   "source_name": "구글뉴스 KR"
+   "source_name": "동아일보"
   },
   {
-   "id": "e69fded9def14993",
-   "title": "게임 이용률 사상 첫 50%대 붕괴… 이용자 붙잡으려 ‘메신저’로 일상 파고드는 게임사들",
-   "url": "https://www.chosun.com/economy/tech_it/2026/12/24/MYMGMT4QR5CODGOHF6LZFBXO74/",
-   "published_at": "2026-12-24T06:00:01+09:00",
-   "summary": "넥슨의 PC 게임 ‘메이플스토리’에서 친구가 보낸 ‘귓속말(일대일 메시지)’이 스마트폰 문자 메시지 앱에 뜬다. 화면에는 발신자 이름 대신 게임 닉네임이, 프로필 사진엔 게임 캐릭터가 표시된다. 스마트폰으로 답장을 보내면 상대방 PC 게임 화면에 메시지가 나타난다. 서로 전화번호를 주고",
+   "id": "9f684c646aa8e5cd",
+   "title": "‘승진 뇌물·채용 비리’ 지역 농협 조합장 징역 5년 확정",
+   "url": "https://www.khan.co.kr/article/202612250955001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "published_at": "2026-12-25T09:55:00+09:00",
+   "summary": "서울 서초구 대법원 건물 앞 깃발이 바람에 흔들리고 있다. 문재원 기자직원 승진 등을 대가로 수천만원을 받아챙긴 혐의를 받은 지역 농협 조합장이 실형을 확정받았다.대법원 3부(주심 이숙연 대법관)는 특정범죄가중법상 뇌물 등 혐의로 기소된 A씨에게 징역 5년과 벌금 1억원, 추징금 600",
    "tags": [
-    "IT"
+    "사회"
    ],
    "metrics": {
-    "cluster": 21,
-    "outlets": 1,
+    "cluster": 51,
+    "outlets": 2,
     "cluster_tags": [
-     "IT"
+     "사회"
     ]
    },
    "is_new": true,
    "streak_days": 1,
-   "source_name": "조선일보"
+   "source_name": "경향신문"
   },
   {
-   "id": "a3b5bd3005c13d0b",
-   "title": "대학생 궐기에 '촉각'…국회 대치는 '여전'",
-   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907627",
-   "published_at": "2026-12-24T06:18:00+09:00",
-   "summary": "여야는 각자의 이유로 대학생 총궐기에 직접 개입하지 않고, 국회 안에서 학생들의 목소리에 귀를 기울였습니다. 민주당은 더 몸을 낮추고 있고, 국민의힘도 학생들의 뜻을 존중한다면서 멀리서 힘을 보탰습니다.전연남 기자입니다.",
+   "id": "bee84318f76e0977",
+   "title": "성탄절 맞은 이 대통령 “매 순간 더 치열하게 국정 임하겠다”",
+   "url": "https://www.khan.co.kr/article/202612251015001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "published_at": "2026-12-25T10:15:00+09:00",
+   "summary": "이재명 대통령이 지난 24일 청와대에서 열린 수석보좌관회의에서 발언하고 있다. 청와대사진기자단이재명 대통령은 성탄절인 25일 “모든 국민이 평화롭고 안전한 일상을 누리고, 오늘보다 더 나은 내일을 꿈꾸며 지낼 수 있는 나라를 만들기 위해 매 순간 더욱 치열하게 국정에 임하겠다”고 밝혔다",
    "tags": [
     "정치"
    ],
    "metrics": {
-    "cluster": 105,
-    "outlets": 1,
+    "cluster": 46,
+    "outlets": 2,
     "cluster_tags": [
      "정치"
     ]
    },
    "is_new": true,
    "streak_days": 1,
-   "source_name": "SBS"
-  },
-  {
-   "id": "6e0da2960368d654",
-   "title": "한은 세종, 농협 전북…174개 기관 지방으로",
-   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907631",
-   "published_at": "2026-12-24T06:28:00+09:00",
-   "summary": "정부가 지방 이전 계획에 한국은행과 농협을 비롯해서 기관 174곳을 포함시켰습니다. 구체적인 이전 계획은 대상 기관들과 협의한다고 밝혔지만 한은…",
-   "tags": [],
-   "metrics": {
-    "cluster": 104,
-    "outlets": 1,
-    "cluster_tags": []
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "SBS"
-  },
-  {
-   "id": "5871dc30a05e0bc5",
-   "title": "한국은행은 세종, 농협은 전북으로? 지방 가는 공공기관 174곳은 어디? - 네이버페이 머니스토리",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NVWg3VHZVRjlVUlczNlRRUUM0RHpCUFdGVEV4U0tzTGhjT19LeG1TeUlxT1pyX0pXakxfNUl1RzlzaldQOWdQVm1ZamZEcG1ZRmc?oc=5",
-   "published_at": "2026-12-24T07:22:04+09:00",
-   "summary": "한국은행은 세종, 농협은 전북으로? 지방 가는 공공기관 174곳은 어디? 네이버페이 머니스토리 부산시, 2차 공공기관 이전 대책회의…밀착형 정주 패키지 마련 연합뉴스 1차 땐 16곳이 4735억 빚냈는데… 2차 공공기관 이전 ‘돈줄’ 대책은 어디에? 조선일보 한은·KIST·KOTRA 등",
-   "tags": [],
-   "metrics": {
-    "cluster": 126,
-    "outlets": 1,
-    "cluster_tags": []
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "구글뉴스 KR"
-  },
-  {
-   "id": "1d6f952d390149c7",
-   "title": "국민의힘, 충남 공주서 최고위…장동혁, 국토대장정 동참",
-   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907849",
-   "published_at": "2026-12-24T08:41:00+09:00",
-   "summary": "▲ 국민의힘 장동혁 대표가 지난 19일 대구 2.28기념중앙공원에서 열린 '조희대 대법원장 탄핵 기각! 삼권분립 수호와 민주주…",
-   "tags": [
-    "사회"
-   ],
-   "metrics": {
-    "cluster": 103,
-    "outlets": 1,
-    "cluster_tags": [
-     "사회"
-    ]
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "SBS"
-  },
-  {
-   "id": "73bc6eac0eccc3dd",
-   "title": "포근한 크리스마스 이브…낮 최고 13도, 미세먼지는 ‘나쁨’ - 한겨레",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB0RkVpTlhhNVJfdk1lNW1xNE5xMU54eWhmTTFIQ3NzdzEwU09la3U1NjZXNjRVbVc3cWpUUVllNHhVUFh3OG5jS3BkSVZWaHk2V29NT1lCeEJnN0NYNEJwR0I3X2ZGdUhjTUxuTnZqSUFPdw?oc=5",
-   "published_at": "2026-12-24T08:45:00+09:00",
-   "summary": "포근한 크리스마스 이브…낮 최고 13도, 미세먼지는 ‘나쁨’ 한겨레 [내일날씨] 전국 곳곳 화이트 크리스마스…전라·제주 20㎝ 이상 연합뉴스 오전까지 중부 내륙 짙은 안개…남부지방에 비 KBS 뉴스 아침엔 영하권 추위, 낮엔 최고 10도...곳곳 미세먼지 ‘나쁨’ [오늘의 날씨] 서울경",
-   "tags": [],
-   "metrics": {
-    "cluster": 114,
-    "outlets": 1,
-    "cluster_tags": []
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "구글뉴스 KR"
+   "source_name": "경향신문"
   },
   {
    "id": "86e653a367fbadfc",
    "title": "이춘우 경북도의회 부의장, “한국 마사회 경북 이전은 대한민국 말산업 메카 도약의 출발점” - 데일리대구경북뉴스",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45ZHo2ZHZFS0cxcWhRdzRxd0ZFRWlLNk1iT293a25TMFhmcE9GMVF0QVFYbXpVMGVtMjVMRmJyaERkcWVQNjQ3TDFYUW9BLWFnc01SdTZWVE5DLVhVR1ZlWU9TQ1p0Zw?oc=5",
    "published_at": "2026-12-24T08:46:12+09:00",
-   "summary": "이춘우 경북도의회 부의장, “한국 마사회 경북 이전은 대한민국 말산업 메카 도약의 출발점” 데일리대구경북뉴스 마사회 본사 영천행…서울경마공원 이전 ‘안갯속’ 인천일보 환경공단·극지연구소 지킨 인천… 공공기관 2곳은 떠난다 기호일보 국힘 \"공공기관 이전, 공정의 문제…배치기준·평가표 공개",
-   "tags": [],
-   "metrics": {
-    "cluster": 119,
-    "outlets": 1,
-    "cluster_tags": []
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "구글뉴스 KR"
-  },
-  {
-   "id": "fd2fc3809272013f",
-   "title": "‘내란 규탄’ 울렸던 국회 앞에서 ‘탄핵 규탄’…착잡한 민주당 - 한겨레",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1XRG9xQUZObmJOeFlwUW4tOGlpc3g3cnRPX21yOENxSFZnUExneThLVGJNNktGTDlxd0NaN2Rzd3RkaG1vSWYxUENjQXE4cHdCUWctMnhoTkJFSDhmZWlQSlRma2RpQUdmMXVKRnE5eExxME45?oc=5",
-   "published_at": "2026-12-24T08:54:00+09:00",
-   "summary": "‘내란 규탄’ 울렸던 국회 앞에서 ‘탄핵 규탄’…착잡한 민주당 한겨레 청년들의 목소리 \"정치는 우리를 편 갈라\" \"광주는 변했습니다\" [앵커리포트] YTN 대학생 8500여명 국회 앞 집결…\"사법부에 가한 정치 보복\" JTBC 김민석 직격한 대학생들 \"조희대 지키자는 거 아니다... 설",
+   "summary": "이춘우 경북도의회 부의장, “한국 마사회 경북 이전은 대한민국 말산업 메카 도약의 출발점” 데일리대구경북뉴스 여당서도 “공공기관 이전, 군사작전하듯 밀어붙여선 안 돼” 경향신문 [줌in제주] 공공기관 유치 참패…홀대론 넘어 커지는 '책임론' 연합뉴스 국힘 \"공공기관 지방 이전 기준 '고",
    "tags": [
     "정치"
    ],
    "metrics": {
-    "cluster": 112,
+    "cluster": 117,
     "outlets": 1,
     "cluster_tags": [
      "정치"
+    ]
+   },
+   "is_new": false,
+   "streak_days": 2,
+   "source_name": "구글뉴스 KR"
+  },
+  {
+   "id": "1c12fd78c9cf345c",
+   "title": "숙환 별세 아니었나···경찰, ‘고 조석래 효성 명예회장 살인 혐의’ 서울대병원 의료진 압수수색 - 경향신문",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UZEoxZG5GaWhaLUJXdDhtazlaMDM4MnBYTEtnX0Y3ZDkzd0d2WkdXOWpXM0V1OUdRVHVLY2ZHZXNfNGtRNjNnQkNYRTVRUjUtREFoeDFCeTU1UdIBX0FVX3lxTE5JSjFWcHJlMEpteXpfNFF1cWFjV3lHd3NBWGxPQUs3emJ6ZTVfMk1pQ1J3QVdvVU5OQ1FkaHlpaEdBanN4bTR1aThHclNhajFzLXcwS3pfdUxjcTVyYmJv?oc=5",
+   "published_at": "2026-12-24T14:36:00+09:00",
+   "summary": "숙환 별세 아니었나···경찰, ‘고 조석래 효성 명예회장 살인 혐의’ 서울대병원 의료진 압수수색 경향신문 서울대병원 의료진, 효성그룹 조석래 명예회장 살인 혐의 입건 MBC 뉴스 [연합뉴스 이 시각 헤드라인] - 18:00 연합뉴스 경찰, ‘조석래 사망’ 서울대병원 압수수색… 살인 혐의",
+   "tags": [
+    "사회"
+   ],
+   "metrics": {
+    "cluster": 113,
+    "outlets": 1,
+    "cluster_tags": [
+     "사회"
     ]
    },
    "is_new": true,
@@ -1020,11 +255,11 @@
    "source_name": "구글뉴스 KR"
   },
   {
-   "id": "c3f0dc9844b88b9d",
-   "title": "국회, 조희대 탄핵심판에 한덕수 증인 신청…민주당 ‘대선 출마 준비’ 의혹 제기 - 한겨레",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE52M2NQOFgzR05Rcy1CX3c5emM2YlgxRnFSNTZjZUJMS0ZhdlRrVEdmRTZVNHRickpFbkxNRWRDUXZ2QU9QVndUTnlXeTJ6RXVFaEVuLVVVQnZuOENKYnk5czVIUmVWSGpuOTB5ZkRoM3VpQQ?oc=5",
-   "published_at": "2026-12-24T08:55:00+09:00",
-   "summary": "국회, 조희대 탄핵심판에 한덕수 증인 신청…민주당 ‘대선 출마 준비’ 의혹 제기 한겨레 \"국회 논리대로면 헌재도 마비된다\"… 조희대의 190쪽 반박 조선일보 [속보] 조희대 측 \"탄핵심판 재판관 기피 신청 잠정 보류\" 연합뉴스 ‘조기 각하’ 전례 없는데…1차 전선 ‘소추권 남용’ 왜? ",
+   "id": "633754fb7e7069dd",
+   "title": "이 대통령 “기득권 저항에 주저말고 꿋꿋하게”…국정 기조 유지 뜻 - 경향신문",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMSTN6dmpnX1lGMUx1dWRrT2dsUC1XYV84SDd3OGh6MVloaHA2U3FscHpkclR0TENXQ21OQWx3VkFiLXVCNjFMZTZpZlRjYXYzcW12UEtabmlQZ9IBX0FVX3lxTE05b09iMFpUaHVMUEt1bHZNU1RjbTZwdnlSMElHajVCbk93SjZDeVNIQ2EtZlNaNjZIQ3FwcHd4Sk1sVUtxUWtSR2xFbWgzN1lrVjFOVHBwN05jaWR3Y0NR?oc=5",
+   "published_at": "2026-12-24T16:00:00+09:00",
+   "summary": "이 대통령 “기득권 저항에 주저말고 꿋꿋하게”…국정 기조 유지 뜻 경향신문 “‘왜 갈등이 있냐’ 공격하면”…이 대통령, 정상회담 비판 ‘반박’ [지금뉴스] KBS 뉴스 李 \"새해엔 임기 새로 시작하는 마음가짐\"…대학가 시국선언엔 또 침묵 뉴스핌 이 대통령 \"임기 새로 시작하는 마음으로 ",
    "tags": [
     "정치"
    ],
@@ -1040,20 +275,36 @@
    "source_name": "구글뉴스 KR"
   },
   {
-   "id": "0d189a339d4afb55",
-   "title": "트럼프 “이란 공격 서두르지 않아”…아이젠코트엔 “네타냐후와 쌍둥이” - 한겨레",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQXYzOVZiN2RyWG1oc0R6cjlHSFdoMFgxX3p3OUNxc2pQbnZUTWk0eERtUng4cEczaU1yVWdWcnluUWRSSXRTcG1TWWtST29RWmoyaS1EWWswQXoyUm43T3hOLWZ2QXczMnFUbldwNkwwcFZ0MzRyb1dyUzUtYkF0VmFB?oc=5",
-   "published_at": "2026-12-24T08:55:00+09:00",
-   "summary": "트럼프 “이란 공격 서두르지 않아”…아이젠코트엔 “네타냐후와 쌍둥이” 한겨레 [특파원시선] 美·이스라엘, 대이란 전쟁 '위험관리'로 선회? 연합뉴스 트럼프 “아이젠코트와 네타냐후, 이란 문제선 ’쌍둥이’“ 연합뉴스TV 트럼프 “이란 공격 당장은 계획 없다”… 이스라엘 새총리에 힘 실어 ",
+   "id": "8c6cb5f05feb6218",
+   "title": "독도·제주 앞바다가 ‘참다랑어 산란장’ 됐다",
+   "url": "https://www.chosun.com/national/regional/2026/12/24/IWISJMOTAFB47CBF3KJIU4XFOE/",
+   "published_at": "2026-12-24T16:19:45+09:00",
+   "summary": "우리나라 앞바다가 참다랑어의 새로운 산란장이 됐다.",
+   "tags": [],
+   "metrics": {
+    "cluster": 18,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "조선일보"
+  },
+  {
+   "id": "d483ae43c58c0e0c",
+   "title": "\"공공기관 2차 이전 전면 재검토하라\"… 박완수 경남지사, 청와대 앞 1인 시위 - 조선일보",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5GbmRZU2x1MFhVVHI5RHVKXzdPZEhxZTY3V19qVzhMdWVic19RT0VRWkYtVVFSN2c5SmJEa0FybXpsVUFPbmM2azlqNTN0X01GVWl3aldzOEVTMF93djVPOTBzNTZRTmNsRDdNSkwzTHJJM2Y5X2htNTln?oc=5",
+   "published_at": "2026-12-24T16:53:06+09:00",
+   "summary": "\"공공기관 2차 이전 전면 재검토하라\"… 박완수 경남지사, 청와대 앞 1인 시위 조선일보 대학생 궐기 일주일째... 한마디도 안한 李대통령 조선일보 [뭐라노] “해양·무역·관광 엔진 가동할 국책은행 꼭 필요” 국제신문 \"공공기관, 개별 이해관계 넘어 국가 발전에 동참해야\"…이 대통령 수",
    "tags": [
-    "정치",
-    "국제"
+    "경제",
+    "정치"
    ],
    "metrics": {
-    "cluster": 122,
+    "cluster": 118,
     "outlets": 1,
     "cluster_tags": [
-     "국제",
+     "경제",
      "정치"
     ]
    },
@@ -1062,16 +313,456 @@
    "source_name": "구글뉴스 KR"
   },
   {
-   "id": "57cf7a240563771e",
-   "title": "[정치쇼] 김영진 \"민주당, 비를 다 맞을 수밖에…책임 회피할 통로 없어\"",
-   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907813",
-   "published_at": "2026-12-24T08:56:00+09:00",
-   "summary": "- 대학생들, 권력이 절제-자제해야 된다는 걸 보여줘- 민주당, 정치적 책임 피할 통로-방법 없다- 탄핵소추는 집권여당의 판단...결과로 심판 받아야- 대통령 입장? 당이 의견내라 마라 할 문제 아냐- 친청계, 매주 논쟁 제기...국민들도 싫어한다는 걸 알아야- 한은 반발? 정부도 논의",
+   "id": "ac7286cedf971c8d",
+   "title": "[AFTER 8NEWS] \"3년 군복무하면 1억\" 파격 조건?…정부가 '선택적 모병제' 꺼낸 속내는",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908450",
+   "published_at": "2026-12-24T18:15:00+09:00",
+   "summary": "오늘은 한국 남자들이 별로 안 좋아하는 얘기이긴 한데, 군대, 입대 이야기를 한번 해보겠습니다. 건강한 만 18세 이상의 입영 대상자들은 보통 병사, 현역병으로 입대를 하죠.",
+   "tags": [],
+   "metrics": {
+    "cluster": 109,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "SBS"
+  },
+  {
+   "id": "0a9064016905ea72",
+   "title": "이 대통령 \"실질적 경제 개선 중요…효율적 방법 창의적으로 찾아야\"",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909096",
+   "published_at": "2026-12-24T18:55:00+09:00",
+   "summary": "▲ 이재명 대통령이 24일 청와대에서 열린 수석보좌관회의에서 발언을 하고 있다.이재명 대통령이 지역별 소비 부진과 민생 체감경기를 점…",
+   "tags": [
+    "경제",
+    "정치"
+   ],
+   "metrics": {
+    "cluster": 110,
+    "outlets": 1,
+    "cluster_tags": [
+     "경제",
+     "정치"
+    ]
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "SBS"
+  },
+  {
+   "id": "14abc9a438d1ffaa",
+   "title": "민주당내 “대학생 의견 경청” 목소리…김민석 “국면 바뀔 것” - 한겨레",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aclJCRFVacnlfZzkySU92Q0Fad0xxVXY0QzdZU05uSVlOUU5PNjJVamdZc2dEdFJiMHlGRFFBMW80SExpaVJWdDg2NHZyVjRtY1gxTENCQ24tbUlsX3RLUkZ2Q2hON3BHN1VhSmZ0Y2dUdTZ0?oc=5",
+   "published_at": "2026-12-24T22:14:00+09:00",
+   "summary": "민주당내 “대학생 의견 경청” 목소리…김민석 “국면 바뀔 것” 한겨레 [전격시사] 이건태 더불어민주당 의원 - “탄핵 철회 이해 안 돼 내란 때 사법권 독립 못 지킨 대법원장에 책임 물어야” 전남대까지 ‘탄핵 반대’…민주당 입장은? KBS 뉴스 민주당, 대학생 집회에 “충격 그 자체”…",
+   "tags": [
+    "정치",
+    "사회"
+   ],
+   "metrics": {
+    "cluster": 111,
+    "outlets": 1,
+    "cluster_tags": [
+     "사회",
+     "정치"
+    ]
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "구글뉴스 KR"
+  },
+  {
+   "id": "9a00c622559aac08",
+   "title": "장동혁 \"악을 보면 저항해야 민주주의 파괴 막을 수 있어\"",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909264",
+   "published_at": "2026-12-24T22:43:00+09:00",
+   "summary": "▲ 장동혁 국민의힘 대표장동혁 국민의힘 대표는 오늘 이재명 대통령을 겨냥해 \"대법원장 탄핵이라는 희대의 '부당한 압력'을 행사하고도, 자신의 잘못에는 눈을 감는다\"고 비판했습니다.장 대표는 이날 오후 페이스북 글을 통해 \"뉴스 기사들을 살펴봤더니 이 대통령의 '기득권의 저항이나 부당한 ",
+   "tags": [
+    "정치",
+    "사회"
+   ],
+   "metrics": {
+    "cluster": 106,
+    "outlets": 1,
+    "cluster_tags": [
+     "사회",
+     "정치"
+    ]
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "SBS"
+  },
+  {
+   "id": "ac9ba8a50ffa0463",
+   "title": "올해 국가자격시험 응시자 8901명, ‘AI 부정행위’ 추가 검증 받는다",
+   "url": "https://www.hani.co.kr/arti/society/labor/1293655.html",
+   "published_at": "2026-12-25",
+   "summary": "",
+   "tags": [
+    "정치",
+    "IT",
+    "AI"
+   ],
+   "metrics": {
+    "cluster": 88,
+    "outlets": 1,
+    "cluster_tags": [
+     "AI",
+     "IT",
+     "정치"
+    ]
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "한겨레"
+  },
+  {
+   "id": "ad66527e40796104",
+   "title": "진도 해상서 화물선끼리 충돌…벙커C유 유출",
+   "url": "https://www.hani.co.kr/arti/area/honam/1293653.html",
+   "published_at": "2026-12-25",
+   "summary": "",
+   "tags": [],
+   "metrics": {
+    "cluster": 89,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "한겨레"
+  },
+  {
+   "id": "edbb982379424c8b",
+   "title": "춥고 어두운 밤, 거리에 뜬 밝고 따뜻한 별사탕 [포토]",
+   "url": "https://www.hani.co.kr/arti/society/society_general/1293652.html",
+   "published_at": "2026-12-25",
+   "summary": "",
+   "tags": [],
+   "metrics": {
+    "cluster": 90,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "한겨레"
+  },
+  {
+   "id": "a85f10443af87d4d",
+   "title": "가슴 두근거림·불편감…심장이 내는 불규칙 신호 놓치지 말아야 [건강한겨레]",
+   "url": "https://www.hani.co.kr/arti/hanihealth/medical/1293651.html",
+   "published_at": "2026-12-25",
+   "summary": "",
+   "tags": [],
+   "metrics": {
+    "cluster": 91,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "한겨레"
+  },
+  {
+   "id": "39f6270334002fd7",
+   "title": "‘국민국가’ 넘어 ‘다중연대’의 새로운 세계들을 상상하다 [.txt]",
+   "url": "https://www.hani.co.kr/arti/culture/book/1293650.html",
+   "published_at": "2026-12-25",
+   "summary": "",
+   "tags": [],
+   "metrics": {
+    "cluster": 92,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "한겨레"
+  },
+  {
+   "id": "8293341c55e3da70",
+   "title": "유령이 되어 유령과 함께 [.txt]",
+   "url": "https://www.hani.co.kr/arti/culture/book/1293649.html",
+   "published_at": "2026-12-25",
+   "summary": "",
+   "tags": [],
+   "metrics": {
+    "cluster": 93,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "한겨레"
+  },
+  {
+   "id": "b1c7523c63e53497",
+   "title": "불뿜는 로켓, 불타는 지평선…2026년 최고의 과학 ‘컷’은?",
+   "url": "https://www.hani.co.kr/arti/science/science_general/1293648.html",
+   "published_at": "2026-12-25",
+   "summary": "",
+   "tags": [],
+   "metrics": {
+    "cluster": 94,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "한겨레"
+  },
+  {
+   "id": "97f778be93aa7d69",
+   "title": "“전시장의 크기가 아니라 콘텐츠의 힘으로 승부해야죠” [건강한겨레]",
+   "url": "https://www.hani.co.kr/arti/hanihealth/healthlife/1293647.html",
+   "published_at": "2026-12-25",
+   "summary": "",
+   "tags": [],
+   "metrics": {
+    "cluster": 95,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "한겨레"
+  },
+  {
+   "id": "7e2aafe8ba654482",
+   "title": "의사들이 마련한 ‘희귀질환 가족을 위한’ 아주 특별한 장학금 [건강한겨레]",
+   "url": "https://www.hani.co.kr/arti/hanihealth/healthcolumn/1293646.html",
+   "published_at": "2026-12-25",
+   "summary": "",
+   "tags": [],
+   "metrics": {
+    "cluster": 96,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "한겨레"
+  },
+  {
+   "id": "bc5b29c27c3d00ac",
+   "title": "만나면 지치고, 안 만나면 죄책감…서구권도 똑같은 ‘명절 증후군’",
+   "url": "https://www.hani.co.kr/arti/international/america/1293644.html",
+   "published_at": "2026-12-25",
+   "summary": "",
+   "tags": [],
+   "metrics": {
+    "cluster": 97,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "한겨레"
+  },
+  {
+   "id": "9f6d4469e698a525",
+   "title": "산불 막은 김민부터 ‘밥차’ 정준호까지…‘제야의 종’ 울린다",
+   "url": "https://www.hani.co.kr/arti/society/society_general/1293643.html",
+   "published_at": "2026-12-25",
+   "summary": "",
+   "tags": [],
+   "metrics": {
+    "cluster": 98,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "한겨레"
+  },
+  {
+   "id": "fc9bc100e7800c48",
+   "title": "유럽중앙은행 “집에 현찰로 비상금 보관하라”…‘사이버 공격’ 대비 지침",
+   "url": "https://www.hani.co.kr/arti/international/europe/1293642.html",
+   "published_at": "2026-12-25",
+   "summary": "",
+   "tags": [
+    "국제"
+   ],
+   "metrics": {
+    "cluster": 99,
+    "outlets": 1,
+    "cluster_tags": [
+     "국제"
+    ]
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "한겨레"
+  },
+  {
+   "id": "2c7dce93dc61efcd",
+   "title": "아파야만 아픔이 풀릴 수 있대요…스트레칭의 법칙 [ESC]",
+   "url": "https://www.hani.co.kr/arti/specialsection/esc_section/1293641.html",
+   "published_at": "2026-12-25",
+   "summary": "",
+   "tags": [],
+   "metrics": {
+    "cluster": 100,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "한겨레"
+  },
+  {
+   "id": "b6c44e193a3e1fd1",
+   "title": "대학생들 시국선언문…민주당의 응답은?",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909277",
+   "published_at": "2026-12-25T00:12:00+09:00",
+   "summary": "대학생들은 시국선언문에 민주당 등 집권세력이 무엇을 잘못하고 있고, 또 어떻게 해야 하는지를 눌러 담았습니다. 민주당의 답은 뭘까요?김지욱 기자가 전하겠습니다.",
+   "tags": [],
+   "metrics": {
+    "cluster": 105,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "SBS"
+  },
+  {
+   "id": "32dfa6b8de93062f",
+   "title": "여야 탄핵 대치에 '일몰 법안' 폐기 비상",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909278",
+   "published_at": "2026-12-25T00:16:00+09:00",
+   "summary": "대법원장 탄핵소추를 놓고 여야의 대치가 이어지면서 국회도 멈춰 섰습니다. 곧 효력이 사라지는 이른바 '일몰 법안'들이 쌓여있는데,…",
+   "tags": [
+    "정치",
+    "사회"
+   ],
+   "metrics": {
+    "cluster": 104,
+    "outlets": 1,
+    "cluster_tags": [
+     "사회",
+     "정치"
+    ]
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "SBS"
+  },
+  {
+   "id": "0946e3c88aa614a4",
+   "title": "단상서 울먹인 전남대생 “여긴 특정 정당 중심지 아니다” [기자수첩]",
+   "url": "https://www.chosun.com/national/national_general/2026/12/25/PN43VKBFVREWJMVB7Y3ROY43C4/",
+   "published_at": "2026-12-25T00:38:00+09:00",
+   "summary": "“현재 1653명이 참석했습니다. 개회를 선언합니다!”",
+   "tags": [],
+   "metrics": {
+    "cluster": 26,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "조선일보"
+  },
+  {
+   "id": "4c4bdcc63748153b",
+   "title": "박정희의 생명의 은인… 훗날 그의 부름을 받다",
+   "url": "https://www.chosun.com/international/2026/12/25/OSBFPA2VYJFAHBRTWHYDE3QIRA/",
+   "published_at": "2026-12-25T03:00:00+09:00",
+   "summary": "잘 알려졌다시피, 백선엽은 1948년 여수와 순천에서 벌어진 14연대 반란 사건 진압에 나섰다가 이듬해까지 벌어진 군 내 좌익 정리 작업이라는 중책을 맡는다. 이른바 ‘숙군(肅軍)’이라고 했던 그 일련의 정리 과정에서 모두 4749명 좌익 혐의자가 걸려들었다. 이들은 대개 일반 사병이 ",
+   "tags": [],
+   "metrics": {
+    "cluster": 23,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "조선일보"
+  },
+  {
+   "id": "51790b67e75a4d25",
+   "title": "대학생들의 시국선언문…민주당의 응답은?",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909357",
+   "published_at": "2026-12-25T06:14:00+09:00",
+   "summary": "대학생들은 시국선언문에 집권 세력이 뭘 잘못하고 있고, 또 어떻게 해야 하는지를 눌러 담았습니다. 민주당은 대학생들과 대화하겠다면서도 탄핵 추진은 그대로 간다는 입장을 유지하고 있습니다.김지욱 기자입니다.",
+   "tags": [],
+   "metrics": {
+    "cluster": 105,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "SBS"
+  },
+  {
+   "id": "2a8696d74c662348",
+   "title": "여야 탄핵 대치에 '일몰 법안' 폐기 비상",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909364",
+   "published_at": "2026-12-25T06:23:00+09:00",
+   "summary": "대법원장 탄핵소추로 여야 대치가 극한에 이르면서 국회가 멈춰 섰습니다. 시기를 미리 정해놓고 효력이 사라지게 하는 이른바 일몰 법안들이 쌓여있는…",
+   "tags": [
+    "정치",
+    "사회"
+   ],
+   "metrics": {
+    "cluster": 104,
+    "outlets": 1,
+    "cluster_tags": [
+     "사회",
+     "정치"
+    ]
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "SBS"
+  },
+  {
+   "id": "0192087868790cbf",
+   "title": "트럼프, 중국 보복 경고에도…‘대중 AI 칩 통제법’ 서명 방침 - 한겨레",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSkxVUGhROWVvT1VkSXNTeVJNWFRadndaOXN3enZidDFjLW1FZFVvNTB5SEtyQ09DWGhNN3dLTUptdnQ1Zm85SDJNSE9hVVhNU1RhdjlzV0NVM1h5VFF0UmhyR2NoTk1fYzg2YU1xVnQ1R3E1QnVDZS10cmpHQXFzMUFR?oc=5",
+   "published_at": "2026-12-25T06:26:00+09:00",
+   "summary": "트럼프, 중국 보복 경고에도…‘대중 AI 칩 통제법’ 서명 방침 한겨레 트럼프 \"반도체 통제법 세부사항 대통령에 달려\"…행정부 재량 이행 시사 연합뉴스TV 산타랠리 문턱서 美증시 한주간 반도체만 뒷걸음 매일경제 마켓 주미 중국 대사관, 트럼프 반도체 수출통제법안 서명 의사에 “단호하게 ",
+   "tags": [
+    "경제",
+    "정치",
+    "국제",
+    "IT",
+    "AI",
+    "신기술"
+   ],
+   "metrics": {
+    "cluster": 123,
+    "outlets": 1,
+    "cluster_tags": [
+     "AI",
+     "IT",
+     "경제",
+     "국제",
+     "신기술",
+     "정치"
+    ]
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "구글뉴스 KR"
+  },
+  {
+   "id": "e0849c0b272c7abb",
+   "title": "\"기득권 압력에도 꿋꿋이\"…탄핵에는 침묵",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909368",
+   "published_at": "2026-12-25T07:00:00+09:00",
+   "summary": "이재명 대통령이 국정 목표를 달성하기 위해서는 기득권의 저항이나 부당한 압력에 주저하지 말아야 한다고 당부했습니다. 정치권과 시민사회가 촉각을 …",
    "tags": [
     "정치"
    ],
    "metrics": {
-    "cluster": 102,
+    "cluster": 103,
     "outlets": 1,
     "cluster_tags": [
      "정치"
@@ -1082,14 +773,14 @@
    "source_name": "SBS"
   },
   {
-   "id": "690816f703de4cbf",
-   "title": "'세기의 재산분할' 마침표 찍나…24일 최태원·노소영 재상고심 결론 - 연합인포맥스",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCMFdOOVdZcm9YLWZleXc5SEVacVFHTTJ3eGlydmNCNlRzbE56Wi1rZEhyU3lQd1Q0UXdXTWZuY2N6d3VnMVlVeVhYeVdRdnZJS3I2dDNZRTFXb0piRUNBZUY4WXVkcWxsTDRZTHU2N3I?oc=5",
-   "published_at": "2026-12-24T09:17:21+09:00",
-   "summary": "'세기의 재산분할' 마침표 찍나…24일 최태원·노소영 재상고심 결론 연합인포맥스 [속보] 대법 \"최태원, 노소영에 9440억 줘야\" 재산분할 확정 조선일보 '무상 여론조사' 윤석열·명태균 상고심 선고 앞둔 대법 뉴스1 최태원 회장, 김희영씨 공동 설립 재단에 20억 사재 출연 Daum ",
+   "id": "f8b54c20b1529c6a",
+   "title": "한쪽은 말라가고 한쪽은 잠기고…슈퍼 엘니뇨에 멍드는 남미 - 연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0c2VOdnlJeGFZSWZodVhYbWM5aXpDM1dMM3lHMENtU0xnbE9HWjJyRGY2NGxZTkhZbm5LR1pqSjB3WW9jcE9IZTZpdHgxcTl3V1JlcnpLYTQ4MkHSAWBBVV95cUxOV2hfVjB6bHg2TWJYcHN3M00yWnJGeFFFaHdSN0d3Sk9Eal9fQW9ZeDJYNG1CeGpOZS1DWkFRVWE2dlZCSXpfZzlWV2VtWklEb2R2MEhBZ01IWWplaGVEdlI?oc=5",
+   "published_at": "2026-12-25T07:12:51+09:00",
+   "summary": "한쪽은 말라가고 한쪽은 잠기고…슈퍼 엘니뇨에 멍드는 남미 연합뉴스 물폭탄 몰고 온 ‘아기 예수’… 남미를 울리다 조선일보 슈퍼 엘니뇨에 멍드는 남미…브라질 ‘가뭄’·페루 등 ‘폭우’ KBS 뉴스 남미 덮친 최악의 엘니뇨...산사태·홍수에 인명 피해 속출 YTN 사이언스 침수된 볼리비아 ",
    "tags": [],
    "metrics": {
-    "cluster": 113,
+    "cluster": 120,
     "outlets": 1,
     "cluster_tags": []
    },
@@ -1098,110 +789,52 @@
    "source_name": "구글뉴스 KR"
   },
   {
-   "id": "144cfef0a6d2beaf",
-   "title": "제주대 학생총회 밤샘 진통속 대법원장 탄핵소추 규탄 결의안 채택",
-   "url": "https://www.chosun.com/national/regional/2026/12/24/WSCE4HDCVBC7VPJYWYIU7IC3H4/",
-   "published_at": "2026-12-24T09:22:26+09:00",
-   "summary": "제주대 총학생회는 23일 열린 학생총회가 총학생회장의 대법원장 탄핵 국면과 무관한 안건 기습 상정과 회의 진행 방식을 둘러싼 논란으로 파행을 빚었지만, 이튿날 새벽 총학생회장을 배제한 채 다시 총회를 열어 대법원장 탄핵소추 규탄 결의문을 채택했다.",
+   "id": "e256c3bb6486f3f3",
+   "title": "우크라이나·러시아, 미국 중재 연휴 휴전 첫날 \"대규모 공습 보고 없어\" - VOA 한국어 홈페이지",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE40WlVrNmYzd3VuZEVRand0OWhhNjJOUkZJM1FFaVpkU1oxRGREOG9HbDJ4S1BCQVZNNWtTbVpuaGJrVzViY3MxR2pYdmhJQng1VmNaX0t3N2YtQjhrUUpmQng0UTR6LU93RC1JRUc3eVBmRXppaGNF0gF6QVVfeXFMT3ZZWWJtbUNKSWVmZlJnSkFnZklxMjVQSFM2NWgyS1pER3Q2Y0J0WGlnV09QVXVJQ05GSDdfYjl3MjBIVlNGRDd0QWFfb2xQQ1pxM0dXQVFiS2Q0VXpjMWJyeEdxTzBQbDVuZ2tRendRbWhzZWx4bU5hRlE?oc=5",
+   "published_at": "2026-12-25T07:22:59+09:00",
+   "summary": "우크라이나·러시아, 미국 중재 연휴 휴전 첫날 \"대규모 공습 보고 없어\" VOA 한국어 홈페이지 불안한 성탄 휴전‥러·우크라, 서로 합의 위반 주장 MBC 뉴스 트럼프, “푸틴에 대한 자신의 영향력 부족” 인정 뉴스타운 우크라·러시아 '성탄절 48시간 휴전' 대체로 유지 파이낸셜뉴스 성",
    "tags": [
-    "사회"
+    "국제"
    ],
    "metrics": {
-    "cluster": 26,
+    "cluster": 119,
     "outlets": 1,
     "cluster_tags": [
-     "사회"
+     "국제"
     ]
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "구글뉴스 KR"
+  },
+  {
+   "id": "c7725e1ddcada92e",
+   "title": "'12년째 새 앨범 無' 서태지, 결국 은퇴설 입 열었다…기억 잃어가는 부모님 직접 돌봐 [핫피플]",
+   "url": "https://www.chosun.com/entertainments/broadcast/2026/12/25/GZRGIZJVMIYWIYRXMMZTGYJUGE/",
+   "published_at": "2026-12-25T08:25:00+09:00",
+   "summary": "[OSEN=이인환 기자] 서태지가 12년째 새 정규 앨범을 내놓지 못하고 있는 속사정을 털어놓으며 은퇴설에 선을 그었다.서태지는 지난 24일 자신의 SNS에 '보고싶은 친구들과 나의 이야기'라는 제목의 장문을 올리고 음악 작업이 늦어지는 이유와 부모님의 건강 상태를 직접 밝혔다.서태지는",
+   "tags": [],
+   "metrics": {
+    "cluster": 17,
+    "outlets": 1,
+    "cluster_tags": []
    },
    "is_new": true,
    "streak_days": 1,
    "source_name": "조선일보"
   },
   {
-   "id": "272d682e3982f524",
-   "title": "새벽 심정지로 쓰러진 배달기사…119 영상통화가 살렸다",
-   "url": "https://www.hankyung.com/article/2026122498137",
-   "published_at": "2026-12-24T09:23:04+09:00",
-   "summary": "",
-   "tags": [],
-   "metrics": {
-    "cluster": 83,
-    "outlets": 1,
-    "cluster_tags": []
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "한국경제"
-  },
-  {
-   "id": "e34b73465ceebe83",
-   "title": "애플·삼성에 부품 팔더니…로봇 타고 주가 19% 껑충 뛴 회사",
-   "url": "https://www.hankyung.com/article/2026122498386",
-   "published_at": "2026-12-24T09:23:25+09:00",
-   "summary": "",
-   "tags": [
-    "IT",
-    "신기술"
-   ],
-   "metrics": {
-    "cluster": 82,
-    "outlets": 1,
-    "cluster_tags": [
-     "IT",
-     "신기술"
-    ]
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "한국경제"
-  },
-  {
-   "id": "d5d7cc47a5d1e6d0",
-   "title": "[단독] 서울대병원, 업비트 계정 만든다… 가상자산 기부 확대 대응",
-   "url": "https://www.hankyung.com/article/202612237499i",
-   "published_at": "2026-12-24T09:25:39+09:00",
-   "summary": "",
-   "tags": [
-    "사회"
-   ],
-   "metrics": {
-    "cluster": 81,
-    "outlets": 1,
-    "cluster_tags": [
-     "사회"
-    ]
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "한국경제"
-  },
-  {
-   "id": "036ba708193b2163",
-   "title": "[속보]노태악 전 중앙선관위원장, 묵묵부답 특검 출석···외유성 출장 의혹 - 경향신문",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YNTVhWm0tR1ZKNVhRaDZ4Ymg5dUc5RFN2ZlRGRUJybFQ0WlBUOXp2T3JyWEtselRaSUNSWDBnQ0dGNlpsTjl6Y2M1WHp6S3FZbURoNlFIME54QQ?oc=5",
-   "published_at": "2026-12-24T09:26:00+09:00",
-   "summary": "[속보]노태악 전 중앙선관위원장, 묵묵부답 특검 출석···외유성 출장 의혹 경향신문 [속보] 노태악 전 중앙선관위원장, 특검 첫 조사 출석‥묵묵부답 MBC 뉴스 '외유성 출장 의혹' 노태악 전 선관위원장, 피의자 조사 출석(종합) 연합뉴스 선관위 특검, 노태악 첫 소환·허철훈 3차 소환",
-   "tags": [],
-   "metrics": {
-    "cluster": 125,
-    "outlets": 1,
-    "cluster_tags": []
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "구글뉴스 KR"
-  },
-  {
-   "id": "2de4a861191d7f94",
-   "title": "[개장시황] 미중 무역 휴전 연장…코스피, 이틀 연속 반등",
-   "url": "https://www.hankyung.com/article/202612249790i",
-   "published_at": "2026-12-24T09:28:29+09:00",
-   "summary": "",
+   "id": "43e28800116dad32",
+   "title": "눈 내리는 크리스마스…밤사이 올겨울 최강 한파 주의 - 한겨레",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1TdEY1aTlJS0Fua0gwQTRFNHpqVjRLQkV1dkdoVFZDa0NTeHhpUmlkUkpVUzNydWxxQmRpSXNtQURwWlZuako4Y0dIYjdWRU9WZ2lLQmdXX1d5SkNpYUQwd2x3dXFGWDYyaVFudGFYX09Ldw?oc=5",
+   "published_at": "2026-12-25T08:26:00+09:00",
+   "summary": "눈 내리는 크리스마스…밤사이 올겨울 최강 한파 주의 한겨레 [내일날씨] 최저 -16도·낮에도 전국 영하권 한파…전라·제주 눈 연합뉴스 성탄절 ‘최강 한파’에 서해안과 제주도엔 ‘대설’ [930 날씨] KBS 뉴스 [오늘의 날씨] ‘화이트 크리스마스’ 강한 한파에 빙판길 유의 서울경제 제",
    "tags": [
     "경제"
    ],
    "metrics": {
-    "cluster": 80,
+    "cluster": 115,
     "outlets": 1,
     "cluster_tags": [
      "경제"
@@ -1209,13 +842,341 @@
    },
    "is_new": true,
    "streak_days": 1,
+   "source_name": "구글뉴스 KR"
+  },
+  {
+   "id": "d836f031e1111fa3",
+   "title": "美 저소득층 장바구니에 달렸다…한숨 돌린 월마트·크로거",
+   "url": "https://www.hankyung.com/article/202612241236i",
+   "published_at": "2026-12-25T08:30:05+09:00",
+   "summary": "",
+   "tags": [],
+   "metrics": {
+    "cluster": 86,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
    "source_name": "한국경제"
   },
   {
-   "id": "f69b6006938eca0f",
-   "title": "[속보] 강태영 NH농협은행장 1년 연임",
-   "url": "https://www.hankyung.com/article/2026122498807",
-   "published_at": "2026-12-24T09:29:09+09:00",
+   "id": "8d96b5eb5f0651b2",
+   "title": "성탄절 '디에이치 반포124' 공개한 현대건설, 내년 주가는?",
+   "url": "https://www.hankyung.com/article/202612240972i",
+   "published_at": "2026-12-25T08:30:05+09:00",
+   "summary": "",
+   "tags": [],
+   "metrics": {
+    "cluster": 87,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "한국경제"
+  },
+  {
+   "id": "e613367b1d05d22f",
+   "title": "'일타강사' 이지영 \"더는 못하겠다\" 최후통첩…대체 무슨 일",
+   "url": "https://www.hankyung.com/article/2026122518407",
+   "published_at": "2026-12-25T08:36:45+09:00",
+   "summary": "",
+   "tags": [],
+   "metrics": {
+    "cluster": 85,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "한국경제"
+  },
+  {
+   "id": "56a2afe179f2ea6d",
+   "title": "이번엔 쿠바?…트럼프 “군사행동 여부 수주 내 결정”",
+   "url": "https://www.donga.com/news/Inter/article/all/20261225/135265614/1",
+   "published_at": "2026-12-25T08:41:00+09:00",
+   "summary": "도널드 트럼프 미국 대통령이 24일(현지 시간) 쿠바에 대한 군사행동이 필요한지 수 주 내에 결정할 것이라고 밝혔다. 도널드 트럼프 미국 행정부는 최근 쿠바 인근에서 군사훈련을 하는 등 쿠바 공산주의 정권을 겨냥한 압박 수위를 높이고 있다. 트럼프 대통령은 이날 NBC 뉴스와의 전화 인",
+   "tags": [
+    "정치",
+    "국제"
+   ],
+   "metrics": {
+    "cluster": 73,
+    "outlets": 1,
+    "cluster_tags": [
+     "국제",
+     "정치"
+    ]
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "동아일보"
+  },
+  {
+   "id": "16205e0528cf92e7",
+   "title": "\"저택 한 채 값인데\"…2800캐럿 다이아 망치로 박살냈다고? [민은미의 명품 스토리텔러]",
+   "url": "https://www.hankyung.com/article/202612213158i",
+   "published_at": "2026-12-25T08:47:01+09:00",
+   "summary": "",
+   "tags": [],
+   "metrics": {
+    "cluster": 84,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "한국경제"
+  },
+  {
+   "id": "5a5830c4bad24bde",
+   "title": "진도 해상서 화물선 2척 충돌…한준호 장관 “가용 인력-장비 즉시 투입하라”",
+   "url": "https://www.donga.com/news/Society/article/all/20261225/135265639/1",
+   "published_at": "2026-12-25T08:50:00+09:00",
+   "summary": "전남광주 진도군 인근 해상에서 선박 2척이 충돌하는 사고가 발생했다. 두 선박에는 각각 18명과 17명 등 총 35명이 타고 있었으나 인명피해는 발생하지 않았다. 한준호 행정안전부 장관은 해양오염 확산을 막기 위해 가용한 모든 방제장비와 인력을 즉시 투입하라고 긴급 지시했다.사고는 25",
+   "tags": [
+    "정치",
+    "사회"
+   ],
+   "metrics": {
+    "cluster": 72,
+    "outlets": 1,
+    "cluster_tags": [
+     "사회",
+     "정치"
+    ]
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "동아일보"
+  },
+  {
+   "id": "f59c37be88e8db79",
+   "title": "[단독] 일본 억지 나흘 만에 '독도 훈련'…해병대도 투입",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909130",
+   "published_at": "2026-12-25T08:50:00+09:00",
+   "summary": "지난 18일 일본이 독도 영유권 주장을 담은 새 안보 3대 문서를 발표해 논란이 됐습니다. 억지 주장이 되풀이된 지 나흘 만에, 우리 군이 독도 방어 훈련을 실시했습니다.",
+   "tags": [
+    "국제"
+   ],
+   "metrics": {
+    "cluster": 107,
+    "outlets": 1,
+    "cluster_tags": [
+     "국제"
+    ]
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "SBS"
+  },
+  {
+   "id": "188ad549d9c11fb1",
+   "title": "여야 탄핵 대치에…곧 효력 사라지는 '일몰 법안' 비상",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909117",
+   "published_at": "2026-12-25T08:50:00+09:00",
+   "summary": "대법원장 탄핵소추를 둘러싼 여야 대치로, 국회가 사실상 멈춰 섰습니다. 곧 효력이 사라지는 일몰 법안들도 국회에 발이 묶여 있는데요. 올해를 넘기면 그 피해는 고스란히 국민에게 돌아갈 수밖에 없습니다.김혜민 기자가 보도합니다.",
+   "tags": [
+    "정치",
+    "사회"
+   ],
+   "metrics": {
+    "cluster": 104,
+    "outlets": 1,
+    "cluster_tags": [
+     "사회",
+     "정치"
+    ]
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "SBS"
+  },
+  {
+   "id": "c72003cee2f05600",
+   "title": "시국선언문서 \"탄핵은 정치 보복\"…민주당 답은 그대로",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909115",
+   "published_at": "2026-12-25T08:51:00+09:00",
+   "summary": "대학생들은 시국선언문에 민주당 등 집권 세력이 무엇을 잘못하고 있고, 또 어떻게 해야 하는지를 눌러 담았습니다. 그렇다면 민주당의 답은 무엇이었을까요?김지욱 기자가 전하겠습니다.",
+   "tags": [],
+   "metrics": {
+    "cluster": 108,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "SBS"
+  },
+  {
+   "id": "7703e3e6a329f314",
+   "title": "[부고] 박성재(로폼 AI센터장)씨 모친상",
+   "url": "https://www.hankyung.com/article/202612251860i",
+   "published_at": "2026-12-25T08:54:19+09:00",
+   "summary": "",
+   "tags": [
+    "IT",
+    "AI"
+   ],
+   "metrics": {
+    "cluster": 83,
+    "outlets": 1,
+    "cluster_tags": [
+     "AI",
+     "IT"
+    ]
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "한국경제"
+  },
+  {
+   "id": "afd2e6f5056257b6",
+   "title": "샴페인, 꼭 길쭉한 잔에만 따라야 할까…연말 파티의 작은 반전",
+   "url": "https://www.khan.co.kr/article/202612250900001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "published_at": "2026-12-25T09:00:00+09:00",
+   "summary": "연말 파티의 주인공은 꼭 값비싼 술이나 화려한 잔일 필요는 없다. pexels크리스마스와 연말 파티에서 샴페인 잔이 부딪치는 소리는 축제의 시작을 알리는 신호와도 같다. 가늘고 긴 잔에 황금빛 술을 채우면 기포가 줄지어 올라오고, 여럿이 잔을 들어 올리는 순간 분위기도 한껏 달아오른다.",
+   "tags": [],
+   "metrics": {
+    "cluster": 59,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "경향신문"
+  },
+  {
+   "id": "160861be9efc180c",
+   "title": "300번째 트리플 크라운 초읽기…관건은 블로킹? 서브? [발리볼 비키니]",
+   "url": "https://www.donga.com/news/Sports/article/all/20261225/135265444/1",
+   "published_at": "2026-12-25T09:00:00+09:00",
+   "summary": "• KB손해보험 아히(28)는 삼성화재를 상대로 치른 24일 평택 안방경기에서 블로킹으로 5점, 서브로 4점, 후위 공격으로 14점을 올렸습니다.한국프로배구에서는 이렇게 블로킹, 서브, 후위 공격으로 각 3점 이상 올렸을 때 ‘트리플 크라운’이라는 표현을 씁니다.‘코트 위의 포청천’으로",
+   "tags": [
+    "사회"
+   ],
+   "metrics": {
+    "cluster": 69,
+    "outlets": 1,
+    "cluster_tags": [
+     "사회"
+    ]
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "동아일보"
+  },
+  {
+   "id": "4d61867e0e7048bc",
+   "title": "‘크리스마스 특별하게 보내야 한다’는 분위기 부담… 20대 여성 74%·남성 58%",
+   "url": "https://www.donga.com/news/Society/article/all/20261224/135261939/2",
+   "published_at": "2026-12-25T09:00:00+09:00",
+   "summary": "성탄절을 앞두고 케이크·외식·숙박 등 시즌 가격 상승과 과도한 상업화에 대해 국민 대다수가 피로감을 느끼고 있는 것으로 나타났다.조사·데이터 컨설팅 기업 케이스탯(Kstat)이 전국 만 19세 이상 성인 남녀 1004명을 대상으로 크리스마스 인식 조사를 실시한 결과, 응답자의 90%가 ",
+   "tags": [],
+   "metrics": {
+    "cluster": 70,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "동아일보"
+  },
+  {
+   "id": "6ee5bdcc3fc4aad3",
+   "title": "칸트는 “스스로 생각하라” 했지만…이제는 생각마저 의심해야 [동아닷컴 금주의 신간]",
+   "url": "https://www.donga.com/news/Culture/article/all/20261223/135256558/2",
+   "published_at": "2026-12-25T09:00:00+09:00",
+   "summary": "현대 철학의 역할과 신경기술 시대의 정신적 자유, 집단에 속하려는 인간의 본능을 살펴본 신간 3권을 소개한다.",
+   "tags": [],
+   "metrics": {
+    "cluster": 71,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "동아일보"
+  },
+  {
+   "id": "bebfa354b4dfb30d",
+   "title": "누가 ‘노잼 도시’래?…마드리드의 진짜 즐거움은 식탁에서 시작된다",
+   "url": "https://www.khan.co.kr/article/202612250900011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "published_at": "2026-12-25T09:00:01+09:00",
+   "summary": "맛과 멋을 아는 ‘마드리드 미식 아카데미’ 회원들의 추천 코스 탐방기마드리드 사람들이 자정까지 저녁을 먹어도 건강한 이유?100년 넘은 노포 카사 시리아코. 이곳을 사랑하는 문인들과 왕족의 흔적이 벽을 가득 채웠다.“마드리드에 관해 이야기하려면, 일단 식탁에 앉아야 해요.”스페인 수도 ",
+   "tags": [],
+   "metrics": {
+    "cluster": 58,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "경향신문"
+  },
+  {
+   "id": "ae673a91281a020b",
+   "title": "\"예약 놓쳤어도\"…크리스마스 연휴 가볼 만한 유통가 명소 [정지은의 유통킥]",
+   "url": "https://www.hankyung.com/article/202612249563i",
+   "published_at": "2026-12-25T09:00:02+09:00",
+   "summary": "",
+   "tags": [],
+   "metrics": {
+    "cluster": 82,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "한국경제"
+  },
+  {
+   "id": "664e52bd175f89ee",
+   "title": "삼성·현대차 '로봇 동맹' 시나리오…중국 제칠 승부수 [강경주의 테크X]",
+   "url": "https://www.hankyung.com/article/2026122497156",
+   "published_at": "2026-12-25T09:00:04+09:00",
+   "summary": "",
+   "tags": [
+    "국제",
+    "자동차",
+    "신기술"
+   ],
+   "metrics": {
+    "cluster": 80,
+    "outlets": 1,
+    "cluster_tags": [
+     "국제",
+     "신기술",
+     "자동차"
+    ]
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "한국경제"
+  },
+  {
+   "id": "3de8ad0cac9b8f2c",
+   "title": "오페라에선 희극·현실에선 비극…'사랑의 묘약' 속 허위광고 [오페라 사회학]",
+   "url": "https://www.hankyung.com/article/202612240834i",
+   "published_at": "2026-12-25T09:00:04+09:00",
+   "summary": "",
+   "tags": [],
+   "metrics": {
+    "cluster": 81,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "한국경제"
+  },
+  {
+   "id": "0977a1aa5a7c0179",
+   "title": "5월에 주식 산 임원 90%가 손실…11월 공포에 사들인 임원은 75%가 웃었다",
+   "url": "https://www.hankyung.com/article/202612241217i",
+   "published_at": "2026-12-25T09:01:01+09:00",
    "summary": "",
    "tags": [],
    "metrics": {
@@ -1228,213 +1189,19 @@
    "source_name": "한국경제"
   },
   {
-   "id": "b762e1f9aa36b0fd",
-   "title": "\"한 장에 75만원이라니\"…명품백 대신 '이것'에 꽂혔다 [트렌드+]",
-   "url": "https://www.hankyung.com/article/202612249654g",
-   "published_at": "2026-12-24T09:30:06+09:00",
-   "summary": "",
-   "tags": [],
-   "metrics": {
-    "cluster": 78,
-    "outlets": 1,
-    "cluster_tags": []
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "한국경제"
-  },
-  {
-   "id": "1290daa4020135f6",
-   "title": "HK1789XSS-AA-003025-46839290",
-   "url": "https://www.hankyung.com/article/2026122498941",
-   "published_at": "2026-12-24T09:30:26+09:00",
-   "summary": "",
-   "tags": [],
-   "metrics": {
-    "cluster": 77,
-    "outlets": 1,
-    "cluster_tags": []
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "한국경제"
-  },
-  {
-   "id": "a91dec854548927e",
-   "title": "토스증권 보안팀, 해킹방어 대회 상금 600만원 기부",
-   "url": "https://www.hankyung.com/article/2026122498796",
-   "published_at": "2026-12-24T09:32:51+09:00",
-   "summary": "",
-   "tags": [],
-   "metrics": {
-    "cluster": 76,
-    "outlets": 1,
-    "cluster_tags": []
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "한국경제"
-  },
-  {
-   "id": "23f2f8510db3e311",
-   "title": "이 대통령, 신년 연하장 발송…\"한겨울 추위에도 봄은 자란다\"",
-   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907956",
-   "published_at": "2026-12-24T09:33:00+09:00",
-   "summary": "▲ 청와대가 24일 2027년 새해 연하장 사진을 공개했다.이재명 대통령은 24일 2027년 새해를 앞두고 보낸 신년연하장에서 …",
-   "tags": [
-    "정치"
-   ],
-   "metrics": {
-    "cluster": 101,
-    "outlets": 1,
-    "cluster_tags": [
-     "정치"
-    ]
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "SBS"
-  },
-  {
-   "id": "5240ff36a5e0a5b9",
-   "title": "HK1789X2-AA-003354-46839363",
-   "url": "https://www.hankyung.com/article/2026122499131",
-   "published_at": "2026-12-24T09:33:58+09:00",
-   "summary": "",
-   "tags": [],
-   "metrics": {
-    "cluster": 75,
-    "outlets": 1,
-    "cluster_tags": []
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "한국경제"
-  },
-  {
-   "id": "9f1bdc4d5f98f8e2",
-   "title": "HK1789X2-AB-003354-46839364",
-   "url": "https://www.hankyung.com/article/202612249914i",
-   "published_at": "2026-12-24T09:33:59+09:00",
-   "summary": "",
-   "tags": [],
-   "metrics": {
-    "cluster": 74,
-    "outlets": 1,
-    "cluster_tags": []
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "한국경제"
-  },
-  {
-   "id": "ea6e2919b1fc4d27",
-   "title": "하나증권, 각자대표 맞춰 조직개편…정보보안실 신설",
-   "url": "https://www.hankyung.com/article/2026122498766",
-   "published_at": "2026-12-24T09:34:16+09:00",
-   "summary": "",
-   "tags": [],
-   "metrics": {
-    "cluster": 73,
-    "outlets": 1,
-    "cluster_tags": []
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "한국경제"
-  },
-  {
-   "id": "f47f284ebaaa37c9",
-   "title": "KSD나눔재단, 특성화고에 장학금 등 2억8000만원 전달",
-   "url": "https://www.hankyung.com/article/2026122498746",
-   "published_at": "2026-12-24T09:34:55+09:00",
-   "summary": "",
-   "tags": [],
-   "metrics": {
-    "cluster": 72,
-    "outlets": 1,
-    "cluster_tags": []
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "한국경제"
-  },
-  {
-   "id": "3e5d2b15d20d0121",
-   "title": "[포토] 한국도미노피자, 삼성서울병원·세브란스병원에 기부금 전달",
-   "url": "https://www.hankyung.com/article/202612249911i",
-   "published_at": "2026-12-24T09:35:04+09:00",
-   "summary": "",
-   "tags": [
-    "사회"
-   ],
-   "metrics": {
-    "cluster": 71,
-    "outlets": 1,
-    "cluster_tags": [
-     "사회"
-    ]
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "한국경제"
-  },
-  {
-   "id": "ed063e5705085fab",
-   "title": "“내일도 같이 밥 먹자했는데”···괴산 계곡서 차박하던 연인 숨진 채 발견, 차량 내부서 가스난로 나와",
-   "url": "https://www.khan.co.kr/article/202612240936001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "published_at": "2026-12-24T09:36:00+09:00",
-   "summary": "경찰 마크. 경향신문 자료 사진충북 괴산 계곡에서 차박(차량을 이용한 숙박)을 하던 연인이 숨진 채 발견됐다.24일 경찰 등에 따르면 전날인 23일 오후 6시16분쯤 괴산군 쌍곡계곡 공터에 세워져 있던 승합차에서 연인 관계인 A씨(40대)와 B씨(50대)가 숨져있는 것을 A씨 동생이 발",
-   "tags": [
-    "사회"
-   ],
-   "metrics": {
-    "cluster": 56,
-    "outlets": 1,
-    "cluster_tags": [
-     "사회"
-    ]
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "경향신문"
-  },
-  {
-   "id": "cfbea07414a4ed18",
-   "title": "'나스닥 ETF' 美에 역수출한 타임폴리오...\"제일 큰 판에서 붙어볼 것\"",
-   "url": "https://www.hankyung.com/article/202612188720i",
-   "published_at": "2026-12-24T09:39:47+09:00",
-   "summary": "",
-   "tags": [
-    "경제"
-   ],
-   "metrics": {
-    "cluster": 70,
-    "outlets": 1,
-    "cluster_tags": [
-     "경제"
-    ]
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "한국경제"
-  },
-  {
-   "id": "c8c488c5858cdbe0",
-   "title": "현대제철 'H ONE' 용접 H형강 출하…AI DC·반도체 팹 공략",
-   "url": "https://www.hankyung.com/article/202612249871i",
-   "published_at": "2026-12-24T09:42:07+09:00",
+   "id": "15b3fd36a876e2cd",
+   "title": "삼성전자는 팔고 SK하이닉스는 샀다…반도체 투톱 경영진의 엇갈린 선택",
+   "url": "https://www.hankyung.com/article/202612241223i",
+   "published_at": "2026-12-25T09:04:02+09:00",
    "summary": "",
    "tags": [
     "IT",
-    "AI",
     "신기술"
    ],
    "metrics": {
-    "cluster": 69,
+    "cluster": 78,
     "outlets": 1,
     "cluster_tags": [
-     "AI",
      "IT",
      "신기술"
     ]
@@ -1444,643 +1211,39 @@
    "source_name": "한국경제"
   },
   {
-   "id": "5d879b342701896f",
-   "title": "장동혁 \"역사적인 밤, 학생들 열망으로 독재의 둑 터져\"",
-   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908002",
-   "published_at": "2026-12-24T09:50:00+09:00",
-   "summary": "국민의힘 장동혁 대표가 어제 조희대 대법원장 탄핵소추를 규탄하는 대학생들의 총궐기 대회를 보고 \"학생들의 열망으로 독재의 둑이 터졌다&#…",
+   "id": "a482f58c72675072",
+   "title": "\"통장에 40만원 꽂힌다\"…AI 호황에 전국민 '보너스' 쏜다",
+   "url": "https://www.hankyung.com/article/2026122518547",
+   "published_at": "2026-12-25T09:05:47+09:00",
+   "summary": "",
    "tags": [
-    "사회"
-   ],
-   "metrics": {
-    "cluster": 100,
-    "outlets": 1,
-    "cluster_tags": [
-     "사회"
-    ]
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "SBS"
-  },
-  {
-   "id": "4990a7a466760575",
-   "title": "“관광객 발길을 골목상권으로”···보령시, 내년 ‘6대 메가이벤트’에 경제 활로 건다",
-   "url": "https://www.khan.co.kr/article/202612240952001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "published_at": "2026-12-24T09:52:00+09:00",
-   "summary": "보령 방문의 해·섬비엔날레 등 연계사업 47개 발굴체류형 관광·지역 소비 확대 추진2027 메가이벤트 연계 지역경제 활성화 방안 보고회. 보령시 제공충남 보령시가 내년 잇따라 열리는 대규모 관광·문화·스포츠 행사를 지역경제 활성화의 계기로 삼기 위해 관광객의 체류와 소비를 유도하는 사업",
-   "tags": [
-    "경제"
-   ],
-   "metrics": {
-    "cluster": 55,
-    "outlets": 1,
-    "cluster_tags": [
-     "경제"
-    ]
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "경향신문"
-  },
-  {
-   "id": "f8862949ae2ca1ba",
-   "title": "세르비아 새 총리에 쇼슈키치 전 중앙은행 총재 지명…27일 조기 대선",
-   "url": "https://www.khan.co.kr/article/202612240952011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "published_at": "2026-12-24T09:52:01+09:00",
-   "summary": "세르비아 조기 대선을 나흘 앞둔 23일(현지시간) 수도 베오그라드에서 한 시민이 ‘우리는 누군지 안다’라고 적힌 라도미르 사이치치 대선 후보의 선거 광고판 앞을 지나고 있다. 학생명부가 지지하는 화학과 교수 사이치치는 각종 여론조사에서 압도적인 선두를 달리고 있다. EPA연합뉴스세르비아",
-   "tags": [
-    "정치"
-   ],
-   "metrics": {
-    "cluster": 54,
-    "outlets": 1,
-    "cluster_tags": [
-     "정치"
-    ]
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "경향신문"
-  },
-  {
-   "id": "7cecaa4794e3bf12",
-   "title": "트럼프 \"러·우크라, 성탄 휴전 토대로 종전하길\" - 연합뉴스TV",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HcFRnNU00U3hSbmNvSkFodk5oUU1neDc2aWdncVNSNnpUUG4yVFE5NDFUVUJ3ZGgtNlJfenJMZzVXZjdZSGFEQmVUb29oc2l6eWFiNnQ3ME5iS0IzNGVoNHFLelp3bGs?oc=5",
-   "published_at": "2026-12-24T09:57:00+09:00",
-   "summary": "트럼프 \"러·우크라, 성탄 휴전 토대로 종전하길\" 연합뉴스TV 우크라·러시아, 48시간 성탄 휴전 돌입…새해에도 휴전 연합뉴스 파괴된 집에서 생필품 수습하는 키이우 주민 뉴시스 젤렌스키 “성탄 직전, 트럼프에 개입 부탁…효과 없었다” KBS 뉴스 ‘성탄 휴전’ 앞두고도…러·우크라, 탄도",
-   "tags": [
-    "국제"
-   ],
-   "metrics": {
-    "cluster": 115,
-    "outlets": 1,
-    "cluster_tags": [
-     "국제"
-    ]
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "구글뉴스 KR"
-  },
-  {
-   "id": "5d3b3ec0ff6517e9",
-   "title": "서울 올해 착공 목표량 채웠다···3만1188가구 첫 삽",
-   "url": "https://www.khan.co.kr/article/202612241000001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "published_at": "2026-12-24T10:00:00+09:00",
-   "summary": "오세훈 서울시장이 지난 1일 경기도 수원시 영통구 수원컨벤션센터에서 열린 ‘수도권 주거 안정을 위한 정책 세미나’에서 주제발표를 하고 있다. 연합뉴스올해 서울 25개 정비사업장에서 총 3만1188가구가 착공에 들어갔다.서울시는 당초 목표로 세운 연내 3만 가구 착공 물량을 104% 초과",
-   "tags": [],
-   "metrics": {
-    "cluster": 52,
-    "outlets": 1,
-    "cluster_tags": []
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "경향신문"
-  },
-  {
-   "id": "2a567b3d8627cea3",
-   "title": "크리스마스 이브에 산타 왔나…코스피, 미중 휴전 연장에 1%대 상승 출발",
-   "url": "https://www.khan.co.kr/article/202612241001001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "published_at": "2026-12-24T10:01:00+09:00",
-   "summary": "지난달 30일(현지시간) 미국 뉴욕증권거래소(NYSE)에 산타클로스 풍선 인형이 세워진 가운데 트레이더들이 업무를 보고 있다. AFP연합뉴스미국과 중국의 무역휴전 연장 소식에 코스피가 24일 1% 넘게 상승 출발했다.이날 한국거래소에 따르면 코스피는 전 거래일보다 69.88포인트(1.3",
-   "tags": [
-    "경제",
-    "국제"
-   ],
-   "metrics": {
-    "cluster": 51,
-    "outlets": 1,
-    "cluster_tags": [
-     "경제",
-     "국제"
-    ]
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "경향신문"
-  },
-  {
-   "id": "89cbf1dc33eb106d",
-   "title": "\"정치적 문제 서적 몰래 읽어\"…中고위간부 줄줄이 숙청 - 연합뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FeXpJaTJINWF1WURUYlNveXN6UEQ4Q3ppRzVQUnkyeGlTbnBxVWxPSjZsYWR0OVJKUTc0OHV6bEhVUnd2ZlpPWHM0VzBTUlMzbVJIZy1JYWZDSUnSAWBBVV95cUxOaVZJUDBSSVp0TG1ob1BBU1BEQTVSREwxdUJVOGh2ZGU0OWd1eWhxLURhMW9BUnBjTlAzTDItM3lJMXdzSnJJdmpjRjJDMmo3c19jaVU2S1hKTU9rWVNqQXE?oc=5",
-   "published_at": "2026-12-24T10:05:45+09:00",
-   "summary": "\"정치적 문제 서적 몰래 읽어\"…中고위간부 줄줄이 숙청 연합뉴스 중국 고위간부 줄줄이 숙청…“정치적 문제 서적 몰래 읽어” KBS 뉴스 점집 드나들어도 처벌… 일상 전반까지 감찰망[박세희의 ‘차이나 스캔’] 문화일보 미중러 한자리에 앉힌 시진핑…잇단 숙청으로 '4기 집권' 다지기 머니투",
-   "tags": [
-    "국제"
-   ],
-   "metrics": {
-    "cluster": 123,
-    "outlets": 1,
-    "cluster_tags": [
-     "국제"
-    ]
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "구글뉴스 KR"
-  },
-  {
-   "id": "fc0eb8d9b25baa84",
-   "title": "중국 산시성 화학공장 폭발…‘2차 폭발’ 위험 1000명 이상 대피",
-   "url": "https://www.khan.co.kr/article/202612241007001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "published_at": "2026-12-24T10:07:00+09:00",
-   "summary": "중국중앙TV(CCTV) 화면 캡처중국 산시성의 화학 공장이 폭발해 사상자가 발생했다.24일 중국중앙TV(CCTV)에 따르면 전날 오후 10시 10분쯤 산시성 원청시 신장기술경제개발구에 있는 신장덱신화학공업유한공사(덱신 케미컬)에서 대규모 폭발 사고가 발생했다. 사고 당시 큰 폭발음과 함",
-   "tags": [
-    "경제",
-    "사회",
-    "국제"
-   ],
-   "metrics": {
-    "cluster": 50,
-    "outlets": 1,
-    "cluster_tags": [
-     "경제",
-     "국제",
-     "사회"
-    ]
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "경향신문"
-  },
-  {
-   "id": "3f3093a73db104b1",
-   "title": "국토차관 “한은과 직간접적 소통 충분히 했다···혁신도시 의료·교육 파격 지원”",
-   "url": "https://www.khan.co.kr/article/202612241008001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "published_at": "2026-12-24T10:08:00+09:00",
-   "summary": "김이탁 국토교통부 1차관. 국토부 제공김이탁 국토교통부 1차관이 2차 공공기관 이전 계획에 따른 한국은행의 세종 이전을 두고 “한은과 직간접적으로 소통을 충분히 해왔다”고 밝혔다.김 차관은 24일 KBS라디오 ‘소현정의 전격시사’와 인터뷰하면서 “한은도 지방분권법상 공공기관이라고 명확하",
-   "tags": [],
-   "metrics": {
-    "cluster": 49,
-    "outlets": 1,
-    "cluster_tags": []
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "경향신문"
-  },
-  {
-   "id": "1dcede2f96aa48e9",
-   "title": "“AI로 일자리 사라지면 직무전환 교육은?” AI 녹서 국민 질문 1위",
-   "url": "https://www.khan.co.kr/article/202612241014001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "published_at": "2026-12-24T10:14:00+09:00",
-   "summary": "인공지능(AI) 시대 일자리의 미래를 두고 국민이 가장 많이 던진 질문은 ‘직무전환 교육을 어떻게 보장할 것인가’로 나타났다. 청년의 첫 일자리와 중장년·고령자의 고용 안정에 대한 우려도 컸다.고용노동부는 ‘AI 시대 새로운 사회계약을 위한 녹서’에 담을 질문을 발굴하기 위해 지난달 1",
-   "tags": [
-    "경제",
     "IT",
     "AI"
    ],
    "metrics": {
-    "cluster": 48,
+    "cluster": 77,
     "outlets": 1,
     "cluster_tags": [
      "AI",
-     "IT",
-     "경제"
+     "IT"
     ]
    },
    "is_new": true,
    "streak_days": 1,
-   "source_name": "경향신문"
+   "source_name": "한국경제"
   },
   {
-   "id": "dc8fad039054bc69",
-   "title": "[속보]조희대 측 “헌법재판관 기피신청 보류·직무정지 효력정지 가처분은 적극”",
-   "url": "https://www.khan.co.kr/article/202612241015001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "published_at": "2026-12-24T10:15:00+09:00",
-   "summary": "조희대 대법원장이 자신의 탄핵 소추안이 가결된 지난 10일 서울 서초구 대법원 청사를 나서고 있다. 공동취재사진조희대 대법원장이 탄핵심판을 맡은 일부 헌법재판관들에 대해 기피신청을 보류하기로 했다. 직무정지 효력정지 가처분 신청은 적극적으로 검토하겠다고 했다.조 대법원장 측 대리인단은 ",
+   "id": "df45ce346ea0a43d",
+   "title": "\"아마존 CEO, 직접 오픈AI 비판 영화 '아티피셜' 배급포기 지시\"",
+   "url": "https://www.yna.co.kr/view/AKR20261225018100075",
+   "published_at": "2026-12-25T09:08:14+09:00",
+   "summary": "(로스앤젤레스=연합뉴스) 김경윤 특파원 = 샘 올트먼 오픈AI 최고경영자(CEO)를 신랄하게 묘사한 영화 '아티피셜'을 두고 제작사 아마존이 이...",
    "tags": [
-    "사회"
-   ],
-   "metrics": {
-    "cluster": 47,
-    "outlets": 1,
-    "cluster_tags": [
-     "사회"
-    ]
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "경향신문"
-  },
-  {
-   "id": "b19c556bc30fa47f",
-   "title": "[취재파일] 한미회담, '참사'로 깎기도 '에피소드'로 넘기기도",
-   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907893",
-   "published_at": "2026-12-24T10:15:00+09:00",
-   "summary": "\"군사 보호 비용을 대고, 그들을 보호하기 위해 우리가 돈을 내고 있잖아요. 우리가 그들을 좋아하고 사랑하긴 하지만, 그렇게는 못 합니다.",
-   "tags": [],
-   "metrics": {
-    "cluster": 99,
-    "outlets": 1,
-    "cluster_tags": []
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "SBS"
-  },
-  {
-   "id": "c6639ebf673f40b2",
-   "title": "“고물가에 외식도 양극화”…초고가·가성비 식당 예약 ‘쑥’",
-   "url": "https://www.donga.com/news/Economy/article/all/20261224/135260630/1",
-   "published_at": "2026-12-24T10:15:17+09:00",
-   "summary": "연말을 앞두고 외식 시장에서도 ‘초고가’와 ‘가성비’로 소비 양극화가 뚜렷해 지고 있다. 크리스마스 등 기념일을 맞아 고가 파인다이닝 등에서 특별한 시간을 보내려는 수요와 고물가가 장기화되면서 비용 부담을 최소화하려는 실속형 소비가 동시에 급증한 결과다.24일 업계에 따르면 요식업 통합",
-   "tags": [
-    "경제"
-   ],
-   "metrics": {
-    "cluster": 68,
-    "outlets": 1,
-    "cluster_tags": [
-     "경제"
-    ]
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "동아일보"
-  },
-  {
-   "id": "e780142c33f2e9b1",
-   "title": "엘엔디씨 “랜드업 VetMap, 수의사 동물병원 입지와 성장 고민 해결”",
-   "url": "https://www.donga.com/news/It/article/all/20261224/135260640/1",
-   "published_at": "2026-12-24T10:16:31+09:00",
-   "summary": "※경기창조경제혁신센터는 ‘2026년 창업도약패키지’ 주관기관으로, 창업기업의 사업화와 투자유치, 글로벌 진출을 지원하고 있습니다. IT동아는 경기창조경제혁신센터와 함께 참여기업의 기술과 사업 성과를 살펴보고, 다음 도약을 준비하는 창업가들의 이야기를 전합니다.부동산을 마련하려면 지역과 ",
-   "tags": [
-    "경제",
-    "부동산",
-    "사회"
-   ],
-   "metrics": {
-    "cluster": 67,
-    "outlets": 1,
-    "cluster_tags": [
-     "경제",
-     "부동산",
-     "사회"
-    ]
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "동아일보"
-  },
-  {
-   "id": "981d406e2969aa94",
-   "title": "심형탁♥사야 “하루 동생 찾아와…쌍둥이 임신”",
-   "url": "https://www.donga.com/news/Entertainment/article/all/20261224/135260656/1",
-   "published_at": "2026-12-24T10:19:16+09:00",
-   "summary": "심형탁, 사야 부부가 하루 동생이 생겼다고 알렸다. 지난 23일 방송된 KBS 2TV 예능 프로그램 ‘슈퍼맨이 돌아왔다’에서는 배우 심형탁이 아내 사야의 임신 소식을 전했다. 그는 “우리 가족에게 좋은 소식이 생겼다. 드디어 하루 동생이 찾아왔다”라고 고백했다. 이어 “동생이 생겼다고 ",
-   "tags": [],
-   "metrics": {
-    "cluster": 66,
-    "outlets": 1,
-    "cluster_tags": []
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "동아일보"
-  },
-  {
-   "id": "d1e5848fad1fc592",
-   "title": "[경제스냅] 예보, 대화형 인공지능 서비스 '예솜AI' 선보여",
-   "url": "https://www.yna.co.kr/view/AKR20261224056000002",
-   "published_at": "2026-12-24T10:20:22+09:00",
-   "summary": "▲ 예금보험공사는 24일 공사의 제도와 서비스를 국민이 보다 쉽게 안내받을 수 있도록 생성형 인공지능(AI) 기반의 대화형 안내 서비스 '예솜A...",
-   "tags": [
-    "경제",
     "IT",
     "AI"
    ],
    "metrics": {
     "cluster": 14,
-    "outlets": 1,
-    "cluster_tags": [
-     "AI",
-     "IT",
-     "경제"
-    ]
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "연합뉴스"
-  },
-  {
-   "id": "10b7860466fbb332",
-   "title": "영유아 체험정보 한눈에…경기교육청, 누리집 '해봄길' 개설",
-   "url": "https://www.yna.co.kr/view/AKR20261224055000061",
-   "published_at": "2026-12-24T10:20:27+09:00",
-   "summary": "(수원=연합뉴스) 이영주 기자 = 경기도교육청은 도내 31개 시·군의 영유아 체험 정보를 한눈에 볼 수 있는 누리집 '해봄길'을 개설했다고 24...",
-   "tags": [],
-   "metrics": {
-    "cluster": 13,
-    "outlets": 1,
-    "cluster_tags": []
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "연합뉴스"
-  },
-  {
-   "id": "f1fc6d272c7ea3f5",
-   "title": "‘도시정비법 위반 혐의’ 부평구 재개발사업 조합장 송치",
-   "url": "https://www.donga.com/news/Society/article/all/20261224/135260670/1",
-   "published_at": "2026-12-24T10:20:55+09:00",
-   "summary": "인천 부평구 일대에서 9만5000여㎡ 규모의 정비사업을 추진하는 재개발사업 조합장이 총회 의결 없이 예산을 집행해 공소청에 넘겨졌다.인천 남동경찰서는 부평구 모 재개발정비사업 조합장 A씨를 도시 및 주거환경정비법 위반 혐의로 공소청에 불구속 송치했다고 24일 밝혔다.A씨는 2024년과 ",
-   "tags": [
-    "사회"
-   ],
-   "metrics": {
-    "cluster": 65,
-    "outlets": 1,
-    "cluster_tags": [
-     "사회"
-    ]
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "동아일보"
-  },
-  {
-   "id": "02e9b52dd1bdef51",
-   "title": "산사태·지반침하 막는 말뚝 연구…홍원표 중앙대 명예교수 별세",
-   "url": "https://www.yna.co.kr/view/AKR20261224053700505",
-   "published_at": "2026-12-24T10:21:25+09:00",
-   "summary": "(서울=연합뉴스) 이충원 기자 = 산사태 방지용 '억지 말뚝'의 설계법을 공동 개발하고, 연약지반의 침하를 줄이는 '성토(盛土) 지지 말뚝' 연...",
-   "tags": [],
-   "metrics": {
-    "cluster": 12,
-    "outlets": 1,
-    "cluster_tags": []
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "연합뉴스"
-  },
-  {
-   "id": "9b77c025abc37dc1",
-   "title": "KCC글라스 4년 연속 ESG 통합 A등급…글로벌 평가서도 최고 등급",
-   "url": "https://www.donga.com/news/Economy/article/all/20261224/135260679/1",
-   "published_at": "2026-12-24T10:21:38+09:00",
-   "summary": "KCC글라스는 한국ESG기준원(KCGS)이 실시한 ‘2026년 ESG 평가’에서 4년 연속 통합 A등급을 획득했다고 24일 밝혔다. 사회 부문에서는 인권경영 체계 고도화와 협력사 동반성장 등의 성과를 바탕으로 A+등급을 받았다.한국ESG기준원은 매년 국내 기업의 환경(E), 사회(S),",
-   "tags": [],
-   "metrics": {
-    "cluster": 64,
-    "outlets": 1,
-    "cluster_tags": []
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "동아일보"
-  },
-  {
-   "id": "b9e51b6a5d4e7f78",
-   "title": "[게시판] 조원복 KCGI자산운용 대표, '사람 살리는 금융' 캠페인 동참",
-   "url": "https://www.yna.co.kr/view/AKR20261224056400008",
-   "published_at": "2026-12-24T10:21:47+09:00",
-   "summary": "▲ KCGI자산운용은 조원복 대표가 불법사금융 피해 예방과 금융취약계층 보호를 위해 서민금융진흥원이 주관하는 '사람 살리는 금융' 릴레이 캠페인...",
-   "tags": [],
-   "metrics": {
-    "cluster": 11,
-    "outlets": 1,
-    "cluster_tags": []
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "연합뉴스"
-  },
-  {
-   "id": "19d51804cd283ce9",
-   "title": "에이티즈, 올해 멜론서 7천582만회 재생…작년보다 2.6배 ↑",
-   "url": "https://www.yna.co.kr/view/AKR20261224053400005",
-   "published_at": "2026-12-24T10:22:50+09:00",
-   "summary": "(서울=연합뉴스) 이태수 기자 = 그룹 에이티즈가 올해 '배드'(BAD)의 히트에 힘입어 국내 대표 음원 플랫폼 멜론에서 가파른 스트리밍 성장세...",
-   "tags": [],
-   "metrics": {
-    "cluster": 10,
-    "outlets": 1,
-    "cluster_tags": []
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "연합뉴스"
-  },
-  {
-   "id": "671c4fec3f9f0ed7",
-   "title": "경부선 노량진역서 화물열차 51분간 멈춰…상행선 운행 지연",
-   "url": "https://www.yna.co.kr/view/AKR20261224057000004",
-   "published_at": "2026-12-24T10:23:00+09:00",
-   "summary": "(서울=연합뉴스) 김동한 기자 = 24일 오전 9시 14분께 서울 동작구 노량진역에서 경부선 상행선을 달리던 화물열차가 차량 고장으로 멈춰 섰다...",
-   "tags": [],
-   "metrics": {
-    "cluster": 9,
-    "outlets": 1,
-    "cluster_tags": []
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "연합뉴스"
-  },
-  {
-   "id": "aeeb92e1f0470fd9",
-   "title": "美, 성탄절 앞두고 폭설·폭우로 교통대란…항공편 7천편 지연",
-   "url": "https://www.yna.co.kr/view/AKR20261224051100009",
-   "published_at": "2026-12-24T10:23:15+09:00",
-   "summary": "(서울=연합뉴스) 현영복 기자 = 성탄절 연휴를 앞두고 미국을 덮친 폭설과 폭우로 수천편의 항공편이 지연되거나 결항하고 고속도로 곳곳이 일시 폐...",
-   "tags": [
-    "국제"
-   ],
-   "metrics": {
-    "cluster": 8,
-    "outlets": 1,
-    "cluster_tags": [
-     "국제"
-    ]
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "연합뉴스"
-  },
-  {
-   "id": "70d46d1bd7443a75",
-   "title": "“충치 심한데 뽑아야 하나요”…90%는 보존 가능",
-   "url": "https://www.donga.com/news/It/article/all/20261224/135260693/1",
-   "published_at": "2026-12-24T10:23:17+09:00",
-   "summary": "연세대 치과대학병원은 2008년 국내 최초로 치과현미경센터를 개소한 후 1만3000건이 넘는 미세치근단수술과 의도적 치아재식술을 실시했다고 24일 밝혔다.보통 심한 충치나 외상으로 치아 내부 신경조직에 염증 또는 감염이 발생하면 근관치료(신경치료)를 한다. 하지만 치료 후에도 뿌리 주변",
-   "tags": [
-    "사회"
-   ],
-   "metrics": {
-    "cluster": 63,
-    "outlets": 1,
-    "cluster_tags": [
-     "사회"
-    ]
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "동아일보"
-  },
-  {
-   "id": "5d1b4683656e407f",
-   "title": "동방신기 최강창민, 크리스마스 맞아 5천만원 기부",
-   "url": "https://www.yna.co.kr/view/AKR20261224056800005",
-   "published_at": "2026-12-24T10:23:20+09:00",
-   "summary": "(서울=연합뉴스) 이태수 기자 = 그룹 동방신기의 최강창민이 크리스마스를 맞아 삼성서울병원에 5천만원을 기부했다고 소속사 SM엔터테인먼트가 24...",
-   "tags": [
-    "사회"
-   ],
-   "metrics": {
-    "cluster": 7,
-    "outlets": 1,
-    "cluster_tags": [
-     "사회"
-    ]
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "연합뉴스"
-  },
-  {
-   "id": "bce4f91979e19618",
-   "title": "[속보] 대법 “최태원, 노소영에 9440억 줘야” 재산분할 확정",
-   "url": "https://www.chosun.com/national/court_law/2026/12/24/WF6OIPGCYVBQZPXPJR42U6WP4A/",
-   "published_at": "2026-12-24T10:24:00+09:00",
-   "summary": "최태원 SK그룹 회장이 노소영 아트센터 나비 관장에게 재산 분할금 9440억원을 지급하라는 판결이 24일 대법원에서 확정됐다. 최 회장이 2015년 12월 혼외자가 있다는 사실을 공개하며 이혼 의사를 밝힌 지 11년, 법원에 이혼 조정을 신청한 지 9년 5개월 만이다.",
-   "tags": [
-    "사회"
-   ],
-   "metrics": {
-    "cluster": 22,
-    "outlets": 1,
-    "cluster_tags": [
-     "사회"
-    ]
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "조선일보"
-  },
-  {
-   "id": "54a38df097e8aa3f",
-   "title": "[속보]“최태원, 노소영에 9440억원 지급” 대법원 확정…9년 법정 다툼 마무리",
-   "url": "https://www.khan.co.kr/article/202612241024001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "published_at": "2026-12-24T10:24:00+09:00",
-   "summary": "최태원 SK그룹 회장(왼쪽)과 노소영 아트센터 나비 관장(오른쪽). 권도현 기자대법원이 24일 최태원 SK그룹 회장과 노소영 아트센터 나비 관장의 이혼에 따른 재산분할 소송 재상고심을 열어 최 회장이 노 관장에게 9440억원을 지급하라고 확정했다. 최 회장의 2017년 이혼조정 신청으로",
-   "tags": [
-    "사회"
-   ],
-   "metrics": {
-    "cluster": 46,
-    "outlets": 1,
-    "cluster_tags": [
-     "사회"
-    ]
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "경향신문"
-  },
-  {
-   "id": "822af5a0a11f4a03",
-   "title": "한병도, '일몰법 연내 처리 비상'에 \"모든 피해와 국회 파행 책임, 국힘에\"",
-   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908117",
-   "published_at": "2026-12-24T10:24:00+09:00",
-   "summary": "▲ 더불어민주당 한병도 원내대표가 24일 국회에서 열린 정책조정회의에서 발언하고 있다.한병도 민주당 원내대표는 국민의힘의 전면 필리버…",
-   "tags": [
-    "정치"
-   ],
-   "metrics": {
-    "cluster": 98,
-    "outlets": 1,
-    "cluster_tags": [
-     "정치"
-    ]
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "SBS"
-  },
-  {
-   "id": "95f3978030d82e7a",
-   "title": "전주사랑상품권 내년 2천500억으로 500억 ↑…월 한도 20만원",
-   "url": "https://www.yna.co.kr/view/AKR20261224055100055",
-   "published_at": "2026-12-24T10:24:10+09:00",
-   "summary": "(전주=연합뉴스) 김동철 기자 = 전북 전주시는 골목상권 활성화와 소상공인 매출 증대를 위해 내년에 지역화폐인 '전주사랑상품권' 발행 규모를 올...",
-   "tags": [],
-   "metrics": {
-    "cluster": 6,
-    "outlets": 1,
-    "cluster_tags": []
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "연합뉴스"
-  },
-  {
-   "id": "db37a3212fda0abf",
-   "title": "\"정성껏 키운 꽃과 채소로 이웃 도와요\"…울산산업고, 기부 앞장",
-   "url": "https://www.yna.co.kr/view/AKR20261224055200057",
-   "published_at": "2026-12-24T10:24:22+09:00",
-   "summary": "(울산=연합뉴스) 장영은 기자 = 울산 울주군은 울산산업고등학교(교장 송영준)가 울주군 삼남읍 취약계층을 돕기 위해 학생들의 활동수익금 91만4...",
-   "tags": [
-    "사회"
-   ],
-   "metrics": {
-    "cluster": 5,
-    "outlets": 1,
-    "cluster_tags": [
-     "사회"
-    ]
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "연합뉴스"
-  },
-  {
-   "id": "03e028f8a5716b5b",
-   "title": "춘식이 품은 ‘복주머니 이즐카드’ 2종, 30일 CU 출시…대중교통·가맹점 결제 겸용",
-   "url": "https://www.donga.com/news/Economy/article/all/20261224/135260711/1",
-   "published_at": "2026-12-24T10:24:35+09:00",
-   "summary": "카카오프렌즈 캐릭터 ‘춘식이’를 담은 신년 교통카드가 오는 30일 전국 CU 편의점에서 출시된다. ㈜이동의즐거움(대표 이정환)은 2027년 정미년(丁未年) ‘붉은 양의 해’를 맞아 카카오프렌즈와 협업한 신년 에디션 ‘카카오프렌즈 춘식이 복주머니 이즐카드’ 2종을 한정 수량으로 판매한다고",
-   "tags": [],
-   "metrics": {
-    "cluster": 62,
-    "outlets": 1,
-    "cluster_tags": []
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "동아일보"
-  },
-  {
-   "id": "d72f2a7340d38c66",
-   "title": "[신종근의 K-리큐르 이야기] 검은 쌀이 빚은 보랏빛 술, 흑미주",
-   "url": "https://www.yna.co.kr/view/AKR20261224046600371",
-   "published_at": "2026-12-24T10:24:39+09:00",
-   "summary": "막걸리라고 하면 으레 뽀얀 우윳빛을 떠올린다. 그런데 어떤 막걸리는 은은한 보랏빛을 띠고, 어떤 약주는 로제와인처럼 맑은 붉은빛을 낸다. 쌀이 ...",
-   "tags": [],
-   "metrics": {
-    "cluster": 3,
-    "outlets": 1,
-    "cluster_tags": []
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "연합뉴스"
-  },
-  {
-   "id": "85101b9946289c07",
-   "title": "카카오, 대학생 502명과 장애인·고령자 돕는 AI 기술 개발",
-   "url": "https://www.yna.co.kr/view/AKR20261224056600017",
-   "published_at": "2026-12-24T10:25:38+09:00",
-   "summary": "(사진=연합뉴스) 김미정 기자 = 카카오[035720]가 올해 전국 18개 대학 학생 502명과 인공지능(AI)을 활용해 지역사회 문제를 해결할...",
-   "tags": [
-    "IT",
-    "AI"
-   ],
-   "metrics": {
-    "cluster": 2,
     "outlets": 1,
     "cluster_tags": [
      "AI",
@@ -2092,54 +1255,14 @@
    "source_name": "연합뉴스"
   },
   {
-   "id": "3126b15010f3061b",
-   "title": "조희대측, 재판관 기피신청 보류…직무정지 가처분은 적극 검토",
-   "url": "https://www.donga.com/news/Society/article/all/20261224/135260717/1",
-   "published_at": "2026-12-24T10:26:00+09:00",
-   "summary": "조희대 대법원장 측이 탄핵심판 공정성 논란이 제기된 일부 헌법재판관에 대한 기피 신청을 일단 보류하기로 했다. 직무정지 효력정지 가처분 신청은 적극적으로 검토하겠다고 밝혔다.조 대법원장 대리인단은 24일 언론 공지를 통해 “기피 신청을 심도 있게 검토했지만 신속한 절차 진행에 방해가 될",
-   "tags": [
-    "사회"
-   ],
-   "metrics": {
-    "cluster": 61,
-    "outlets": 1,
-    "cluster_tags": [
-     "사회"
-    ]
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "동아일보"
-  },
-  {
-   "id": "5684129f708cdabe",
-   "title": "계명대 총학생회, 24일 대법원장 탄핵 추진 규탄 학생총회 여부 논의",
-   "url": "https://www.khan.co.kr/article/202612241027001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "published_at": "2026-12-24T10:27:00+09:00",
-   "summary": "계명대 재학생들이 지난 17일 성서캠퍼스 정문 앞에서 집회를 열고 여권의 조희대 대법원장 탄핵 소추를 비판하는 시국선언문을 발표하고 있다. 연합뉴스전국 대학가를 중심으로 조희대 대법원장 탄핵 추진을 규탄하는 움직임이 이어지는 가운데 계명대 총학생회도 학생총회 소집 여부를 논의하기로 했다",
-   "tags": [
-    "사회"
-   ],
-   "metrics": {
-    "cluster": 45,
-    "outlets": 1,
-    "cluster_tags": [
-     "사회"
-    ]
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "경향신문"
-  },
-  {
-   "id": "6dabb8e04b83207b",
-   "title": "'출근길 서강대교 고공시위' 50대 남성 구속심사 출석",
-   "url": "https://www.yna.co.kr/view/AKR20261224057200004",
-   "published_at": "2026-12-24T10:27:28+09:00",
-   "summary": "(서울=연합뉴스) 김채린 기자 = 서울 서강대교 남단 도로 표지판 위에서 고공 시위를 벌인 50대 남성이 구속 심사를 받는다.",
+   "id": "972a17a2338e89f7",
+   "title": "세계의 날씨(12월25일)",
+   "url": "https://www.yna.co.kr/view/AKR20261225018200009",
+   "published_at": "2026-12-25T09:08:36+09:00",
+   "summary": "(09:00)",
    "tags": [],
    "metrics": {
-    "cluster": 0,
+    "cluster": 13,
     "outlets": 1,
     "cluster_tags": []
    },
@@ -2148,104 +1271,38 @@
    "source_name": "연합뉴스"
   },
   {
-   "id": "604ff345c38ad08d",
-   "title": "일동제약 위식도역류질환 신약 ‘큐라잔’ 품목허가 신청… 국내외 상용화 추진",
-   "url": "https://www.donga.com/news/Economy/article/all/20261224/135260737/1",
-   "published_at": "2026-12-24T10:27:30+09:00",
-   "summary": "일동제약은 소화성궤양용제 ‘큐라잔(성분명 파도프라잔)’의 국내 상용화를 위해 식품의약품안전처에 품목허가를 신청했다고 24일 밝혔다.큐라잔은 일동제약이 자체 발굴한 칼륨경쟁적 위산분비억제제(P-CAB) 계열 신약이다. 위산 분비에 관여하는 양성자펌프에 칼륨이 결합하는 것을 차단해 위산 분",
-   "tags": [],
-   "metrics": {
-    "cluster": 60,
-    "outlets": 1,
-    "cluster_tags": []
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "동아일보"
-  },
-  {
-   "id": "1885a64fb43baf13",
-   "title": "대전시, 내년 고향사랑기부 답례품 공급업체 모집",
-   "url": "https://www.khan.co.kr/article/202612241028001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "published_at": "2026-12-24T10:28:00+09:00",
-   "summary": "대전시 고향사랑기부제 홈페이지 화면 캡처.대전시가 내년도 고향사랑기부제에 참여할 답례품 공급업체를 모집한다.대전시는 2027년 고향사랑기부제 신규 답례품 공급업체 모집 공고를 했다고 24일 밝혔다.고향사랑기부제는 거주지 외 지방자치단체에 일정금액을 기부하면 연말정산 세액공제 혜택과 기부",
-   "tags": [],
-   "metrics": {
-    "cluster": 44,
-    "outlets": 1,
-    "cluster_tags": []
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "경향신문"
-  },
-  {
-   "id": "4eb87acc53f3fb35",
-   "title": "개청 이래 최대 예산 증액, 동포와 함께 미래로 가는 마중물[기고/김경협]",
-   "url": "https://www.donga.com/news/Politics/article/all/20261224/135253433/1",
-   "published_at": "2026-12-24T10:28:00+09:00",
-   "summary": "지난 9월, 필자는 2027년도 정부예산안을 설명하며 700만 동포의 요구를 모두 담기에는 여전히 부족하다고 평가했다. 그로부터 석 달, 국회는 재외동포청 예산을 정부안보다 174억원 늘린 1542억원으로 확정했다. 올해보다 415억원(36.8%) 늘어난 것으로, 2023년 개청 이래 ",
+   "id": "26237e059cdbdedf",
+   "title": "트럼프 \"수출통제 현대화법 서명하겠다...거부권 행사 안해\"[워싱턴나우+]",
+   "url": "https://www.hankyung.com/article/202612251864i",
+   "published_at": "2026-12-25T09:09:41+09:00",
+   "summary": "",
    "tags": [
-    "정치"
+    "경제",
+    "국제"
    ],
    "metrics": {
-    "cluster": 59,
+    "cluster": 75,
     "outlets": 1,
     "cluster_tags": [
-     "정치"
+     "경제",
+     "국제"
     ]
    },
    "is_new": true,
    "streak_days": 1,
-   "source_name": "동아일보"
+   "source_name": "한국경제"
   },
   {
-   "id": "8cfb97a1aaabf787",
-   "title": "이찬원 '시절인연', 진진경 감성으로 재탄생..27일 리메이크 발매",
-   "url": "https://www.chosun.com/entertainments/music/2026/12/24/MRTGENBRG5RGIYRRME4WEYLFHA/",
-   "published_at": "2026-12-24T10:29:00+09:00",
-   "summary": "[OSEN=장우영 기자] 가수 진진경이 이찬원 원곡 '시절인연'을 리메이크한다.진진경은 오는 27일 낮 12시, 각종 음원 사이트를 통해 이찬원의 원곡 '시절인연'을 리메이크한 음원을 발매한다.‘시절인연’은 삶은 결국 누군가를 만나고 헤어지는 일이며, 모든 만남에는 다 때가 있다는 철학",
-   "tags": [],
-   "metrics": {
-    "cluster": 24,
-    "outlets": 1,
-    "cluster_tags": []
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "조선일보"
-  },
-  {
-   "id": "fa14f43aa00bfd49",
-   "title": "부산시교육청, 내년 학교 밖 청소년에 월 5만 원 활동비 지원",
-   "url": "https://www.khan.co.kr/article/202612241029001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "published_at": "2026-12-24T10:29:00+09:00",
-   "summary": "부산시교육청 전경. 연합뉴스부산시교육청이 학교 밖 청소년을 대상으로 한 지원을 대폭 확대한다.부산교육청은 내년부터 학교 밖 청소년에게 월 5만 원의 ‘교육 참여 활동비’를 지급할 예정이라고 24일 밝혔다. 이 사업은 학교를 다니지 않더라도 청소년들이 배움의 기회에서 소외되지 않도록 하기",
-   "tags": [
-    "사회"
-   ],
-   "metrics": {
-    "cluster": 43,
-    "outlets": 1,
-    "cluster_tags": [
-     "사회"
-    ]
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "경향신문"
-  },
-  {
-   "id": "58d3676f693cca0c",
-   "title": "MLB 맨프레드 커미셔너, 美 의회 보낸 서한 통해 “최근 7년간 적자” 주장",
-   "url": "https://www.donga.com/news/Sports/article/all/20261224/135260759/1",
-   "published_at": "2026-12-24T10:30:32+09:00",
-   "summary": "롭 맨프레드 메이저리그(MLB) 커미셔너가 미국 의회의 질의에 MLB가 최근 7년 동안 적자를 기록했다며 샐러리캡(연봉 총액 상한제) 도입이 필요하다는 입장을 재확인했다. AP통신과 ESPN의 24일(한국 시간) 보도에 따르면 맨프레드 커미셔너는 미국 의회의 질의에 25장 분량의 답변 ",
+   "id": "4657863ca6db59fb",
+   "title": "시진핑 부인이 입은 붉은 드레스…아디다스도 주목한 '중국풍' [차이나 워치]",
+   "url": "https://www.hankyung.com/article/202612251882i",
+   "published_at": "2026-12-25T09:09:44+09:00",
+   "summary": "",
    "tags": [
     "국제"
    ],
    "metrics": {
-    "cluster": 58,
+    "cluster": 76,
     "outlets": 1,
     "cluster_tags": [
      "국제"
@@ -2253,14 +1310,72 @@
    },
    "is_new": true,
    "streak_days": 1,
-   "source_name": "동아일보"
+   "source_name": "한국경제"
   },
   {
-   "id": "46d8e93a28bbe8e8",
-   "title": "클라라, 중국서 10년 활동하더니…낯설어진 얼굴",
-   "url": "https://www.donga.com/news/Culture/article/all/20261224/135260772/1",
-   "published_at": "2026-12-24T10:31:38+09:00",
-   "summary": "배우 클라라가 중국에서 연기 활동을 이어가는 가운데 한층 서구적인 분위기의 외모로 눈길을 끌었다. 클라라는 지난 23일 서울 종로구 상명대학교에서 열린 2026 에이판(APAN) 스타 어워즈에 참석했다. 이날 클라라는 연기 활동뿐 아니라 화제성과 영향력을 보여준 인물에게 수여하는 ‘아이",
+   "id": "f37f83b5496020aa",
+   "title": "밀양 마이스터고생, 혈액암 학우 어머니 위해 헌혈증 모아 기증",
+   "url": "https://www.yna.co.kr/view/AKR20261224124200052",
+   "published_at": "2026-12-25T09:10:01+09:00",
+   "summary": "(밀양=연합뉴스) 김동민 기자 = 경남 밀양 한국나노마이스터고등학교 학생들이 헌혈에 참여한 뒤 받은 헌혈증서를 혈액암으로 투병 중인 학우의 어머...",
+   "tags": [
+    "사회"
+   ],
+   "metrics": {
+    "cluster": 12,
+    "outlets": 1,
+    "cluster_tags": [
+     "사회"
+    ]
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "연합뉴스"
+  },
+  {
+   "id": "cff87c7968d9416f",
+   "title": "트럼프 \"수출통제 현대화법 서명하겠다…거부권 행사 안해\" [이상은의 워싱턴나우]",
+   "url": "https://www.hankyung.com/article/202612251888i",
+   "published_at": "2026-12-25T09:12:05+09:00",
+   "summary": "",
+   "tags": [
+    "경제",
+    "국제"
+   ],
+   "metrics": {
+    "cluster": 75,
+    "outlets": 1,
+    "cluster_tags": [
+     "경제",
+     "국제"
+    ]
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "한국경제"
+  },
+  {
+   "id": "a570b3be92c19ce5",
+   "title": "허리 치료 권유에 '발끈'…지인 살해하려 한 50대 실형",
+   "url": "https://www.yna.co.kr/view/AKR20261225013000062",
+   "published_at": "2026-12-25T09:13:00+09:00",
+   "summary": "(춘천=연합뉴스) 강태현 기자 = 허리 통증 치료를 권하며 치료비까지 대주겠다는 지인의 말을 잔소리로 여겨 흉기로 살해하려고 한 50대가 실형을...",
+   "tags": [],
+   "metrics": {
+    "cluster": 11,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "연합뉴스"
+  },
+  {
+   "id": "e134134e0760b57b",
+   "title": "‘중국·일본산 수산물 국내산으로 둔갑’···대전지역 음식점 4곳 적발",
+   "url": "https://www.khan.co.kr/article/202612250918001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "published_at": "2026-12-25T09:18:00+09:00",
+   "summary": "대전지역 한 음식점에서 원산지 표시 위반으로 적발된 수산물. 대전시 제공중국산이나 일본산 수산물을 국내산으로 속여 판 대전지역 음식점들이 적발됐다.대전시 특별사법경찰은 지난 10월부터 두 달간 농수산물 원산지 표시 위반 행위에 대한 기획수사를 실시해 위반 음식점 4곳을 적발했다고 25일",
    "tags": [
     "사회",
     "국제"
@@ -2275,20 +1390,68 @@
    },
    "is_new": true,
    "streak_days": 1,
+   "source_name": "경향신문"
+  },
+  {
+   "id": "e70c9b23215f9236",
+   "title": "하루키 ‘가호’ 올해 최장 1위…9주째 베스트셀러 정상",
+   "url": "https://www.khan.co.kr/article/202612250920011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "published_at": "2026-12-25T09:20:01+09:00",
+   "summary": "연말 앞두고 소설 강세‘싯다르타’ 3위, ‘모순’ 5위무라카미 하루키의 신작 <가호>가 올해 1위를 가장 오래 지킨 베스트셀러로 기록됐다.교보문고가 25일 발표한 12월 셋째 주 베스트셀러 순위에 따르면 하루키의 장편소설 <가호>가 9주 연속 종합 1위에 올랐다.<가호>는 무라카미 하루",
+   "tags": [],
+   "metrics": {
+    "cluster": 56,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "경향신문"
+  },
+  {
+   "id": "1791752cff841f4c",
+   "title": "렌터카까지 동원해 포켓몬 카드 840장 ‘슬쩍’한 알바생들",
+   "url": "https://www.donga.com/news/Society/article/all/20261225/135265679/1",
+   "published_at": "2026-12-25T09:23:00+09:00",
+   "summary": "부산의 포켓몬스터 팝업스토어에서 물품을 나르던 20대 아르바이트생 2명이 수천만 원 상당의 포켓몬 카드를 빼돌렸다가 징역형 집행유예를 선고받았다.부산지법 형사13단독 김부성 판사는 특수절도 혐의로 기소된 20대 남성과 또 다른 20대 남성에게 각각 징역 6개월에 집행유예 2년을 선고했다",
+   "tags": [],
+   "metrics": {
+    "cluster": 68,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
    "source_name": "동아일보"
   },
   {
-   "id": "53d41d6510b788b3",
-   "title": "노벨평화상 수상자 이긴 ‘명품백 도배녀’…대통령까지 꿰찬 이유가",
-   "url": "https://www.mk.co.kr/news/world/12241970",
-   "published_at": "2026-12-24T18:51:22+09:00",
-   "summary": "베네수엘라 임시대통령에 로드리게스 에르메스 버킨백·샤넬 등 명품애호가 美정보당국, 사치성향에 협력가능성↑ 마차도, 노벨상 트럼프 바쳤지만 낙마도널드 트럼프 미국 대통령이 니콜라스 ..",
+   "id": "329b368d53010763",
+   "title": "\"성탄절에 아이 아파 속상해\" 독감유행에 새벽부터 소아과 북적",
+   "url": "https://www.yna.co.kr/view/AKR20261225016600004",
+   "published_at": "2026-12-25T09:25:21+09:00",
+   "summary": "(서울=연합뉴스) 이민영 기자 = 성탄절인 25일 오전 5시 15분께 서울 성북구의 한 24시간 소아과.",
+   "tags": [],
+   "metrics": {
+    "cluster": 10,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "연합뉴스"
+  },
+  {
+   "id": "b53e4e5d6c79941a",
+   "title": "트럼프, 쿠바 공격 여부 “몇 주 안에 판단”…연내 개입 유보 시사",
+   "url": "https://www.khan.co.kr/article/202612250926001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "published_at": "2026-12-25T09:26:00+09:00",
+   "summary": "23일(현지시간) 쿠바 아바나의 거리에서 산타클로스 복장을 한 이가 어린이와 손바닥을 마주치며 인사하고 있다. AFP연합뉴스도널드 트럼프 미국 대통령은 쿠바에 대한 군사작전 개시 여부를 향후 몇 주 안에 결정하겠다는 뜻을 밝혔다.트럼프 대통령은 24일(현지시간) 미 NBC 방송 인터뷰에",
    "tags": [
     "정치",
     "국제"
    ],
    "metrics": {
-    "cluster": 42,
+    "cluster": 55,
     "outlets": 1,
     "cluster_tags": [
      "국제",
@@ -2297,14 +1460,806 @@
    },
    "is_new": true,
    "streak_days": 1,
+   "source_name": "경향신문"
+  },
+  {
+   "id": "f12dcbdb613ec751",
+   "title": "솔로는 외롭고 커플은 행복하다? 7만7000명이 보여준 뜻밖의 결과",
+   "url": "https://www.khan.co.kr/article/202612250930001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "published_at": "2026-12-25T09:30:00+09:00",
+   "summary": "프리픽 이미지크리스마스엔 유독 커플이 눈에 들어온다. 거리마다 손을 잡고 걷는 연인들이 보이고, SNS에는 근사한 데이트와 선물 사진이 올라온다. 혼자 보내는 크리스마스가 왠지 쓸쓸하게 느껴지는 것도 이맘때다. 하지만 연인이 있다고 해서 반드시 더 행복한 것은 아니라는 연구 결과가 나왔",
+   "tags": [],
+   "metrics": {
+    "cluster": 54,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "경향신문"
+  },
+  {
+   "id": "0a717c4564191827",
+   "title": "K리그1 포항, 2005년생 미드필더 황서웅과 재계약",
+   "url": "https://www.yna.co.kr/view/AKR20261225020200007",
+   "published_at": "2026-12-25T09:30:34+09:00",
+   "summary": "(서울=연합뉴스) 이영호 기자 = 프로축구 K리그1 포항 스틸러스가 '포항 유스 출신' 2005년생 미드필더 황서웅과 재계약했다고 25일 밝혔다...",
+   "tags": [],
+   "metrics": {
+    "cluster": 9,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "연합뉴스"
+  },
+  {
+   "id": "b12aed1aba7d839a",
+   "title": "장동혁, '조희대 탄핵 반대' 이틀째 도보 투쟁…평택서 시국선언",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909576",
+   "published_at": "2026-12-25T09:37:00+09:00",
+   "summary": "▲ 장동혁 국민의힘 대표가 24일 조희대 대법원장 탄핵소추안에 반대하며 충남 공주 산성시장을 출발해 도보 행진하고 있다. 장동혁 국민…",
+   "tags": [
+    "사회"
+   ],
+   "metrics": {
+    "cluster": 101,
+    "outlets": 1,
+    "cluster_tags": [
+     "사회"
+    ]
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "SBS"
+  },
+  {
+   "id": "2b7b73fa9e4ebc85",
+   "title": "한준호, 진도 해상 선박 충돌에 “피해 최소화” 긴급 지시 - KBS 뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UaTJ2M20wa0lOZk9GYWJaWW5hYVk0MU1pakxSNTJnRHdXdzZ5WVYwY2Z3VzRjT0FZWWhwOHo5a0JRTHZwTFVDSFFDSUI1X3ZLcVV1OWpIdnhsaE0?oc=5",
+   "published_at": "2026-12-25T09:37:00+09:00",
+   "summary": "한준호, 진도 해상 선박 충돌에 “피해 최소화” 긴급 지시 KBS 뉴스 이 대통령, 진도 해상 선박 충돌에 \"해양오염 확산 방지 총력\" 지시 MBC 뉴스 진도 해상서 화물선 2척 충돌…한준호 장관 “가용 인력-장비 즉시 투입하라” 동아일보 진도 동거차도 해상서 화물선끼리 충돌…벙커C유 ",
+   "tags": [
+    "정치"
+   ],
+   "metrics": {
+    "cluster": 112,
+    "outlets": 1,
+    "cluster_tags": [
+     "정치"
+    ]
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "구글뉴스 KR"
+  },
+  {
+   "id": "f38c73e793c2e78f",
+   "title": "\"유로·엔화도 맥 못 췄는데\"…달러 강세 속 원화의 반전",
+   "url": "https://www.hankyung.com/article/2026122518987",
+   "published_at": "2026-12-25T09:38:32+09:00",
+   "summary": "",
+   "tags": [],
+   "metrics": {
+    "cluster": 74,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "한국경제"
+  },
+  {
+   "id": "aa3ab618a6719528",
+   "title": "\"기득권 압력에도 꿋꿋이\"…대학생 총궐기에는 '침묵'",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909129",
+   "published_at": "2026-12-25T09:39:00+09:00",
+   "summary": "오늘 이재명 대통령이 내년 국정 목표 달성을 위해 기득권의 저항이나 부당한 압력에 주저하지 말라며 과감한 정책 추진을 주문했습니다. 하지만 지금…",
+   "tags": [
+    "정치"
+   ],
+   "metrics": {
+    "cluster": 103,
+    "outlets": 1,
+    "cluster_tags": [
+     "정치"
+    ]
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "SBS"
+  },
+  {
+   "id": "e6070afca05321ce",
+   "title": "트럼프 \"쿠바 공격, 몇주 안에 판단 내리겠다\" - 연합뉴스TV",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9uUU5uZzQycXF3RXd1b1ZQX0llSE1GWXE1cU92VnItWkNqZUJhRXdwRnNwVTk2RDdIRzhScDlQcUNGRjNzdkV5MmpMaWd2OXpCRDhLU0p3YWl4MU1rM2diSlFncl9WdFU?oc=5",
+   "published_at": "2026-12-25T09:39:00+09:00",
+   "summary": "트럼프 \"쿠바 공격, 몇주 안에 판단 내리겠다\" 연합뉴스TV 쿠바 준군사조직만 100만에 드론까지…\"美 본토 역공 위협도\" 연합뉴스 이번엔 쿠바?…트럼프 “군사행동 여부 수주 내 결정” 동아일보 마두로 다음은 쿠바?…트럼프, 정권 핵심 인사 사살·체포 검토 마켓인 트럼프, 쿠바 공습카드",
+   "tags": [
+    "국제"
+   ],
+   "metrics": {
+    "cluster": 121,
+    "outlets": 1,
+    "cluster_tags": [
+     "국제"
+    ]
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "구글뉴스 KR"
+  },
+  {
+   "id": "31a88be31b97b892",
+   "title": "원주서 음주운전 마세라티 중앙선 침범해 4명 사상",
+   "url": "https://www.donga.com/news/Society/article/all/20261225/135265722/1",
+   "published_at": "2026-12-25T09:43:00+09:00",
+   "summary": "강원 원주시 무실동에서 마세라티 승용차가 오토바이와 아반테 승용차를 잇따라 들이받아 4명의 사상자가 발생했다. 25일 경찰 등에 따르면 전날 오후 8시 41분경 발생한 이 사고로 오토바이 운전자가 크게 다쳐 심정지 상태로 병원으로 이송됐으나 숨졌다.또 마세라티 운전자(37)와 동승자(3",
+   "tags": [
+    "사회"
+   ],
+   "metrics": {
+    "cluster": 67,
+    "outlets": 1,
+    "cluster_tags": [
+     "사회"
+    ]
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "동아일보"
+  },
+  {
+   "id": "0b098248779114b5",
+   "title": "민주 이개호 “조희대 따위 지키기는 전남대 학생답지 못해” - 한겨레",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aanROUnJNdDlDc3FVZlNFYzVfZ2kyMndrUll4V1BnTzIxdjBVMll6Q256N0M1ZUpmUjZtb0ZZOTc3ekRjT0dnOE9fVmJVblNUZlU3VG5VWC1ZOUEzOGRraDFMWExXT2RNVWh1Rjk0cVBsMFVX?oc=5",
+   "published_at": "2026-12-25T09:45:00+09:00",
+   "summary": "민주 이개호 “조희대 따위 지키기는 전남대 학생답지 못해” 한겨레 민주당 이개호 의원 “조희대 따위 지키기 위해 나서는 건 전남대 학생답지 못해” 경향신문 전남대생 \"부모님을 속였다\"…최태성 강사 \"이제 제가 부모 세대\" 이데일리 “나는 오늘 부모님을 속였습니다” 전남대학생 글 화제 문",
+   "tags": [
+    "정치"
+   ],
+   "metrics": {
+    "cluster": 114,
+    "outlets": 1,
+    "cluster_tags": [
+     "정치"
+    ]
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "구글뉴스 KR"
+  },
+  {
+   "id": "5320ae59157c6ffd",
+   "title": "진도 해상서 화물선 2척 충돌···벙커C유 유출에 긴급 방제",
+   "url": "https://www.khan.co.kr/article/202612250950001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "published_at": "2026-12-25T09:50:00+09:00",
+   "summary": "진도 해상에서 충돌한 석유제품운반선. 목포해경 제공전남광주 진도군 해상에서 화물선 2척이 충돌해 벙커C유가 유출되는 사고가 발생했다. 해경은 방제대책본부 3단계를 발령하고 긴급 방제작업에 나섰다.목포해양경찰서에 따르면 25일 오전 4시20분쯤 진도군 동거차도 남쪽 약 3.7㎞ 해상에서 ",
+   "tags": [
+    "사회"
+   ],
+   "metrics": {
+    "cluster": 53,
+    "outlets": 1,
+    "cluster_tags": [
+     "사회"
+    ]
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "경향신문"
+  },
+  {
+   "id": "4313300f2345d4a5",
+   "title": "경기도, 수원역 인근에 24시간 이동노동자 쉼터 마련",
+   "url": "https://www.khan.co.kr/article/202612250952001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "published_at": "2026-12-25T09:52:00+09:00",
+   "summary": "경기도청. 경기도 제공경기도가 한겨울 배달기사와 대리운전기사 등 이동노동자들이 24시간 쉬어 갈 수 있도록 수원역 인근에 간이쉼터를 마련한다.경기도는 수원시 권선구 세류동 수원역 고가도로 아래에 이동노동자 간이쉼터를 마련해 내년 1월 초부터 운영한다고 25일 밝혔다.이번 쉼터는 경기도가",
+   "tags": [],
+   "metrics": {
+    "cluster": 52,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "경향신문"
+  },
+  {
+   "id": "170dfc9ab04c4b7d",
+   "title": "서울·평양 잇따라 찾은 산타… NORAD \"서울 상공서 산타 썰매 추적\" - 한국일보",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE41THV4elZ4UmdJdUxCZl9yWWRzWTFJaGJFSTd1aXNxVVhsaDA1OHQ4a292UTZHYjFOcWs3RjFGbFdJSmNqUmJDUUYwV2w2aVA2akNTazM2blducENPRERBempOQm1uT091Q0t3TU930gFzQVVfeXFMTzl0ZVFkWmlPZW9LUUFEUUhHdkhxTGdSVmd6RkFPaVcwM2xNZHlWVXZjVGNPd3hiUjVxM0lOWU9pLW5FaEg4c3E4UE8tTUx6YTBOQ2tYVlNUYW5sRVlVMzY4bUlIWXRsM09kSDFnek9TWlBlNA?oc=5",
+   "published_at": "2026-12-25T09:53:00+09:00",
+   "summary": "서울·평양 잇따라 찾은 산타… NORAD \"서울 상공서 산타 썰매 추적\" 한국일보 산타 한반도 다녀가셨네…성탄 밤하늘 제주-서울 돌고 평양으로 연합뉴스TV 선물 가득 싣고 남산타워 위로…'산타 썰매' 서울 밤하늘 날았다 SBS 뉴스 크리스마스이브의 미국…산타에게 남기는 우유와 쿠키, N",
+   "tags": [
+    "국제"
+   ],
+   "metrics": {
+    "cluster": 122,
+    "outlets": 1,
+    "cluster_tags": [
+     "국제"
+    ]
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "구글뉴스 KR"
+  },
+  {
+   "id": "27f4581e7eded9ac",
+   "title": "중앙일보, 이석준·허흥범 대표 선임…새 경영진 구성 완료",
+   "url": "https://www.donga.com/news/Culture/article/all/20261225/135265746/1",
+   "published_at": "2026-12-25T09:54:00+09:00",
+   "summary": "중앙일보가 24일 이사회를 열고 이석준 CJ그룹 미디어경쟁력강화추진단장을 사업부문대표 겸 발행인으로, 허흥범 키다리스튜디오 대표를 경영기획부문대표 겸 인쇄인으로 각각 선임했다. 또 임상엽 부사장, 유창재 부사장이 새 이사진으로 합류했다.기획재정부 2차관과 국무조정실장을 지낸 이 대표는 ",
+   "tags": [],
+   "metrics": {
+    "cluster": 66,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "동아일보"
+  },
+  {
+   "id": "36e70b07d2c1f307",
+   "title": "성탄절 전국서 미사·예배…한반도 평화 기원하고 이웃과 온정 나눠",
+   "url": "https://www.khan.co.kr/article/202612250957001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "published_at": "2026-12-25T09:57:00+09:00",
+   "summary": "크리스마스 이브인 24일 오후 천주교 제주교구 동광성모성심성당에서 성탄대축일 밤 미사가 열린 가운데 어린이 복사들이 아기 예수 모형에 경배하고 있다. 연합뉴스성탄절인 25일 전국의 성당과 교회에서 예수의 탄생을 기리는 미사와 예배가 열렸다. 한반도의 평화를 기원하고 어려운 이웃과 성탄의",
+   "tags": [],
+   "metrics": {
+    "cluster": 50,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "경향신문"
+  },
+  {
+   "id": "79eca4b6d27639c0",
+   "title": "지드래곤, '13살' 팬 청혼 수락했다가 '화들짝'..\"생각은 자유지만 어려워\"[핫피플]",
+   "url": "https://www.chosun.com/entertainments/broadcast/2026/12/25/HA4DENTEMY2WEZBWGQ3TKNZWMQ/",
+   "published_at": "2026-12-25T09:58:00+09:00",
+   "summary": "[OSEN=김나연 기자] 빅뱅 지드래곤(권지용)이 팬의 청혼을 수락했다가 나이를 듣고 단호히 거절했다.최근 지드래곤은 소셜 계정을 통해 라이브 방송을 하며 팬들과 소통을 나눴다.그러던 중 한 팬은 채팅을 통해 \"14년생인데 오빠랑 결혼하고 싶다고 자꾸 생각 들어요 이거 맞나요?\"라는 메",
+   "tags": [],
+   "metrics": {
+    "cluster": 29,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "조선일보"
+  },
+  {
+   "id": "550084336b3de4c5",
+   "title": "대전 대학가도 학생총회 소집 이어져···카이스트, 28일 개최",
+   "url": "https://www.khan.co.kr/article/202612250958001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "published_at": "2026-12-25T09:58:00+09:00",
+   "summary": "카이스트 학부 총학생회 비상학생총회 소집 공고문. SNS 캡처대전지역 대학가에서도 조희대 대법원장 탄핵소추와 관련한 학생총회 소집이 이어지고 있다.카이스트(KAIST) 학부 총학생회는 오는 28일 오후 5시 교내 대강당에서 비상학생총회를 연다고 25일 밝혔다.카이스트 총학생회는 학생총회",
+   "tags": [
+    "사회"
+   ],
+   "metrics": {
+    "cluster": 49,
+    "outlets": 1,
+    "cluster_tags": [
+     "사회"
+    ]
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "경향신문"
+  },
+  {
+   "id": "84b3965e74295233",
+   "title": "[부티크 트렌드 레터] 연말룩에 한 끗 포인트, 셀럽들의 스타킹 스타일링",
+   "url": "https://www.chosun.com/special/boutique/boutique-fashion/2026/12/25/3ZA766YXS5ATBCUQMZDUEHWRZI/",
+   "published_at": "2026-12-25T10:00:00+09:00",
+   "summary": "크리스마스부터 송년회까지, 평소보다 조금 특별한 옷차림을 고민하게 되는 연말입니다. 화려한 옷이나 액세서리가 부담스럽다면 스타킹으로 포인트를 더해보는 건 어떨까요? 익숙한 블랙 스타킹부터 레이스, 체크, 레오파드 패턴은 물론 다채로운 컬러의 스타킹까지 선택의 폭도 넓은데요. 소재와 색상",
+   "tags": [],
+   "metrics": {
+    "cluster": 28,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "조선일보"
+  },
+  {
+   "id": "aec4d170907ea0af",
+   "title": "향수 수명은 3년? 향수도 늙는다…변질을 알려주는 신호들",
+   "url": "https://www.khan.co.kr/article/202612251000001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "published_at": "2026-12-25T10:00:00+09:00",
+   "summary": "향이 가장 아름다울 때 누리는 것, 그것이 향수를 아끼는 가장 좋은 방법일 것이다. pexels화장대 한쪽에 몇 년째 놓인 향수 한 병. 특별한 날에만 뿌리려고 아껴뒀는데, 어느 날 문득 궁금해진다. 이 향수, 아직 괜찮을까?향수는 음식처럼 날짜가 지나면 곧바로 상하는 제품은 아니다. ",
+   "tags": [],
+   "metrics": {
+    "cluster": 48,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "경향신문"
+  },
+  {
+   "id": "d2fc82992ad66a30",
+   "title": "수 조원 매출을 달성한 한국 중견 게임사들, 전략적 M&A에 비결이 있다 ﻿[게임 인더스트리]",
+   "url": "https://www.donga.com/news/It/article/all/20261224/135265218/1",
+   "published_at": "2026-12-25T10:00:00+09:00",
+   "summary": "지난 2024년에 넥슨은 년간 매출 4조 원을 넘겼습니다. 2025년에 4조 5천억 원을 넘겼고, 올해도 1~3분기 동안 3초 8천억 원 가까이 달성했으니 올해도 호실적이 나올 것으로 기대가 됩니다.크래프톤도 지난 2024년에 매출 2조 7천억 원을, 2025년에 3조 3천억 원을 넘었",
+   "tags": [],
+   "metrics": {
+    "cluster": 65,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "동아일보"
+  },
+  {
+   "id": "c278cd72ffba7311",
+   "title": "캐럴·시즌송 인기 예전 같지 않네…음원 차트 진입곡 40% 뚝",
+   "url": "https://www.yna.co.kr/view/AKR20261224145700005",
+   "published_at": "2026-12-25T10:00:01+09:00",
+   "summary": "(서울=연합뉴스) 김선우 기자 = 크리스마스가 다가오면 어김없이 음원 차트 상위권을 휩쓸던 캐럴의 기세가 올해는 지난해에 못 미치는 분위기다.",
+   "tags": [],
+   "metrics": {
+    "cluster": 7,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "연합뉴스"
+  },
+  {
+   "id": "d80bc7cc6cd9c02e",
+   "title": "정부 보조금으로 지하 벙커서 대마재배 일당 징역 4~6년",
+   "url": "https://www.yna.co.kr/view/AKR20261224068600061",
+   "published_at": "2026-12-25T10:00:02+09:00",
+   "summary": "(수원=연합뉴스) 김솔 기자 = 정부 지원금 등으로 지하 벙커를 만들어 대마를 대량 재배한 일당이 1심에서 실형을 선고받았다.",
+   "tags": [],
+   "metrics": {
+    "cluster": 6,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "연합뉴스"
+  },
+  {
+   "id": "31c66b62178a0961",
+   "title": "네덜란드 법원, 메타 AI안경 판매 중단 명령 “사생활 침해 우려”",
+   "url": "https://www.khan.co.kr/article/202612251001001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "published_at": "2026-12-25T10:01:00+09:00",
+   "summary": "지난 9월 23일(현지시간) 마크 저커버그 메타 최고경영자(CEO)가 ‘메타 커넥트’ 행사에서 메타 스마트 안경을 착용해 보고 있다. 로이터연합뉴스네덜란드 법원이 마크 저커버고 최고경영자(CEO)가 이끄는 메타에 네덜란드 내 스마트 안경 판매를 즉각 중단할 것을 명령했다. 카메라가 내장",
+   "tags": [
+    "사회",
+    "IT",
+    "AI"
+   ],
+   "metrics": {
+    "cluster": 47,
+    "outlets": 1,
+    "cluster_tags": [
+     "AI",
+     "IT",
+     "사회"
+    ]
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "경향신문"
+  },
+  {
+   "id": "ae108d641047d8fa",
+   "title": "이제 돈 없는 팀 밀어주나 → 커미셔너 작심 발언 \"스쿠벌, 메츠보다 디트로이트서 가치 더 커\"",
+   "url": "https://www.chosun.com/sports/world-baseball/2026/12/25/HEZTENTCGFRGKNLFGYYWEYZWGY/",
+   "published_at": "2026-12-25T10:03:05+09:00",
+   "summary": "[스포츠조선 한동훈 기자] 롭 맨프레드 메이저리그(MLB) 커미셔너가 스몰마켓 팀을 보호하겠다는 뜻을 직접적으로 밝혔다. 미국 스포츠전문매체 디애슬레틱이 25일(한국시각) 보도한 바에 따르면 맨프레드는 \"소규모 시장을 연고로 하는 구단에 정상급 선수들이 많아지면 더 많은 관중을 유치하는",
+   "tags": [
+    "국제"
+   ],
+   "metrics": {
+    "cluster": 27,
+    "outlets": 1,
+    "cluster_tags": [
+     "국제"
+    ]
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "조선일보"
+  },
+  {
+   "id": "86041269d263e56d",
+   "title": "남해 먼바다에 풍랑주의보",
+   "url": "https://www.yna.co.kr/view/AKR20261225022600527",
+   "published_at": "2026-12-25T10:04:12+09:00",
+   "summary": "(전남광주=연합뉴스) 기상청은 25일 정오를 기해 남해서부서쪽먼바다에 풍랑주의보를 발효한다고 밝혔다.",
+   "tags": [],
+   "metrics": {
+    "cluster": 5,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "연합뉴스"
+  },
+  {
+   "id": "ff624a3cb74dcbf3",
+   "title": "인천영종 등 3곳 강풍주의보…인천 앞바다에 풍랑주의보",
+   "url": "https://www.yna.co.kr/view/AKR20261225022700527",
+   "published_at": "2026-12-25T10:04:53+09:00",
+   "summary": "(인천=연합뉴스) 기상청은 25일 오전 10시를 기해 인천영종·연평도.우도·옹진에 강풍주의보를 발효한다고 밝혔다.",
+   "tags": [],
+   "metrics": {
+    "cluster": 4,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "연합뉴스"
+  },
+  {
+   "id": "7eac753647a7c243",
+   "title": "서귀포시동부 등 제주 5곳 강풍주의보",
+   "url": "https://www.yna.co.kr/view/AKR20261225022800527",
+   "published_at": "2026-12-25T10:05:21+09:00",
+   "summary": "(제주=연합뉴스) 기상청은 25일 오전 10시를 기해 서귀포시동부·서귀포시서부·제주시동부·제주시서부·추자도에 강풍주의보를 발효한다고 밝혔다.",
+   "tags": [],
+   "metrics": {
+    "cluster": 3,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "연합뉴스"
+  },
+  {
+   "id": "edecd2719e09648b",
+   "title": "부쩍 침침해진 눈 건강 ‘루테인 지아잔틴’, 3개월분 1만원대 특가",
+   "url": "https://www.chosun.com/economy/startup_story/2026/03/24/T5BADN7AVJDU3MWJHCMSKTMWIY/",
+   "published_at": "2026-12-25T10:05:24+09:00",
+   "summary": "조선몰은 국내 제조·유통 기업의 판로를 돕고, 독자 혜택을 위해 정산·교환·반품·AS 걱정이 없는 우수 제품을 단독 최저가 로 소개합니다. 본 기사는 광고성 내용을 담고 있습니다. 조선멤버십(이하 조멤) 회원님, 조선몰에서 최대 20% 할인 혜택 받아가세요. 조멤Pick으로 상품 가격의",
+   "tags": [],
+   "metrics": {
+    "cluster": 24,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "조선일보"
+  },
+  {
+   "id": "ad44a471c51fa5b4",
+   "title": "'유부남' 된 허경환, '결혼+2세 임신' 비하인드 공개 ('미우새')",
+   "url": "https://www.chosun.com/entertainments/broadcast/2026/12/25/GBSTMYZYGFTGGZBVMEZWCNZSMI/",
+   "published_at": "2026-12-25T10:06:16+09:00",
+   "summary": "[스포츠조선 안소윤 기자] 개그맨 허경환이 '미운 우리 새끼'에서 방송 최초로 결혼 비하인드를 전한다. 27일 방송되는 SBS '미운 우리 새끼'(이하 '미우새')에서는 결혼과 2세 소식을 동시에 전해 화제를 모은 허경환의 결혼을 둘러싼 비하인드가 방송 최초로 공개된다. 지난 21일 허",
+   "tags": [],
+   "metrics": {
+    "cluster": 25,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "조선일보"
+  },
+  {
+   "id": "a41d710b11e19655",
+   "title": "춘천시, 공지천에 튤립 구근 12만개 식재…꽃길 확대",
+   "url": "https://www.yna.co.kr/view/AKR20261224141900062",
+   "published_at": "2026-12-25T10:10:00+09:00",
+   "summary": "(춘천=연합뉴스) 이상학 기자 = 올해 봄 형형색색의 튤립으로 시민들의 발길을 사로잡았던 강원 춘천시 공지천이 내년에는 한층 더 풍성한 꽃길로 ...",
+   "tags": [],
+   "metrics": {
+    "cluster": 2,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "연합뉴스"
+  },
+  {
+   "id": "3e8bba28819cbc13",
+   "title": "66세 임성한 작가 최초 공개…짧은치마에 모자 \"20대 같다\"",
+   "url": "https://www.chosun.com/entertainments/2026/12/25/24B6UJXHIFA7RNW7BBN6TV2O4E/",
+   "published_at": "2026-12-25T10:11:07+09:00",
+   "summary": "드라마 ‘보고 또 보고’ ‘인어아가씨’ 등을 쓴 임성한 작가 근황이 처음 공개됐다. 임성한은 최근 십수년 간 대중에 자기 모습을 드러낸 적이 없다.",
+   "tags": [],
+   "metrics": {
+    "cluster": 22,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "조선일보"
+  },
+  {
+   "id": "6f5d0b0857b101c1",
+   "title": "오픈AI, AI기기 출시 채비…서울서도 마케팅 인력 채용",
+   "url": "https://www.yna.co.kr/view/AKR20261225021000009",
+   "published_at": "2026-12-25T10:11:32+09:00",
+   "summary": "(서울=연합뉴스) 정주호 기자 = 오픈AI가 첫 인공지능(AI) 기기 출시를 앞두고 오프라인 판매망 구축을 이끌 인력과 한국 시장을 맡을 하드웨...",
+   "tags": [
+    "IT",
+    "AI"
+   ],
+   "metrics": {
+    "cluster": 1,
+    "outlets": 1,
+    "cluster_tags": [
+     "AI",
+     "IT"
+    ]
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "연합뉴스"
+  },
+  {
+   "id": "750fdc7f4f5a59aa",
+   "title": "김혜윤 아빠, 이혼하려 장나라 몰래 찾아왔다.. 충격 고백 ('굿파트너2')",
+   "url": "https://www.chosun.com/entertainments/broadcast/2026/12/25/HA3WIYLBMM4DKZRRGMZDCNDCMQ/",
+   "published_at": "2026-12-25T10:12:00+09:00",
+   "summary": "[OSEN=최이정 기자] ‘굿파트너2’ 장나라가 김혜윤의 아버지 최홍일을 몰래 만난 뒤 특별한 결심을 내린다.25일 오후 9시 50분 SBS 금토드라마 ‘굿파트너2’(연출 서민정, 극본 최유나, 기획 스튜디오S·스튜디오앤뉴·아티스트컴퍼니) 측은 ‘법무법인 리봄’ 대표 변호사 차은경(장나",
+   "tags": [],
+   "metrics": {
+    "cluster": 21,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "조선일보"
+  },
+  {
+   "id": "a34fc3d67a08084f",
+   "title": "'12월에만 5골 폭발!' 미친 오현규, 크리스마스 축포X시즌 9호골→베식타시 5-0 대승+튀르키예컵 16강행",
+   "url": "https://www.chosun.com/sports/world-football/2026/12/25/GQ3TEN3FMU3DIMZSGQYGCOLDGQ/",
+   "published_at": "2026-12-25T10:12:54+09:00",
+   "summary": "[스포츠조선 전영지 기자] '대한민국 국가대표 공격수' 오현규(베식타시)가 크리스마스 축포를 쏘아올렸다. 오현규는 25일(한국시각) 튀르키예 이스탄불 튀프라쉬 스타디움에서 펼쳐진 2026~2027시즌 튀르키예컵 5라운드(32강) 에스키셰히르스포르와의 홈경기에 선발 출전해 전반 막판 추가",
+   "tags": [],
+   "metrics": {
+    "cluster": 20,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "조선일보"
+  },
+  {
+   "id": "40917f5bd13ca9c0",
+   "title": "이지승 감독, 영화 인재 발굴·육성 나선다…'하이컨셉픽쳐스 워크샵' 개설",
+   "url": "https://www.chosun.com/entertainments/enter_general/2026/12/25/GVSWGNZRGQYWGNBTGNTDCZDDGM/",
+   "published_at": "2026-12-25T10:14:05+09:00",
+   "summary": "[스포츠조선 안소윤 기자] 영화감독이자 프로듀서인 이지승 감독이 실전 영화제작교육을 중심으로 하는 '하이컨셉픽쳐스 워크샵'을 개설한다. '하이컨셉픽쳐스 워크샵'은 영화감독을 꿈꾸는 사람들을 비롯해 영화제작에 관심 있는 일반인, 비전공자, 직장인 등 영화교육을 받고자 하는 다양한 사람들을",
+   "tags": [],
+   "metrics": {
+    "cluster": 19,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "조선일보"
+  },
+  {
+   "id": "bc9c3a86a1255dfb",
+   "title": "대구시, 내년 하수도 기반 시설 확충에 1천736억원 투입",
+   "url": "https://www.yna.co.kr/view/AKR20261225023700053",
+   "published_at": "2026-12-25T10:14:29+09:00",
+   "summary": "(대구=연합뉴스) 김현태 기자 = 대구시는 2027년 빗물·생활하수 분류화 사업과 노후 하수관로 정비, 도시 침수 대응 등 5개 분야에 총 1천...",
+   "tags": [],
+   "metrics": {
+    "cluster": 0,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "연합뉴스"
+  },
+  {
+   "id": "af8747fa11e22b34",
+   "title": "15년 만에 결혼 KCM 넷째 생겨…9세 연하 아내 임신 4개월",
+   "url": "https://www.donga.com/news/Entertainment/article/all/20261225/135265766/1",
+   "published_at": "2026-12-25T10:14:32+09:00",
+   "summary": "가수 KCM(본명 강창모)에게 넷째가 생겼다.소속사 A2Z엔터테인먼트는 “KCM 아내가 현재 임신 4개월이다. 출산 예정일은 내년 6월”이라고 했다.두 사람은 2011년부터 사실혼 관계를 유지해오다가 2021년 혼인 신고 후 법적 부부가 됐고, 지난 10월엔 뒤늦게 결혼식을 했다. KC",
+   "tags": [],
+   "metrics": {
+    "cluster": 64,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "동아일보"
+  },
+  {
+   "id": "958f479f12f583f1",
+   "title": "탄핵소추단 “헌재에 노경필 ‘조희대 12·3 성명 없다’ 발언 증거 제출”",
+   "url": "https://www.donga.com/news/Politics/article/all/20261225/135265764/1",
+   "published_at": "2026-12-25T10:15:00+09:00",
+   "summary": "국회 조희대 대법원장 탄핵소추단이 25일 조 대법원장 측이 12·3 비상계엄 선포 직후 계엄의 위헌을 지적하는 강경한 성명서를 준비했다고 주장한 것을 반박하기 위해 이달 21일 법제사법위원회 전체회의 회의록을 헌법재판소에 추가 증거로 제출한다고 밝혔다.소추단은 이날 입장문을 통해 “피청",
+   "tags": [
+    "정치",
+    "사회"
+   ],
+   "metrics": {
+    "cluster": 63,
+    "outlets": 1,
+    "cluster_tags": [
+     "사회",
+     "정치"
+    ]
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "동아일보"
+  },
+  {
+   "id": "420e296a0480cf4f",
+   "title": "정부 지원금 받아 벙커서 대마 키운 30대 일당…1심 실형",
+   "url": "https://www.donga.com/news/Society/article/all/20261225/135265772/1",
+   "published_at": "2026-12-25T10:15:11+09:00",
+   "summary": "정부 지원을 받은 뒤 지하 벙커를 만들어 대마를 재배한 30대 일당이 1심에서 실형을 선고받았다. 25일 법조계에 따르면 수원지법 형사11부(부장판사 송병훈)는 마약류 불법거래 방지에 관한 특례법 위반, 보조금관리법 위반 등 혐의로 구속기소된 A씨에게 징역 6년 및 벌금 2000만원을 ",
+   "tags": [],
+   "metrics": {
+    "cluster": 62,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "동아일보"
+  },
+  {
+   "id": "8cc404753827e3a2",
+   "title": "李 성탄 메시지 “국민 목소리에 귀 기울이는 것은 정치의 책임”",
+   "url": "https://www.chosun.com/politics/politics_general/2026/12/25/SWPM7IWW6RC63H3RXFINPWV6OM/",
+   "published_at": "2026-12-25T10:15:45+09:00",
+   "summary": "이재명 대통령은 성탄절인 25일 “국민의 목소리에 귀 기울이고 소외된 이들의 삶을 보듬으며 모두가 사랑과 평화로 충만할 수 있는 세상을 만드는 것은 정치의 책임이기도 하다”고 했다.",
+   "tags": [
+    "정치"
+   ],
+   "metrics": {
+    "cluster": 15,
+    "outlets": 1,
+    "cluster_tags": [
+     "정치"
+    ]
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "조선일보"
+  },
+  {
+   "id": "46fd6a8e756b02a4",
+   "title": "‘손흥민 절친’ 히샤를리송, 토트넘 떠나 튀르키예 트라브존스포르행",
+   "url": "https://www.donga.com/news/Sports/article/all/20261225/135265775/1",
+   "published_at": "2026-12-25T10:16:07+09:00",
+   "summary": "축구 국가대표 주장 손흥민(로스앤젤레스FC·LAFC)과 절친한 브라질 공격수 히샤를리송이 토트넘 홋스퍼(잉글랜드)를 떠나 트라브존스포르(튀르키예)로 이적했다.트라브존스포르는 24일(한국 시간) 구단 사회관계망서비스(SNS)를 통해 “토트넘과 히샤를리송 이적에 합의했다”며 “트라브존스포르",
+   "tags": [],
+   "metrics": {
+    "cluster": 61,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "동아일보"
+  },
+  {
+   "id": "5b0e28c4218f2c8f",
+   "title": "\"이룰 것 다 이뤘는데 왜 아이들 인생까지 망쳐야 하나\" 더 브라위너 아내의 절규...나폴리 악몽 끝, PSV 이적 임박",
+   "url": "https://www.chosun.com/sports/world-football/2026/12/25/MJRWENDDMU2DOMRYMYYTIMBRMI/",
+   "published_at": "2026-12-25T10:18:00+09:00",
+   "summary": "[OSEN=정승우 기자] \"이룰 것도 다 이뤘는데 왜 아이들의 삶까지 뒤흔들어야 하나.\"하루빨리 벨기에로 돌아가고 싶다던 케빈 더 브라위너(35, SSC 나폴리) 아내의 바람이 이뤄질 전망이다. 더 브라위너가 네덜란드 명문 PSV 에인트호번 이적을 눈앞에 뒀다.영국 '데일리 메일'은 2",
+   "tags": [],
+   "metrics": {
+    "cluster": 16,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "조선일보"
+  },
+  {
+   "id": "2f0eea542b413c14",
+   "title": "李대통령 “국민 목소리 귀기울이는게 정치의 책임”",
+   "url": "https://www.donga.com/news/Politics/article/all/20261225/135265780/1",
+   "published_at": "2026-12-25T10:21:00+09:00",
+   "summary": "이재명 대통령이 성탄절인 25일 “국민의 목소리에 귀 기울이고 소외된 이들의 삶을 보듬으며 모두가 사랑과 평화로 충만할 수 있는 세상을 만드는 것은 정치의 책임이기도 하다”고 밝혔다.이 대통령은 이날 X를 통해 “가장 낮은 곳으로 오셔서 가장 약한 이들의 곁을 지키신 예수님의 크나큰 사",
+   "tags": [
+    "정치"
+   ],
+   "metrics": {
+    "cluster": 60,
+    "outlets": 1,
+    "cluster_tags": [
+     "정치"
+    ]
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "동아일보"
+  },
+  {
+   "id": "f264e7ed5dd5ddbb",
+   "title": "올해 인기 끈 디저트의 유행 수명은? “버터떡 10일·두쫀쿠 17일”",
+   "url": "https://www.khan.co.kr/article/202612251023001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "published_at": "2026-12-25T10:23:00+09:00",
+   "summary": "지난 1월 ‘2026 카페디저트페어’에 서 선보인 ‘두바이쫀득쿠키’. 연합뉴스 제공품절 대란을 일으키며 올해 선풍적인 인기를 끌었던 두바이쫀득쿠키(두쫀쿠)부터 머랭롤까지 소비자들의 입맛을 사로잡은 디저트의 유행 수명은 모두 달랐다.네이버는 올해 화제가 된 디저트 10종을 선정해 지난 1",
+   "tags": [],
+   "metrics": {
+    "cluster": 45,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "경향신문"
+  },
+  {
+   "id": "2fe440b45ec238cd",
+   "title": "[단독] 정용진의 10번째 조선호텔, 대학로 진출…메리어트 간판 단다",
+   "url": "https://www.mk.co.kr/news/culture/12242716",
+   "published_at": "2026-12-25T17:55:36+09:00",
+   "summary": "오라카이 대학로, 메리어트 브랜드로 전환 기존 호텔에 새 브랜드 입혀 내년 3월 개관 건물은 리츠 보유, 운영은 조선HM 위탁 청라·안동 거점 확대, 2030년 14곳 운영정용진 ..",
+   "tags": [],
+   "metrics": {
+    "cluster": 44,
+    "outlets": 1,
+    "cluster_tags": []
+   },
+   "is_new": true,
+   "streak_days": 1,
    "source_name": "매일경제"
   },
   {
-   "id": "2ea89861b4c0b4ec",
-   "title": "신분 숨기고 여러 여성에 접근 의혹…‘김재중 보이그룹’ 멤버, 자필 사과",
-   "url": "https://www.mk.co.kr/news/culture/12241971",
-   "published_at": "2026-12-24T18:52:33+09:00",
-   "summary": "신분을 숨긴 채 여러 여성에게 사적으로 접근했다는 의혹에 휩싸인 신인 보이그룹 키빗업 멤버 루키아가 공개 사과했다. 루키아는 지난 23일 공식 SNS를 통해 자필 사과문을 공개하고..",
+   "id": "54a2b2dc1ec6fd35",
+   "title": "“이번엔 선결제 안 하나요?”…아이유 이어 유리도 악플 몸살, 결국 칼 빼들었다",
+   "url": "https://www.mk.co.kr/news/society/12242718",
+   "published_at": "2026-12-25T17:57:57+09:00",
+   "summary": "대법원장 탄핵 정국 속 과거 집회 선결제 이력이 재소환된 소녀시대 멤버 겸 배우 권유리가 악성 게시물에 대한 강경 대응을 예고했다. 권유리 측은 지난 24일 공식 SNS를 통해 악..",
+   "tags": [
+    "사회"
+   ],
+   "metrics": {
+    "cluster": 43,
+    "outlets": 1,
+    "cluster_tags": [
+     "사회"
+    ]
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "매일경제"
+  },
+  {
+   "id": "f80b712b7911d5c0",
+   "title": "워킷, 웹예능 ‘회사원 브라이언’과 협업…물류 현장 직무 체험 콘텐츠 공개",
+   "url": "https://www.mk.co.kr/news/business/12242440",
+   "published_at": "2026-12-25T18:00:00+09:00",
+   "summary": "본사·물류센터 배경으로 일일 직원 체험하며 안전화 기능·착화감 알려안전화 전문 기업 ㈜워킷(대표 김대호)이 웹예능 ‘회사원 브라이언’과의 협업을 통해 물류 현장 직무 체험 콘텐츠를..",
    "tags": [],
    "metrics": {
     "cluster": 41,
@@ -2316,11 +2271,33 @@
    "source_name": "매일경제"
   },
   {
-   "id": "79b7047e7519dbc8",
-   "title": "[메인비즈협회 선정, ‘이달의 혁신기업인’] ㈜늘엔 구영기 대표 인터뷰",
-   "url": "https://www.mk.co.kr/news/business/12241974",
-   "published_at": "2026-12-24T18:53:25+09:00",
-   "summary": "◆ 혁신기업 성공사례 ◆ “지속 가능한 성장을 위해서는 인공지능(AI) 플랫폼 기업과 협력해야 합니다. 큰 그림 없이 무분별하게 AI 에이전트를 구축하다 보면 오히려 큰 화를 입을..",
+   "id": "c0b5821139d74876",
+   "title": "AI 에이전트, 인간의 통제가 필요한 문명의 선물 [지평 테크레이더]",
+   "url": "https://www.mk.co.kr/news/society/12242589",
+   "published_at": "2026-12-25T18:00:00+09:00",
+   "summary": "허종 법무법인 지평 변호사AI의 시대를 넘어 AI 에이전트가 뜨거운 관심을 받고 있다. 실제 이용자의 수도 빠르게 늘어나고 있으며, AI 에이전트 생태계까지 조성되고 있다. 심지어..",
+   "tags": [
+    "IT",
+    "AI"
+   ],
+   "metrics": {
+    "cluster": 42,
+    "outlets": 1,
+    "cluster_tags": [
+     "AI",
+     "IT"
+    ]
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "매일경제"
+  },
+  {
+   "id": "90b527f227592314",
+   "title": "“AI 보다 모르는 선배한테 왜 물어봐요”…직장서 설 자리 잃은 ‘사수’들",
+   "url": "https://www.mk.co.kr/news/society/12242721",
+   "published_at": "2026-12-25T18:20:48+09:00",
+   "summary": "후배들 질문 줄자 서운한 선배들 자료 수집·보고서 작성은 AI 몫 입사하자마자 관리자 역할 맡아 신입사원 채용에도 리더십 요구“후배들이 예전만큼 질문하러 오지 않아 서운하다. 그때..",
    "tags": [
     "IT",
     "AI"
@@ -2338,11 +2315,11 @@
    "source_name": "매일경제"
   },
   {
-   "id": "1f594e46c5bbcec8",
-   "title": "피해 교사 10명 중 8명 교권보호위 외면…“추가 민원·아동학대 신고 겁나”",
-   "url": "https://www.mk.co.kr/news/society/12241975",
-   "published_at": "2026-12-24T18:53:37+09:00",
-   "summary": "교육활동 침해를 겪은 교사 10명 중 8명은 교권보호위원회 개최나 가해자 분리 등 제도적 보호 절차를 이용하지 않은 것으로 나타났다. 가장 큰 이유로는 보복성 아동학대 신고 등 2..",
+   "id": "e281d042946558fb",
+   "title": "“교육자로서 마지막 양심”…이지영, 이투스 인강 중단 선언한 이유",
+   "url": "https://www.mk.co.kr/news/society/12242723",
+   "published_at": "2026-12-25T18:31:48+09:00",
+   "summary": "재계약 당시 약속 불이행 주장 현장 강의는 예정대로 진행 기존 수강생 구제책 마련사회탐구 영역 ‘일타 강사’ 이지영이 온라인 교육업체 이투스의 개인 수강권 판매 중단 조치에 반발해..",
    "tags": [],
    "metrics": {
     "cluster": 39,
@@ -2354,40 +2331,36 @@
    "source_name": "매일경제"
   },
   {
-   "id": "fe7078822d902e1d",
-   "title": "“눈썰미가 살렸다”…경부고속도로 차량 화재, 지나던 운전자가 50대 구조",
-   "url": "https://www.mk.co.kr/news/society/12241976",
-   "published_at": "2026-12-24T18:54:19+09:00",
-   "summary": "24일 오전 3시 1분께 경기 안성시 원곡면 경부고속도로 서울 방향 안성휴게소 인근에서 50대 A씨가 몰던 카니발이 우측 가드레일을 들이받는 사고가 발생했다. 사고 직후 차량에 불..",
-   "tags": [
-    "사회"
-   ],
+   "id": "d17f7fc63805555f",
+   "title": "월 2만원 vs 연 46만원…‘일타강사’ 이지영, 이투스에 최후통첩",
+   "url": "https://www.mk.co.kr/news/society/12242725",
+   "published_at": "2026-12-25T18:36:11+09:00",
+   "summary": "학생들 수강료에 분노…“진심마저 짓밟아” 개인 수강권 판매 재개 요구…인강 공급 중단 예고사회탐구 영역 ‘일타강사’ 이지영이 온라인 교육업체 이투스와 갈등을 빚고 있는 가운데 인터..",
+   "tags": [],
    "metrics": {
     "cluster": 38,
     "outlets": 1,
-    "cluster_tags": [
-     "사회"
-    ]
+    "cluster_tags": []
    },
    "is_new": true,
    "streak_days": 1,
    "source_name": "매일경제"
   },
   {
-   "id": "2e7921a82950d7dd",
-   "title": "“배움은 새로운 도약의 출발점”…서울시립대·매경, i-Tax 최고경영자과정 2기 수료식",
-   "url": "https://www.mk.co.kr/news/business/12241977",
-   "published_at": "2026-12-24T18:54:40+09:00",
-   "summary": "서울시립대학교와 매일경제가 공동 설계한 ‘혁신과 조세(i-Tax) 최고경영자과정(AMP) 2기’ 수료식이 열렸다. 2기 원우들은 지난 9월 시작한 15주간의 교육과정을 마무리하고 ..",
+   "id": "94b497cadc7f96cf",
+   "title": "“1년 비워둔 집에 낯선 남성 6명이”…알고 보니 불법체류 중국인 ‘아지트’",
+   "url": "https://www.mk.co.kr/news/society/12242726",
+   "published_at": "2026-12-25T18:40:31+09:00",
+   "summary": "1년간 비워둔 집에 낯선 남성들이 살고 있다는 신고를 받고 출동한 경찰이 집 안에 숨어 있던 불법체류 중국인들을 무더기로 붙잡았다. 25일 경기 파주경찰서에 따르면 지난 6일 오후..",
    "tags": [
-    "경제",
-    "사회"
+    "사회",
+    "국제"
    ],
    "metrics": {
     "cluster": 37,
     "outlets": 1,
     "cluster_tags": [
-     "경제",
+     "국제",
      "사회"
     ]
    },
@@ -2396,39 +2369,39 @@
    "source_name": "매일경제"
   },
   {
-   "id": "4b6b41906cd23629",
-   "title": "李대통령 “한겨울에도 봄은 자라…국민 모두에게 선물 같은 나날 되게 할 것”",
-   "url": "https://www.mk.co.kr/news/politics/12241978",
-   "published_at": "2026-12-24T18:55:14+09:00",
-   "summary": "‘모두가 잘사는 세상’ 주제로 연하장 “고난·역경 극복한 대한민국, 봄 닮아 우리가 손잡고 만들 내일 더 밝을 것”이재명 대통령이 2027년 새해를 앞두고 국민들에게 한겨울 추위 ..",
-   "tags": [
-    "정치"
-   ],
+   "id": "1d9129f5ec5f21b7",
+   "title": "성탄절 다음날, 영하 16도까지 떨어진다…낮에도 대부분 영하",
+   "url": "https://www.mk.co.kr/news/society/12242728",
+   "published_at": "2026-12-25T18:46:02+09:00",
+   "summary": "하루 새 아침 기온 10도 뚝 전라 서해안·제주 30㎝ 폭설성탄절 다음 날인 26일 전국에 매서운 한파가 몰아치겠다. 아침 기온이 하루 새 10도가량 떨어지면서 일부 지역은 영하 ..",
+   "tags": [],
    "metrics": {
     "cluster": 36,
     "outlets": 1,
-    "cluster_tags": [
-     "정치"
-    ]
+    "cluster_tags": []
    },
    "is_new": true,
    "streak_days": 1,
    "source_name": "매일경제"
   },
   {
-   "id": "893b55a74ef5666e",
-   "title": "윤건영 “민주당 180석 몰아줬는데 내부 갈등만…6개월간 리더십 발휘 못 해”",
-   "url": "https://www.mk.co.kr/news/politics/12241980",
-   "published_at": "2026-12-24T19:02:23+09:00",
-   "summary": "“조희대 탄핵이 하나의 트리거로 보여” “민주당 가치와 청년 세대 가치 충돌” 탄핵소추 철회엔 “현실적으로 어려워”윤건영 더불어민주당 의원이 최근 당의 지지 기반 약화를 두고 “지..",
+   "id": "e7074f91669207b4",
+   "title": "“코스피 1만 간다던 월가의 변심”…외국계 증권사 내년 전망 보니",
+   "url": "https://www.mk.co.kr/news/stock/12242729",
+   "published_at": "2026-12-25T18:46:13+09:00",
+   "summary": "JP모건, 1만2500서 7200으로 하향 골드만삭스·씨티도 목표치 7500 제시 올해 외국인 코스피서 232조 순매도 AI 투자 수익성 논란에 투자심리 위축 반도체 업황 개선 전..",
    "tags": [
-    "정치"
+    "IT",
+    "AI",
+    "신기술"
    ],
    "metrics": {
     "cluster": 35,
     "outlets": 1,
     "cluster_tags": [
-     "정치"
+     "AI",
+     "IT",
+     "신기술"
     ]
    },
    "is_new": true,
@@ -2436,11 +2409,11 @@
    "source_name": "매일경제"
   },
   {
-   "id": "e633c2356559219c",
-   "title": "“진짜 힘든 분들만 오세요”…졸업시즌 앞두고 무료 나눔 선언한 꽃집 사장",
-   "url": "https://www.mk.co.kr/news/society/12241991",
-   "published_at": "2026-12-24T19:17:20+09:00",
-   "summary": "졸업 시즌을 앞두고 가정 형편이 어려운 학생들을 위해 꽃다발 100개를 무료로 나누겠다는 한 꽃집 사장의 사연이 전해져 훈훈함을 더하고 있다. 지난 23일 사회관계망서비스(SNS)..",
+   "id": "2712cba7766dfce5",
+   "title": "“나랑 싸워볼래?” 여행객끼리 주먹 맞대는 태국의 이 섬 [르포]",
+   "url": "https://www.mk.co.kr/news/culture/12242732",
+   "published_at": "2026-12-25T19:01:06+09:00",
+   "summary": "태국 피피섬의 이색 무에타이 바 ‘레게 바’ 관객도 링에 올라 낯선 여행객과 한판 승부 격투기 문외한 기자의 생애 첫 스파링 도전기“너 혼자 왔어? 괜찮으면 나랑 싸워볼래?” 여행..",
    "tags": [],
    "metrics": {
     "cluster": 34,
@@ -2452,36 +2425,14 @@
    "source_name": "매일경제"
   },
   {
-   "id": "069c69f00571c544",
-   "title": "미국투자이민 93만7500달러 시대 개막…2027년, 선제 대응이 관건",
-   "url": "https://www.mk.co.kr/news/society/12241992",
-   "published_at": "2026-12-24T19:22:01+09:00",
-   "summary": "[이유리의 미국투자이민 키워드] 미국투자이민(EB-5)의 80만 달러 시대가 막을 내린다. 미국 국토안보부(DHS)는 12월 23일 미국투자이민 최소 투자금을 고용촉진지역(TEA)..",
-   "tags": [
-    "경제",
-    "국제"
-   ],
-   "metrics": {
-    "cluster": 33,
-    "outlets": 1,
-    "cluster_tags": [
-     "경제",
-     "국제"
-    ]
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "매일경제"
-  },
-  {
-   "id": "d1fe479d14e9d81c",
-   "title": "매머드커피, 첫 플래그십 ‘로그원점’ 서울 대학로에 오픈",
-   "url": "https://www.mk.co.kr/news/business/12241993",
-   "published_at": "2026-12-24T19:22:21+09:00",
-   "summary": "전용 음료·디저트 라인업 및 크리스마스 시즌 콘텐츠 공개 오는 29일 부산대에 두 번째 플래그십 스토어 오픈 예정매머드커피가 24일 서울 대학로에 첫 번째 플래그십 스토어 ‘로그원..",
+   "id": "9d2a392e208a2fbc",
+   "title": "“강릉에 땅 샀어?”란 소리까지 듣는 한 프리랜서는 왜 강릉 여행이 기쁨을 준다고 했을까 [장주영 기자의 여책저책]",
+   "url": "https://www.mk.co.kr/news/culture/12242733",
+   "published_at": "2026-12-25T19:02:50+09:00",
+   "summary": "어느 곳을 가든 익숙해지기까지는 시간이 필요합니다. 때문에 쉽게 익숙한 느낌을 받는 곳은 아무래도 편안하다는 장점이 있겠죠. 반면 새롭거나 특별하지 않다는 단점도 공존합니다. 이럴..",
    "tags": [],
    "metrics": {
-    "cluster": 32,
+    "cluster": 33,
     "outlets": 1,
     "cluster_tags": []
    },
@@ -2490,11 +2441,33 @@
    "source_name": "매일경제"
   },
   {
-   "id": "66310829b3f0cdab",
-   "title": "“주식 배당 늘리려 보험금 떼어 쓰나”…계약자 보호 우려, 무슨 일?",
-   "url": "https://www.mk.co.kr/news/economy/12241994",
-   "published_at": "2026-12-24T19:23:02+09:00",
-   "summary": "해약환급금준비금 완화 우려↑보험회사들이 주주에게 줄 배당금을 늘리기 위해 고객에게 돌려줘야 할 돈을 헐어 쓰는 것 아니냐는 우려가 커지고 있다. 금융당국이 보험사의 ‘해약환급금준비..",
+   "id": "b8dda49bcc4c9f9c",
+   "title": "“2위였던 유담, 기준대로면 6위?”…학내 1인 시위에 학생총회까지 ‘들썩’",
+   "url": "https://www.mk.co.kr/news/society/12242734",
+   "published_at": "2026-12-25T19:03:31+09:00",
+   "summary": "인천대 학생들, 임용 재심의 요구유승민 전 의원의 딸인 유담 인천대 무역학부 교수의 특혜 임용 의혹을 둘러싸고 파장이 확산하고 있다. 인천대 총학생회는 유 교수의 임용 논란을 규탄..",
+   "tags": [
+    "경제",
+    "정치"
+   ],
+   "metrics": {
+    "cluster": 32,
+    "outlets": 1,
+    "cluster_tags": [
+     "경제",
+     "정치"
+    ]
+   },
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "매일경제"
+  },
+  {
+   "id": "e80e7cd899704090",
+   "title": "“SKY 합격해도 안 간다”…수시 등록 포기자 2500명, 역대급 규모",
+   "url": "https://www.mk.co.kr/news/society/12242735",
+   "published_at": "2026-12-25T19:05:22+09:00",
+   "summary": "고려대 1325명으로 가장 많아 연세대 1041명·서울대 174명 의대 모집 인원은 492명 늘어SKY(서울대·고려대·연세대)에 수시 최초 합격하고도 등록을 포기한 수험생이 올해 ..",
    "tags": [],
    "metrics": {
     "cluster": 31,
@@ -2506,37 +2479,21 @@
    "source_name": "매일경제"
   },
   {
-   "id": "9fd15b139e0d2224",
-   "title": "하루 매출 8000만원 찍었던 장항선, 어쩌다…“쫄딱 망하고 거지 됐다”",
-   "url": "https://www.mk.co.kr/news/culture/12241995",
-   "published_at": "2026-12-24T19:24:53+09:00",
-   "summary": "배우 장항선(79)이 하루 매출 8000만원을 기록했던 식당 사업에 실패하고 건강까지 악화됐던 사연을 털어놨다. 지난 23일 배우 김영옥의 유튜브 채널에는 장항선이 새롭게 문을 연..",
-   "tags": [],
+   "id": "fe2bd6866e6c3ca5",
+   "title": "명품백 좋아하던 아내, 차라리 금 산다…배짱 장사의 대가는 ‘-525조원’",
+   "url": "https://www.mk.co.kr/news/economy/12242736",
+   "published_at": "2026-12-25T19:06:42+09:00",
+   "summary": "명품기업 주가 올해 525조 증발 디자인만 바뀌고 가격 천정부지 샤넬, 가방값 7년새 가격 2배 올려 중국 중산층, 가격 대비 가치 따가격을 올릴수록 소비자들이 사고 싶어 안달을 ..",
+   "tags": [
+    "사회",
+    "국제"
+   ],
    "metrics": {
     "cluster": 30,
     "outlets": 1,
-    "cluster_tags": []
-   },
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "매일경제"
-  },
-  {
-   "id": "3f47726b405c7d52",
-   "title": "고양시 ‘AI 허브’ 유치 위해 한국항공대·딥엑스·삼성중공업과 맞손",
-   "url": "https://www.mk.co.kr/news/society/12241996",
-   "published_at": "2026-12-24T19:26:53+09:00",
-   "summary": "AI 기술 실증·전문인력 양성 협력 국제 네트워크 활용 공동사업 추진경기 고양시가 한국항공대·딥엑스·삼성중공업과 손잡고 글로벌 AI(인공지능) 허브 유치에 나섰다. 24일 고양시에..",
-   "tags": [
-    "IT",
-    "AI"
-   ],
-   "metrics": {
-    "cluster": 29,
-    "outlets": 1,
     "cluster_tags": [
-     "AI",
-     "IT"
+     "국제",
+     "사회"
     ]
    },
    "is_new": true,
