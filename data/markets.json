@@ -1,6 +1,6 @@
 {
  "module": "markets",
- "fetched_at": "2026-12-26T10:20:16+09:00",
+ "fetched_at": "2026-12-27T09:56:08+09:00",
  "source": {
   "name": "Yahoo Finance chart (비공식)",
   "url": "https://finance.yahoo.com/",
@@ -117,7 +117,7 @@
     ]
    },
    "is_new": false,
-   "streak_days": 97,
+   "streak_days": 98,
    "source_name": "Yahoo Finance"
   },
   {
@@ -230,7 +230,7 @@
     ]
    },
    "is_new": false,
-   "streak_days": 97,
+   "streak_days": 98,
    "source_name": "Yahoo Finance"
   },
   {
@@ -335,7 +335,7 @@
     ]
    },
    "is_new": false,
-   "streak_days": 97,
+   "streak_days": 98,
    "source_name": "Yahoo Finance"
   },
   {
@@ -440,23 +440,23 @@
     ]
    },
    "is_new": false,
-   "streak_days": 97,
+   "streak_days": 98,
    "source_name": "Yahoo Finance"
   },
   {
    "id": "13f169f08974e3e1",
-   "title": "닛케이 225 60,615.39",
+   "title": "닛케이 225 60,245.04",
    "url": "https://finance.yahoo.com/quote/%5EN225/",
-   "published_at": "2026-12-24",
-   "summary": "전일 대비 +0.70% · 1개월 +6.32% (2026-11-25~2026-12-24, 22영업일)",
+   "published_at": "2026-12-25",
+   "summary": "전일 대비 -0.61% · 1개월 +5.67% (2026-11-25~2026-12-25, 23영업일)",
    "tags": [
     "지수",
     "일본"
    ],
    "metrics": {
-    "last": 60615.39,
-    "chg_1d": 0.696,
-    "chg_period": 6.321,
+    "last": 60245.04,
+    "chg_1d": -0.611,
+    "chg_period": 5.672,
     "series": [
      [
       "2026-11-25",
@@ -545,11 +545,15 @@
      [
       "2026-12-24",
       60615.39
+     ],
+     [
+      "2026-12-25",
+      60245.04
      ]
     ]
    },
    "is_new": false,
-   "streak_days": 97,
+   "streak_days": 98,
    "source_name": "Yahoo Finance"
   }
  ],
