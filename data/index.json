@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-27T09:56:22+09:00",
- "date": "2026-12-27",
+ "built_at": "2026-12-28T10:21:26+09:00",
+ "date": "2026-12-28",
  "site": {
   "title": "모닝브리프",
   "locations": [
@@ -55,7 +55,7 @@
    "count": 7,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-27T09:56:02+09:00",
+   "fetched_at": "2026-12-28T10:21:03+09:00",
    "repeat_ratio": 0.857
   },
   "fx": {
@@ -63,7 +63,7 @@
    "count": 3,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-27T09:56:02+09:00",
+   "fetched_at": "2026-12-28T10:21:03+09:00",
    "repeat_ratio": 1.0
   },
   "news": {
@@ -71,7 +71,7 @@
    "count": 135,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-27T09:56:07+09:00",
+   "fetched_at": "2026-12-28T10:21:10+09:00",
    "repeat_ratio": 0.0
   },
   "markets": {
@@ -79,7 +79,7 @@
    "count": 5,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-27T09:56:08+09:00",
+   "fetched_at": "2026-12-28T10:21:10+09:00",
    "repeat_ratio": 1.0
   },
   "crypto": {
@@ -87,46 +87,44 @@
    "count": 10,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-27T09:56:09+09:00",
+   "fetched_at": "2026-12-28T10:21:13+09:00",
    "repeat_ratio": 1.0
   },
   "realestate": {
    "level": "warn",
-   "count": 31,
+   "count": 23,
    "warn": [
     "LH·온비드 공공데이터 API: 키 없음(DATA_GO_KR_KEY) — 뉴스·바로가기만",
-    "어제와 동일 58%"
+    "어제와 동일 22%"
    ],
    "block": [],
-   "fetched_at": "2026-12-27T09:56:13+09:00",
-   "repeat_ratio": 0.581
+   "fetched_at": "2026-12-28T10:21:17+09:00",
+   "repeat_ratio": 0.217
   },
   "it": {
-   "level": "warn",
+   "level": "ok",
    "count": 60,
-   "warn": [
-    "어제와 동일 33%"
-   ],
+   "warn": [],
    "block": [],
-   "fetched_at": "2026-12-27T09:56:15+09:00",
-   "repeat_ratio": 0.333
+   "fetched_at": "2026-12-28T10:21:19+09:00",
+   "repeat_ratio": 0.017
   },
   "auto": {
    "level": "warn",
    "count": 60,
    "warn": [
-    "어제와 동일 97%"
+    "어제와 동일 88%"
    ],
    "block": [],
-   "fetched_at": "2026-12-27T09:56:19+09:00",
-   "repeat_ratio": 0.967
+   "fetched_at": "2026-12-28T10:21:22+09:00",
+   "repeat_ratio": 0.883
   },
   "publicdata": {
    "level": "ok",
    "count": 10,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-27T09:56:19+09:00",
+   "fetched_at": "2026-12-28T10:21:24+09:00",
    "repeat_ratio": 1.0
   },
   "leisure": {
@@ -134,64 +132,63 @@
    "count": 30,
    "warn": [
     "고캠핑 API: 키 없음(DATA_GO_KR_KEY)",
-    "링크 확인 실패 1/3",
-    "어제와 동일 93%"
+    "어제와 동일 90%"
    ],
    "block": [],
-   "fetched_at": "2026-12-27T09:56:22+09:00",
-   "repeat_ratio": 0.933
+   "fetched_at": "2026-12-28T10:21:26+09:00",
+   "repeat_ratio": 0.9
   }
  },
  "must_know": [
   {
    "module": "news",
    "item_ids": [
-    "095a253e3425dba7"
+    "a337efd2cd29d0e9"
    ],
-   "title": "세 남매는 왜 화장실서 발견됐나…'성탄절 비극' 장흥 화재 합동감식 - 한국경제",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xM09Odk5nQThVbTdoVElmVVpBRThfbDZrYmRxVkxDajhLTHlreUhzczRUeFdNZzVPcmh0Q3U1M3Nrak5sRlJ1dm9mRUFCNTdzZGEydDlDS0hQZw?oc=5",
-   "why": "매체 1곳 · 경제·사회·신기술",
-   "score": 8
+   "title": "정용진 회장 “승계자 아닌 창업자 자세로”…‘주주 친화 경영’ 강조",
+   "url": "https://www.donga.com/news/Economy/article/all/20261228/135274750/1",
+   "why": "매체 2곳 · AI·IT",
+   "score": 11
   },
   {
    "module": "news",
    "item_ids": [
-    "3746031670a37a29"
+    "8aadc9d6d5f6ab94"
    ],
-   "title": "[2026 올해의 책②] AI 빛과 그림자 속에서도 반짝인 번역서 10권 [.txt]",
-   "url": "https://www.hani.co.kr/arti/culture/book/1293774.html",
+   "title": "“믿고 버텼는데”…올해 개미 순매수 톱10 수익률 -26%",
+   "url": "https://www.donga.com/news/Economy/article/all/20261228/135274775/1",
+   "why": "매체 1곳 · IT·신기술·자동차",
+   "score": 9
+  },
+  {
+   "module": "news",
+   "item_ids": [
+    "cf81318ef0f0fd57"
+   ],
+   "title": "\"칩 좀 달라\"던 올트먼의 돌변…이제 삼성·SK가 줄 설 판 [김인엽의 AI 프런티어]",
+   "url": "https://www.hankyung.com/article/202612284732i",
    "why": "매체 1곳 · AI·IT",
    "score": 8
   },
   {
    "module": "news",
    "item_ids": [
-    "220f9fb3bef523c0"
+    "14007b1a43070c9e"
    ],
-   "title": "챗GPT·제미나이로 무장한 북한 해커들···피해자의 얼굴 훔치고 인맥까지 분석",
-   "url": "https://www.khan.co.kr/article/202612270732001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "why": "매체 1곳 · AI·IT·국제",
-   "score": 8
-  },
-  {
-   "module": "news",
-   "item_ids": [
-    "518a9b4e0fc01d63"
-   ],
-   "title": "대입 개편 앞둔 2027년, ‘내신 중심 학군지’ 뜬다",
-   "url": "https://www.donga.com/news/Economy/article/all/20261227/135269653/1",
-   "why": "매체 1곳 · 경제·부동산",
-   "score": 8
-  },
-  {
-   "module": "news",
-   "item_ids": [
-    "3af98526d9d5a1a3"
-   ],
-   "title": "아직도 삼전·닉스보단 의대가 최고?…반도체 학과 합격생 60% 등록 포기",
-   "url": "https://www.mk.co.kr/news/society/12243443",
+   "title": "[오늘의 증권가 콜] 증권가, 반도체·원전 종목 눈높이 낮춰…삼성전자·한전기술 목표주가 하향",
+   "url": "https://www.hankyung.com/article/202612284757i",
    "why": "매체 1곳 · IT·신기술",
    "score": 8
+  },
+  {
+   "module": "news",
+   "item_ids": [
+    "674eef3f89a5d1d2"
+   ],
+   "title": "경찰, ‘노동자 2명 사망’ 붕괴사고 평택 위험물 보관창고 업체 압수수색",
+   "url": "https://www.hani.co.kr/arti/area/capital/1293907.html",
+   "why": "매체 2곳 · 사회",
+   "score": 7
   }
  ],
  "banned_hits": 0
