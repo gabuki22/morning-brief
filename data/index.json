@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-28T10:21:26+09:00",
- "date": "2026-12-28",
+ "built_at": "2026-12-29T12:46:47+09:00",
+ "date": "2026-12-29",
  "site": {
   "title": "모닝브리프",
   "locations": [
@@ -55,7 +55,7 @@
    "count": 7,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-28T10:21:03+09:00",
+   "fetched_at": "2026-12-29T12:46:16+09:00",
    "repeat_ratio": 0.857
   },
   "fx": {
@@ -63,7 +63,7 @@
    "count": 3,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-28T10:21:03+09:00",
+   "fetched_at": "2026-12-29T12:46:16+09:00",
    "repeat_ratio": 1.0
   },
   "news": {
@@ -71,7 +71,7 @@
    "count": 135,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-28T10:21:10+09:00",
+   "fetched_at": "2026-12-29T12:46:27+09:00",
    "repeat_ratio": 0.0
   },
   "markets": {
@@ -79,7 +79,7 @@
    "count": 5,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-28T10:21:10+09:00",
+   "fetched_at": "2026-12-29T12:46:28+09:00",
    "repeat_ratio": 1.0
   },
   "crypto": {
@@ -87,44 +87,43 @@
    "count": 10,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-28T10:21:13+09:00",
+   "fetched_at": "2026-12-29T12:46:30+09:00",
    "repeat_ratio": 1.0
   },
   "realestate": {
    "level": "warn",
-   "count": 23,
+   "count": 25,
    "warn": [
-    "LH·온비드 공공데이터 API: 키 없음(DATA_GO_KR_KEY) — 뉴스·바로가기만",
-    "어제와 동일 22%"
+    "LH·온비드 공공데이터 API: 키 없음(DATA_GO_KR_KEY) — 뉴스·바로가기만"
    ],
    "block": [],
-   "fetched_at": "2026-12-28T10:21:17+09:00",
-   "repeat_ratio": 0.217
+   "fetched_at": "2026-12-29T12:46:35+09:00",
+   "repeat_ratio": 0.2
   },
   "it": {
    "level": "ok",
    "count": 60,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-28T10:21:19+09:00",
-   "repeat_ratio": 0.017
+   "fetched_at": "2026-12-29T12:46:38+09:00",
+   "repeat_ratio": 0.0
   },
   "auto": {
    "level": "warn",
    "count": 60,
    "warn": [
-    "어제와 동일 88%"
+    "어제와 동일 67%"
    ],
    "block": [],
-   "fetched_at": "2026-12-28T10:21:22+09:00",
-   "repeat_ratio": 0.883
+   "fetched_at": "2026-12-29T12:46:42+09:00",
+   "repeat_ratio": 0.667
   },
   "publicdata": {
    "level": "ok",
    "count": 10,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-28T10:21:24+09:00",
+   "fetched_at": "2026-12-29T12:46:44+09:00",
    "repeat_ratio": 1.0
   },
   "leisure": {
@@ -132,63 +131,63 @@
    "count": 30,
    "warn": [
     "고캠핑 API: 키 없음(DATA_GO_KR_KEY)",
-    "어제와 동일 90%"
+    "어제와 동일 37%"
    ],
    "block": [],
-   "fetched_at": "2026-12-28T10:21:26+09:00",
-   "repeat_ratio": 0.9
+   "fetched_at": "2026-12-29T12:46:47+09:00",
+   "repeat_ratio": 0.367
   }
  },
  "must_know": [
   {
    "module": "news",
    "item_ids": [
-    "a337efd2cd29d0e9"
+    "86539139a9730cf6"
    ],
-   "title": "정용진 회장 “승계자 아닌 창업자 자세로”…‘주주 친화 경영’ 강조",
-   "url": "https://www.donga.com/news/Economy/article/all/20261228/135274750/1",
-   "why": "매체 2곳 · AI·IT",
-   "score": 11
+   "title": "최태원 대한상의 회장 신년사 “AI 시대 경쟁력은 사람”",
+   "url": "https://www.khan.co.kr/article/202612291200001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "why": "매체 1곳 · AI·IT·경제",
+   "score": 10
   },
   {
    "module": "news",
    "item_ids": [
-    "8aadc9d6d5f6ab94"
+    "7ed835a2f8b8a74e"
    ],
-   "title": "“믿고 버텼는데”…올해 개미 순매수 톱10 수익률 -26%",
-   "url": "https://www.donga.com/news/Economy/article/all/20261228/135274775/1",
-   "why": "매체 1곳 · IT·신기술·자동차",
-   "score": 9
+   "title": "‘수출 1조달러’에도 ‘온기’ 걱정한 경제 3단체장…해법은 “규제 완화·제도 혁신”",
+   "url": "https://www.khan.co.kr/article/202612291200031/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "why": "매체 1곳 · IT·경제·신기술",
+   "score": 10
   },
   {
    "module": "news",
    "item_ids": [
-    "cf81318ef0f0fd57"
+    "119102da00d9aba8"
    ],
-   "title": "\"칩 좀 달라\"던 올트먼의 돌변…이제 삼성·SK가 줄 설 판 [김인엽의 AI 프런티어]",
-   "url": "https://www.hankyung.com/article/202612284732i",
+   "title": "AI 쓸 때 초등생은 어른과 함께, 중고생은 활용 내역 표시하세요",
+   "url": "https://www.hani.co.kr/arti/society/schooling/1294133.html",
    "why": "매체 1곳 · AI·IT",
    "score": 8
   },
   {
    "module": "news",
    "item_ids": [
-    "14007b1a43070c9e"
+    "8d6725a903241b5e"
    ],
-   "title": "[오늘의 증권가 콜] 증권가, 반도체·원전 종목 눈높이 낮춰…삼성전자·한전기술 목표주가 하향",
-   "url": "https://www.hankyung.com/article/202612284757i",
-   "why": "매체 1곳 · IT·신기술",
+   "title": "지난해 비수도권 성장률 0.2% 그쳐…수도권과 격차 5년 만에 최대",
+   "url": "https://www.khan.co.kr/article/202612291200051/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "why": "매체 1곳 · 경제·부동산",
    "score": 8
   },
   {
    "module": "news",
    "item_ids": [
-    "674eef3f89a5d1d2"
+    "1b3ef6af17247b2c"
    ],
-   "title": "경찰, ‘노동자 2명 사망’ 붕괴사고 평택 위험물 보관창고 업체 압수수색",
-   "url": "https://www.hani.co.kr/arti/area/capital/1293907.html",
-   "why": "매체 2곳 · 사회",
-   "score": 7
+   "title": "“내가 팔면 오르던데”…올해도 개미들 ‘매도 징크스’ 통했나",
+   "url": "https://www.mk.co.kr/news/stock/12244926",
+   "why": "매체 1곳 · IT·신기술",
+   "score": 8
   }
  ],
  "banned_hits": 0
