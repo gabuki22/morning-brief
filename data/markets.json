@@ -1,6 +1,6 @@
 {
  "module": "markets",
- "fetched_at": "2026-12-29T12:46:28+09:00",
+ "fetched_at": "2026-12-30T10:56:13+09:00",
  "source": {
   "name": "Yahoo Finance chart (비공식)",
   "url": "https://finance.yahoo.com/",
@@ -9,18 +9,18 @@
  "items": [
   {
    "id": "6134aafd41262cc2",
-   "title": "코스피 5,223.06",
+   "title": "코스피 5,170.30",
    "url": "https://finance.naver.com/sise/sise_index.naver?code=KOSPI",
-   "published_at": "2026-12-29",
-   "summary": "전일 대비 +1.63% · 1개월 +0.04% (2026-11-30~2026-12-29, 21영업일)",
+   "published_at": "2026-12-30",
+   "summary": "전일 대비 +0.61% · 1개월 -0.97% (2026-11-30~2026-12-30, 21영업일)",
    "tags": [
     "지수",
     "한국"
    ],
    "metrics": {
-    "last": 5223.06,
-    "chg_1d": 1.634,
-    "chg_period": 0.036,
+    "last": 5170.3,
+    "chg_1d": 0.607,
+    "chg_period": -0.974,
     "series": [
      [
       "2026-11-30",
@@ -103,29 +103,29 @@
       5139.09
      ],
      [
-      "2026-12-29",
-      5223.06
+      "2026-12-30",
+      5170.3
      ]
     ]
    },
    "is_new": false,
-   "streak_days": 100,
+   "streak_days": 101,
    "source_name": "Yahoo Finance"
   },
   {
    "id": "b3f66872d62db5f6",
-   "title": "코스닥 753.22",
+   "title": "코스닥 769.90",
    "url": "https://finance.naver.com/sise/sise_index.naver?code=KOSDAQ",
-   "published_at": "2026-12-29",
-   "summary": "전일 대비 +2.10% · 1개월 +2.26% (2026-11-30~2026-12-29, 21영업일)",
+   "published_at": "2026-12-30",
+   "summary": "전일 대비 +4.36% · 1개월 +4.53% (2026-11-30~2026-12-30, 21영업일)",
    "tags": [
     "지수",
     "한국"
    ],
    "metrics": {
-    "last": 753.22,
-    "chg_1d": 2.104,
-    "chg_period": 2.263,
+    "last": 769.9,
+    "chg_1d": 4.365,
+    "chg_period": 4.528,
     "series": [
      [
       "2026-11-30",
@@ -208,29 +208,29 @@
       737.7
      ],
      [
-      "2026-12-29",
-      753.22
+      "2026-12-30",
+      769.9
      ]
     ]
    },
    "is_new": false,
-   "streak_days": 100,
+   "streak_days": 101,
    "source_name": "Yahoo Finance"
   },
   {
    "id": "1435a3fb87a422be",
-   "title": "나스닥 25,090.63",
+   "title": "나스닥 24,936.33",
    "url": "https://finance.yahoo.com/quote/%5EIXIC/",
-   "published_at": "2026-12-28",
-   "summary": "전일 대비 -0.38% · 1개월 +2.50% (2026-11-30~2026-12-28, 20영업일)",
+   "published_at": "2026-12-29",
+   "summary": "전일 대비 -0.61% · 1개월 +1.87% (2026-11-30~2026-12-29, 21영업일)",
    "tags": [
     "지수",
     "미국"
    ],
    "metrics": {
-    "last": 25090.63,
-    "chg_1d": -0.383,
-    "chg_period": 2.498,
+    "last": 24936.33,
+    "chg_1d": -0.615,
+    "chg_period": 1.867,
     "series": [
      [
       "2026-11-30",
@@ -311,27 +311,31 @@
      [
       "2026-12-28",
       25090.63
+     ],
+     [
+      "2026-12-29",
+      24936.33
      ]
     ]
    },
    "is_new": false,
-   "streak_days": 100,
+   "streak_days": 101,
    "source_name": "Yahoo Finance"
   },
   {
    "id": "b46d78a1f1faef78",
-   "title": "S&P 500 7,418.97",
+   "title": "S&P 500 7,393.40",
    "url": "https://finance.yahoo.com/quote/%5EGSPC/",
-   "published_at": "2026-12-28",
-   "summary": "전일 대비 -0.16% · 1개월 +1.01% (2026-11-30~2026-12-28, 20영업일)",
+   "published_at": "2026-12-29",
+   "summary": "전일 대비 -0.34% · 1개월 +0.66% (2026-11-30~2026-12-29, 21영업일)",
    "tags": [
     "지수",
     "미국"
    ],
    "metrics": {
-    "last": 7418.97,
-    "chg_1d": -0.161,
-    "chg_period": 1.011,
+    "last": 7393.4,
+    "chg_1d": -0.345,
+    "chg_period": 0.663,
     "series": [
      [
       "2026-11-30",
@@ -412,27 +416,31 @@
      [
       "2026-12-28",
       7418.97
+     ],
+     [
+      "2026-12-29",
+      7393.4
      ]
     ]
    },
    "is_new": false,
-   "streak_days": 100,
+   "streak_days": 101,
    "source_name": "Yahoo Finance"
   },
   {
    "id": "13f169f08974e3e1",
-   "title": "닛케이 225 60,539.00",
+   "title": "닛케이 225 61,155.06",
    "url": "https://finance.yahoo.com/quote/%5EN225/",
-   "published_at": "2026-12-29",
-   "summary": "전일 대비 +0.99% · 1개월 +0.78% (2026-11-30~2026-12-29, 22영업일)",
+   "published_at": "2026-12-30",
+   "summary": "전일 대비 +2.01% · 1개월 +1.81% (2026-11-30~2026-12-30, 22영업일)",
    "tags": [
     "지수",
     "일본"
    ],
    "metrics": {
-    "last": 60539.0,
-    "chg_1d": 0.987,
-    "chg_period": 0.779,
+    "last": 61155.06,
+    "chg_1d": 2.015,
+    "chg_period": 1.805,
     "series": [
      [
       "2026-11-30",
@@ -519,13 +527,13 @@
       59947.27
      ],
      [
-      "2026-12-29",
-      60539.0
+      "2026-12-30",
+      61155.06
      ]
     ]
    },
    "is_new": false,
-   "streak_days": 100,
+   "streak_days": 101,
    "source_name": "Yahoo Finance"
   }
  ],

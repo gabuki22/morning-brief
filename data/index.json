@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-29T12:46:47+09:00",
- "date": "2026-12-29",
+ "built_at": "2026-12-30T10:56:28+09:00",
+ "date": "2026-12-30",
  "site": {
   "title": "모닝브리프",
   "locations": [
@@ -55,7 +55,7 @@
    "count": 7,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-29T12:46:16+09:00",
+   "fetched_at": "2026-12-30T10:56:02+09:00",
    "repeat_ratio": 0.857
   },
   "fx": {
@@ -63,7 +63,7 @@
    "count": 3,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-29T12:46:16+09:00",
+   "fetched_at": "2026-12-30T10:56:03+09:00",
    "repeat_ratio": 1.0
   },
   "news": {
@@ -71,7 +71,7 @@
    "count": 135,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-29T12:46:27+09:00",
+   "fetched_at": "2026-12-30T10:56:12+09:00",
    "repeat_ratio": 0.0
   },
   "markets": {
@@ -79,7 +79,7 @@
    "count": 5,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-29T12:46:28+09:00",
+   "fetched_at": "2026-12-30T10:56:13+09:00",
    "repeat_ratio": 1.0
   },
   "crypto": {
@@ -87,43 +87,44 @@
    "count": 10,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-29T12:46:30+09:00",
+   "fetched_at": "2026-12-30T10:56:16+09:00",
    "repeat_ratio": 1.0
   },
   "realestate": {
    "level": "warn",
-   "count": 25,
+   "count": 19,
    "warn": [
-    "LH·온비드 공공데이터 API: 키 없음(DATA_GO_KR_KEY) — 뉴스·바로가기만"
+    "LH·온비드 공공데이터 API: 키 없음(DATA_GO_KR_KEY) — 뉴스·바로가기만",
+    "어제와 동일 37%"
    ],
    "block": [],
-   "fetched_at": "2026-12-29T12:46:35+09:00",
-   "repeat_ratio": 0.2
+   "fetched_at": "2026-12-30T10:56:19+09:00",
+   "repeat_ratio": 0.368
   },
   "it": {
    "level": "ok",
    "count": 60,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-29T12:46:38+09:00",
+   "fetched_at": "2026-12-30T10:56:22+09:00",
    "repeat_ratio": 0.0
   },
   "auto": {
    "level": "warn",
    "count": 60,
    "warn": [
-    "어제와 동일 67%"
+    "어제와 동일 77%"
    ],
    "block": [],
-   "fetched_at": "2026-12-29T12:46:42+09:00",
-   "repeat_ratio": 0.667
+   "fetched_at": "2026-12-30T10:56:25+09:00",
+   "repeat_ratio": 0.767
   },
   "publicdata": {
    "level": "ok",
    "count": 10,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-29T12:46:44+09:00",
+   "fetched_at": "2026-12-30T10:56:26+09:00",
    "repeat_ratio": 1.0
   },
   "leisure": {
@@ -131,63 +132,63 @@
    "count": 30,
    "warn": [
     "고캠핑 API: 키 없음(DATA_GO_KR_KEY)",
-    "어제와 동일 37%"
+    "어제와 동일 57%"
    ],
    "block": [],
-   "fetched_at": "2026-12-29T12:46:47+09:00",
-   "repeat_ratio": 0.367
+   "fetched_at": "2026-12-30T10:56:28+09:00",
+   "repeat_ratio": 0.567
   }
  },
  "must_know": [
   {
    "module": "news",
    "item_ids": [
-    "86539139a9730cf6"
+    "c24e47b4c1274a93"
    ],
-   "title": "최태원 대한상의 회장 신년사 “AI 시대 경쟁력은 사람”",
-   "url": "https://www.khan.co.kr/article/202612291200001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "title": "국채 금리 상승에 뉴욕증시 하락, 구글 AI 코드 탈취 - 네이버페이 머니스토리",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZdFUzbG9CWFJ5RjFYWkJKelFha0lvVFhmb1FqSnVvaWZEWlBwekZWWkQwZWRQVHZ0dDRUcHJ4UnFrcFdHM3QxYlFzUUl2aUZSb3J1QWRsU1g?oc=5",
    "why": "매체 1곳 · AI·IT·경제",
    "score": 10
   },
   {
    "module": "news",
    "item_ids": [
-    "7ed835a2f8b8a74e"
+    "a0c7dfd10c3113e1"
    ],
-   "title": "‘수출 1조달러’에도 ‘온기’ 걱정한 경제 3단체장…해법은 “규제 완화·제도 혁신”",
-   "url": "https://www.khan.co.kr/article/202612291200031/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "why": "매체 1곳 · IT·경제·신기술",
+   "title": "호반그룹 아파트에 나타난 ‘이것’…사흘 만에 400그릇 뚝딱",
+   "url": "https://www.mk.co.kr/news/realestate/12245846",
+   "why": "매체 1곳 · AI·IT·부동산",
    "score": 10
   },
   {
    "module": "news",
    "item_ids": [
-    "119102da00d9aba8"
+    "ad602f949aeb18e7"
    ],
-   "title": "AI 쓸 때 초등생은 어른과 함께, 중고생은 활용 내역 표시하세요",
-   "url": "https://www.hani.co.kr/arti/society/schooling/1294133.html",
-   "why": "매체 1곳 · AI·IT",
-   "score": 8
+   "title": "경기 대학 4곳서 조희대 탄핵소추 규탄 결의…6곳은 오늘 총회",
+   "url": "https://www.hani.co.kr/arti/area/capital/1294276.html",
+   "why": "매체 2곳 · 경제",
+   "score": 9
   },
   {
    "module": "news",
    "item_ids": [
-    "8d6725a903241b5e"
+    "934632d79a5b9f31"
    ],
-   "title": "지난해 비수도권 성장률 0.2% 그쳐…수도권과 격차 5년 만에 최대",
-   "url": "https://www.khan.co.kr/article/202612291200051/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "why": "매체 1곳 · 경제·부동산",
+   "title": "11월 산업생산 0.6%↑…제조업·소매판매 두달째 마이너스",
+   "url": "https://www.donga.com/news/Economy/article/all/20261230/135289256/1",
+   "why": "매체 1곳 · IT·신기술·제조",
    "score": 8
   },
   {
-   "module": "news",
+   "module": "crypto",
    "item_ids": [
-    "1b3ef6af17247b2c"
+    "57aa32c31d992222"
    ],
-   "title": "“내가 팔면 오르던데”…올해도 개미들 ‘매도 징크스’ 통했나",
-   "url": "https://www.mk.co.kr/news/stock/12244926",
-   "why": "매체 1곳 · IT·신기술",
-   "score": 8
+   "title": "Hyperliquid (HYPE) ₩87,121",
+   "url": "https://www.coingecko.com/en/coins/hyperliquid",
+   "why": "큰 변동 · 24시간 -5.54% · 7일 -5.07% · 시총 10위 · 이슈: [2026 가상자산 결산] 반토막 난 가격, 시험대 오른 신뢰…'크립토 ",
+   "score": 0
   }
  ],
  "banned_hits": 0
