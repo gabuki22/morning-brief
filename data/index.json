@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-30T10:56:28+09:00",
- "date": "2026-12-30",
+ "built_at": "2026-12-31T10:46:07+09:00",
+ "date": "2026-12-31",
  "site": {
   "title": "모닝브리프",
   "locations": [
@@ -55,7 +55,7 @@
    "count": 7,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-30T10:56:02+09:00",
+   "fetched_at": "2026-12-31T10:45:44+09:00",
    "repeat_ratio": 0.857
   },
   "fx": {
@@ -63,15 +63,17 @@
    "count": 3,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-30T10:56:03+09:00",
+   "fetched_at": "2026-12-31T10:45:44+09:00",
    "repeat_ratio": 1.0
   },
   "news": {
-   "level": "ok",
-   "count": 135,
-   "warn": [],
+   "level": "warn",
+   "count": 120,
+   "warn": [
+    "한국경제 실패: HTTPError"
+   ],
    "block": [],
-   "fetched_at": "2026-12-30T10:56:12+09:00",
+   "fetched_at": "2026-12-31T10:45:50+09:00",
    "repeat_ratio": 0.0
   },
   "markets": {
@@ -79,7 +81,7 @@
    "count": 5,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-30T10:56:13+09:00",
+   "fetched_at": "2026-12-31T10:45:50+09:00",
    "repeat_ratio": 1.0
   },
   "crypto": {
@@ -87,44 +89,48 @@
    "count": 10,
    "warn": [],
    "block": [],
-   "fetched_at": "2026-12-30T10:56:16+09:00",
-   "repeat_ratio": 1.0
+   "fetched_at": "2026-12-31T10:45:53+09:00",
+   "repeat_ratio": 0.9
   },
   "realestate": {
    "level": "warn",
-   "count": 19,
+   "count": 17,
    "warn": [
-    "LH·온비드 공공데이터 API: 키 없음(DATA_GO_KR_KEY) — 뉴스·바로가기만",
-    "어제와 동일 37%"
+    "한국경제 부동산 실패: HTTPError",
+    "LH·온비드 공공데이터 API: 키 없음(DATA_GO_KR_KEY) — 뉴스·바로가기만"
    ],
    "block": [],
-   "fetched_at": "2026-12-30T10:56:19+09:00",
-   "repeat_ratio": 0.368
+   "fetched_at": "2026-12-31T10:45:57+09:00",
+   "repeat_ratio": 0.176
   },
   "it": {
-   "level": "ok",
-   "count": 60,
-   "warn": [],
+   "level": "warn",
+   "count": 54,
+   "warn": [
+    "한국경제 IT 실패: HTTPError"
+   ],
    "block": [],
-   "fetched_at": "2026-12-30T10:56:22+09:00",
-   "repeat_ratio": 0.0
+   "fetched_at": "2026-12-31T10:46:00+09:00",
+   "repeat_ratio": 0.037
   },
   "auto": {
    "level": "warn",
    "count": 60,
    "warn": [
-    "어제와 동일 77%"
+    "어제와 동일 75%"
    ],
    "block": [],
-   "fetched_at": "2026-12-30T10:56:25+09:00",
-   "repeat_ratio": 0.767
+   "fetched_at": "2026-12-31T10:46:04+09:00",
+   "repeat_ratio": 0.75
   },
   "publicdata": {
-   "level": "ok",
+   "level": "warn",
    "count": 10,
-   "warn": [],
+   "warn": [
+    "링크 확인 실패 1/3"
+   ],
    "block": [],
-   "fetched_at": "2026-12-30T10:56:26+09:00",
+   "fetched_at": "2026-12-31T10:46:04+09:00",
    "repeat_ratio": 1.0
   },
   "leisure": {
@@ -132,62 +138,62 @@
    "count": 30,
    "warn": [
     "고캠핑 API: 키 없음(DATA_GO_KR_KEY)",
-    "어제와 동일 57%"
+    "어제와 동일 83%"
    ],
    "block": [],
-   "fetched_at": "2026-12-30T10:56:28+09:00",
-   "repeat_ratio": 0.567
+   "fetched_at": "2026-12-31T10:46:07+09:00",
+   "repeat_ratio": 0.833
   }
  },
  "must_know": [
   {
    "module": "news",
    "item_ids": [
-    "c24e47b4c1274a93"
+    "7493f4cbc907f267"
    ],
-   "title": "국채 금리 상승에 뉴욕증시 하락, 구글 AI 코드 탈취 - 네이버페이 머니스토리",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZdFUzbG9CWFJ5RjFYWkJKelFha0lvVFhmb1FqSnVvaWZEWlBwekZWWkQwZWRQVHZ0dDRUcHJ4UnFrcFdHM3QxYlFzUUl2aUZSb3J1QWRsU1g?oc=5",
+   "title": "근로장려금 최대 360만원, 월세세액공제 연간 1400만원까지[경제분야 2027 달라지는 점]",
+   "url": "https://www.khan.co.kr/article/202612311000111/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
    "why": "매체 1곳 · AI·IT·경제",
+   "score": 12
+  },
+  {
+   "module": "news",
+   "item_ids": [
+    "201a2922aaa21302"
+   ],
+   "title": "군 첫 여성 사단장 탄생…합참 작전본부장은 첫 해군 출신",
+   "url": "https://www.hani.co.kr/arti/politics/defense/1294460.html",
+   "why": "매체 3곳",
    "score": 10
   },
   {
    "module": "news",
    "item_ids": [
-    "a0c7dfd10c3113e1"
+    "e103d2e620757e32"
    ],
-   "title": "호반그룹 아파트에 나타난 ‘이것’…사흘 만에 400그릇 뚝딱",
-   "url": "https://www.mk.co.kr/news/realestate/12245846",
-   "why": "매체 1곳 · AI·IT·부동산",
-   "score": 10
+   "title": "의자에 앉을까 지나갈까… 사람 ‘다음 동작’ 예측하는 AI 개발",
+   "url": "https://www.chosun.com/economy/science/2026/12/31/KF6IOBGLMRD6NIUWMAUR6NBEZY/",
+   "why": "매체 1곳 · AI·IT·신기술",
+   "score": 8
   },
   {
    "module": "news",
    "item_ids": [
-    "ad602f949aeb18e7"
+    "cb3fd895269c5092"
    ],
-   "title": "경기 대학 4곳서 조희대 탄핵소추 규탄 결의…6곳은 오늘 총회",
-   "url": "https://www.hani.co.kr/arti/area/capital/1294276.html",
-   "why": "매체 2곳 · 경제",
-   "score": 9
-  },
-  {
-   "module": "news",
-   "item_ids": [
-    "934632d79a5b9f31"
-   ],
-   "title": "11월 산업생산 0.6%↑…제조업·소매판매 두달째 마이너스",
-   "url": "https://www.donga.com/news/Economy/article/all/20261230/135289256/1",
-   "why": "매체 1곳 · IT·신기술·제조",
+   "title": "“대학 졸업장 없어도 연봉 1억2800만원”…삼성이 주목한 뜻밖의 직업",
+   "url": "https://www.mk.co.kr/news/business/12246737",
+   "why": "매체 1곳 · IT·신기술",
    "score": 8
   },
   {
    "module": "crypto",
    "item_ids": [
-    "57aa32c31d992222"
+    "18c91f56d2cb940c"
    ],
-   "title": "Hyperliquid (HYPE) ₩87,121",
-   "url": "https://www.coingecko.com/en/coins/hyperliquid",
-   "why": "큰 변동 · 24시간 -5.54% · 7일 -5.07% · 시총 10위 · 이슈: [2026 가상자산 결산] 반토막 난 가격, 시험대 오른 신뢰…'크립토 ",
+   "title": "Ethereum (ETH) ₩2,179,020",
+   "url": "https://www.coingecko.com/en/coins/ethereum",
+   "why": "큰 변동 · 24시간 +5.67% · 7일 +7.29% · 시총 2위 · 이슈: 이더리움(ETH), 반등해도 지속 가능성 의문...ETF는 '순유출'",
    "score": 0
   }
  ],
