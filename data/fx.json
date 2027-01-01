@@ -1,6 +1,6 @@
 {
  "module": "fx",
- "fetched_at": "2026-12-31T10:45:44+09:00",
+ "fetched_at": "2027-01-01T10:56:22+09:00",
  "source": {
   "name": "Frankfurter (ECB 고시)",
   "url": "https://api.frankfurter.dev/v1",
@@ -9,23 +9,19 @@
  "items": [
   {
    "id": "1db8c3e3a9dfd411",
-   "title": "USD/KRW 1,333.40",
+   "title": "USD/KRW 1,328.35",
    "url": "https://www.google.com/finance/quote/USD-KRW",
-   "published_at": "2026-12-30",
-   "summary": "전 영업일 대비 +0.16% · 30일 전 대비 +0.45% (ECB 2026-12-30 고시)",
+   "published_at": "2026-12-31",
+   "summary": "전 영업일 대비 -0.38% · 30일 전 대비 +0.07% (ECB 2026-12-31 고시)",
    "tags": [
     "환율",
     "KRW"
    ],
    "metrics": {
-    "last": 1333.4,
-    "chg_1d": 0.16,
-    "chg_period": 0.448,
+    "last": 1328.35,
+    "chg_1d": -0.379,
+    "chg_period": 0.072,
     "series": [
-     [
-      "2026-12-01",
-      1327.45
-     ],
      [
       "2026-12-02",
       1327.39
@@ -105,31 +101,31 @@
      [
       "2026-12-30",
       1333.4
+     ],
+     [
+      "2026-12-31",
+      1328.35
      ]
     ]
    },
    "is_new": false,
-   "streak_days": 102
+   "streak_days": 103
   },
   {
    "id": "4444e6fab2b3cfce",
-   "title": "USD/JPY 162.53",
+   "title": "USD/JPY 162.60",
    "url": "https://www.google.com/finance/quote/USD-JPY",
-   "published_at": "2026-12-30",
-   "summary": "전 영업일 대비 -0.16% · 30일 전 대비 +1.66% (ECB 2026-12-30 고시)",
+   "published_at": "2026-12-31",
+   "summary": "전 영업일 대비 +0.04% · 30일 전 대비 +0.77% (ECB 2026-12-31 고시)",
    "tags": [
     "환율",
     "JPY"
    ],
    "metrics": {
-    "last": 162.53,
-    "chg_1d": -0.16,
-    "chg_period": 1.664,
+    "last": 162.6,
+    "chg_1d": 0.043,
+    "chg_period": 0.768,
     "series": [
-     [
-      "2026-12-01",
-      159.87
-     ],
      [
       "2026-12-02",
       161.36
@@ -209,31 +205,31 @@
      [
       "2026-12-30",
       162.53
+     ],
+     [
+      "2026-12-31",
+      162.6
      ]
     ]
    },
    "is_new": false,
-   "streak_days": 102
+   "streak_days": 103
   },
   {
    "id": "477047c498bfc860",
    "title": "USD/EUR 0.94",
    "url": "https://www.google.com/finance/quote/USD-EUR",
-   "published_at": "2026-12-30",
-   "summary": "전 영업일 대비 +0.61% · 30일 전 대비 +2.93% (ECB 2026-12-30 고시)",
+   "published_at": "2026-12-31",
+   "summary": "전 영업일 대비 +0.11% · 30일 전 대비 +2.56% (ECB 2026-12-31 고시)",
    "tags": [
     "환율",
     "EUR"
    ],
    "metrics": {
-    "last": 0.94366,
-    "chg_1d": 0.613,
-    "chg_period": 2.925,
+    "last": 0.94473,
+    "chg_1d": 0.113,
+    "chg_period": 2.56,
     "series": [
-     [
-      "2026-12-01",
-      0.91684
-     ],
      [
       "2026-12-02",
       0.92115
@@ -313,11 +309,15 @@
      [
       "2026-12-30",
       0.94366
+     ],
+     [
+      "2026-12-31",
+      0.94473
      ]
     ]
    },
    "is_new": false,
-   "streak_days": 102
+   "streak_days": 103
   }
  ],
  "status": {
