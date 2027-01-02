@@ -1,6 +1,6 @@
 {
  "module": "publicdata",
- "fetched_at": "2027-01-01T10:56:50+09:00",
+ "fetched_at": "2027-01-02T11:01:47+09:00",
  "source": {
   "name": "공개 데이터 소스 실측",
   "url": "https://www.data.go.kr/",
@@ -11,8 +11,8 @@
    "id": "3b248502eefd21f1",
    "title": "○ Open-Meteo (날씨)",
    "url": "https://open-meteo.com/",
-   "published_at": "2027-01-01",
-   "summary": "정상 · 65ms · 297B · 키 none",
+   "published_at": "2027-01-02",
+   "summary": "정상 · 64ms · 298B · 키 none",
    "tags": [
     "소스 상태",
     "json"
@@ -21,15 +21,15 @@
     "ok": true
    },
    "is_new": false,
-   "streak_days": 103,
+   "streak_days": 104,
    "source_name": "실측"
   },
   {
    "id": "3d529cd44b46e3ea",
    "title": "○ Our World in Data",
    "url": "https://ourworldindata.org/",
-   "published_at": "2027-01-01",
-   "summary": "정상 · 68ms · 168,862B · 키 none",
+   "published_at": "2027-01-02",
+   "summary": "정상 · 488ms · 168,862B · 키 none",
    "tags": [
     "소스 상태",
     "csv"
@@ -38,15 +38,15 @@
     "ok": true
    },
    "is_new": false,
-   "streak_days": 103,
+   "streak_days": 104,
    "source_name": "실측"
   },
   {
    "id": "741f5c321e75223a",
    "title": "○ World Bank",
    "url": "https://data.worldbank.org/",
-   "published_at": "2027-01-01",
-   "summary": "정상 · 3459ms · 290B · 키 none",
+   "published_at": "2027-01-02",
+   "summary": "정상 · 140ms · 290B · 키 none",
    "tags": [
     "소스 상태",
     "json"
@@ -55,15 +55,15 @@
     "ok": true
    },
    "is_new": false,
-   "streak_days": 103,
+   "streak_days": 104,
    "source_name": "실측"
   },
   {
    "id": "d2f8c78c516af3af",
    "title": "○ Frankfurter (환율)",
    "url": "https://frankfurter.dev/",
-   "published_at": "2027-01-01",
-   "summary": "정상 · 21ms · 71B · 키 none",
+   "published_at": "2027-01-02",
+   "summary": "정상 · 20ms · 71B · 키 none",
    "tags": [
     "소스 상태",
     "json"
@@ -72,15 +72,15 @@
     "ok": true
    },
    "is_new": false,
-   "streak_days": 103,
+   "streak_days": 104,
    "source_name": "실측"
   },
   {
    "id": "c7ca59c4cc86397a",
    "title": "○ USGS (지진)",
    "url": "https://earthquake.usgs.gov/earthquakes/map/",
-   "published_at": "2027-01-01",
-   "summary": "정상 · 117ms · 975B · 키 none",
+   "published_at": "2027-01-02",
+   "summary": "정상 · 345ms · 974B · 키 none",
    "tags": [
     "소스 상태",
     "json"
@@ -89,15 +89,15 @@
     "ok": true
    },
    "is_new": false,
-   "streak_days": 103,
+   "streak_days": 104,
    "source_name": "실측"
   },
   {
    "id": "0a85d032f7c175da",
    "title": "○ Nager.Date (공휴일)",
    "url": "https://date.nager.at/PublicHoliday/Country/KR",
-   "published_at": "2027-01-01",
-   "summary": "정상 · 125ms · 3,062B · 키 none",
+   "published_at": "2027-01-02",
+   "summary": "정상 · 127ms · 3,062B · 키 none",
    "tags": [
     "소스 상태",
     "json"
@@ -106,39 +106,23 @@
     "ok": true
    },
    "is_new": false,
-   "streak_days": 103,
+   "streak_days": 104,
    "source_name": "실측"
-  },
-  {
-   "id": "8e0fec410888c4c5",
-   "title": "01/01 새해",
-   "url": "https://date.nager.at/PublicHoliday/Country/KR",
-   "published_at": "2027-01-01",
-   "summary": "오늘 · 금요일",
-   "tags": [
-    "공휴일"
-   ],
-   "metrics": {
-    "days_left": 0
-   },
-   "is_new": false,
-   "streak_days": 7,
-   "source_name": "Nager.Date"
   },
   {
    "id": "e06fafcd1278a8e3",
    "title": "02/06 설날",
    "url": "https://date.nager.at/PublicHoliday/Country/KR",
    "published_at": "2027-02-06",
-   "summary": "36일 뒤 · 토요일",
+   "summary": "35일 뒤 · 토요일",
    "tags": [
     "공휴일"
    ],
    "metrics": {
-    "days_left": 36
+    "days_left": 35
    },
    "is_new": false,
-   "streak_days": 7,
+   "streak_days": 8,
    "source_name": "Nager.Date"
   },
   {
@@ -146,31 +130,47 @@
    "title": "02/09 설날",
    "url": "https://date.nager.at/PublicHoliday/Country/KR",
    "published_at": "2027-02-09",
-   "summary": "39일 뒤 · 화요일",
+   "summary": "38일 뒤 · 화요일",
    "tags": [
     "공휴일"
    ],
    "metrics": {
-    "days_left": 39
+    "days_left": 38
    },
    "is_new": false,
-   "streak_days": 7,
+   "streak_days": 8,
+   "source_name": "Nager.Date"
+  },
+  {
+   "id": "b76b22629df16b82",
+   "title": "02/08 설날",
+   "url": "https://date.nager.at/PublicHoliday/Country/KR",
+   "published_at": "2027-02-08",
+   "summary": "37일 뒤 · 월요일",
+   "tags": [
+    "공휴일"
+   ],
+   "metrics": {
+    "days_left": 37
+   },
+   "is_new": true,
+   "streak_days": 1,
    "source_name": "Nager.Date"
   },
   {
    "id": "be0286b6201a8c1f",
    "title": "세계 지진 (USGS, 7일)",
    "url": "https://earthquake.usgs.gov/earthquakes/map/",
-   "published_at": "2027-01-01",
-   "summary": "이번 주 규모 4.5 이상 78건 · 최대 M6 144 km S of Boyolangu, Indonesia",
+   "published_at": "2027-01-02",
+   "summary": "이번 주 규모 4.5 이상 82건 · 최대 M6 144 km S of Boyolangu, Indonesia",
    "tags": [
     "지진"
    ],
    "metrics": {
-    "count": 78
+    "count": 82
    },
    "is_new": false,
-   "streak_days": 103,
+   "streak_days": 104,
    "source_name": "USGS"
   }
  ],

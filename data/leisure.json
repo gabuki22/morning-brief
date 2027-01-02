@@ -1,12 +1,41 @@
 {
  "module": "leisure",
- "fetched_at": "2027-01-01T10:56:53+09:00",
+ "fetched_at": "2027-01-02T11:01:50+09:00",
  "source": {
   "name": "Naver 뉴스 검색 + 고캠핑",
   "url": "https://www.gocamping.or.kr/",
   "kind": "api"
  },
  "items": [
+  {
+   "id": "482295a98f10077e",
+   "title": "고캠핑 — 전국 캠핑장 검색",
+   "url": "https://www.gocamping.or.kr/",
+   "published_at": "2027-01-02",
+   "summary": "한국관광공사 등록 캠핑장",
+   "tags": [
+    "바로가기"
+   ],
+   "metrics": {},
+   "is_new": false,
+   "streak_days": 104,
+   "source_name": "바로가기"
+  },
+  {
+   "id": "334b1a0abdb7f3a8",
+   "title": "무게 680kg에 침대·화장실까지…2000만원대 초경량 카라반 등장",
+   "url": "https://thedrive.co.kr/news/newsview.php?ncode=1065586268510102",
+   "published_at": "2027-01-01T13:20:00+09:00",
+   "summary": "전기와 수도, 샤워 시설을 이용할 수 있는 오토캠핑장 을 주로 찾는 부부나 커플에게 적합한 구성이다. 차체는 단열 샌드위치 패널과 알루미늄 외장재로 제작했다. 총 5개의 개폐식 창문을 마련했으며, 이 가운데...",
+   "tags": [
+    "캠핑",
+    "오토캠핑장"
+   ],
+   "metrics": {},
+   "is_new": true,
+   "streak_days": 1,
+   "source_name": "Naver 뉴스"
+  },
   {
    "id": "e1e908e592415351",
    "title": "강릉 새해 해맞이 36만6000명 몰려…전년比 7.6% 증가, 첫 불꽃축제 주문...",
@@ -18,8 +47,8 @@
     "신규 캠핑장"
    ],
    "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
+   "is_new": false,
+   "streak_days": 2,
    "source_name": "Naver 뉴스"
   },
   {
@@ -33,23 +62,9 @@
     "오토캠핑장"
    ],
    "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "Naver 뉴스"
-  },
-  {
-   "id": "482295a98f10077e",
-   "title": "고캠핑 — 전국 캠핑장 검색",
-   "url": "https://www.gocamping.or.kr/",
-   "published_at": "2027-01-01",
-   "summary": "한국관광공사 등록 캠핑장",
-   "tags": [
-    "바로가기"
-   ],
-   "metrics": {},
    "is_new": false,
-   "streak_days": 103,
-   "source_name": "바로가기"
+   "streak_days": 2,
+   "source_name": "Naver 뉴스"
   },
   {
    "id": "91579b75c75ccc31",
@@ -60,21 +75,6 @@
    "tags": [
     "캠핑",
     "캠핑장 개장"
-   ],
-   "metrics": {},
-   "is_new": true,
-   "streak_days": 1,
-   "source_name": "Naver 뉴스"
-  },
-  {
-   "id": "2e9de217182de65d",
-   "title": "[지역축제] 겨울 바다의 달큰한 유혹… 고흥 굴로 차린 특별한 식탁",
-   "url": "https://www.newscj.com/news/articleView.html?idxno=3462173",
-   "published_at": "2026-12-31T07:02:00+09:00",
-   "summary": "고흥군굴생산자협회가 주최하고 해창만고흥굴축제추진위원회가 주관하는 '제2회 해창만고흥굴축제'는 오는 2027년 1월 2일 오전 10시부터 오후 5시까지 고흥군 해창만 야외공연장과 간척지공원, 오토캠핑장 일원에서...",
-   "tags": [
-    "캠핑",
-    "오토캠핑장"
    ],
    "metrics": {},
    "is_new": false,
@@ -93,7 +93,22 @@
    ],
    "metrics": {},
    "is_new": false,
-   "streak_days": 2,
+   "streak_days": 3,
+   "source_name": "Naver 뉴스"
+  },
+  {
+   "id": "2e9de217182de65d",
+   "title": "[지역축제] 겨울 바다의 달큰한 유혹… 고흥 굴로 차린 특별한 식탁",
+   "url": "https://www.newscj.com/news/articleView.html?idxno=3462173",
+   "published_at": "2026-12-31T07:02:00+09:00",
+   "summary": "고흥군굴생산자협회가 주최하고 해창만고흥굴축제추진위원회가 주관하는 '제2회 해창만고흥굴축제'는 오는 2027년 1월 2일 오전 10시부터 오후 5시까지 고흥군 해창만 야외공연장과 간척지공원, 오토캠핑장 일원에서...",
+   "tags": [
+    "캠핑",
+    "오토캠핑장"
+   ],
+   "metrics": {},
+   "is_new": false,
+   "streak_days": 3,
    "source_name": "Naver 뉴스"
   },
   {
@@ -108,7 +123,7 @@
    ],
    "metrics": {},
    "is_new": false,
-   "streak_days": 2,
+   "streak_days": 3,
    "source_name": "Naver 뉴스"
   },
   {
@@ -123,7 +138,7 @@
    ],
    "metrics": {},
    "is_new": false,
-   "streak_days": 2,
+   "streak_days": 3,
    "source_name": "Naver 뉴스"
   },
   {
@@ -138,7 +153,7 @@
    ],
    "metrics": {},
    "is_new": false,
-   "streak_days": 2,
+   "streak_days": 3,
    "source_name": "Naver 뉴스"
   },
   {
@@ -153,7 +168,7 @@
    ],
    "metrics": {},
    "is_new": false,
-   "streak_days": 3,
+   "streak_days": 4,
    "source_name": "Naver 뉴스"
   },
   {
@@ -168,22 +183,7 @@
    ],
    "metrics": {},
    "is_new": false,
-   "streak_days": 3,
-   "source_name": "Naver 뉴스"
-  },
-  {
-   "id": "56ebf0e703400240",
-   "title": "완주 고산문화공원에 무궁화 180여 품종 모였다",
-   "url": "https://www.vegannews.co.kr/news/article.html?no=433315",
-   "published_at": "2026-12-30T02:12:00+09:00",
-   "summary": "완주군은 고산문화공원 일대에 무궁화 테마식물원과 오토캠핑장 이 있다고 안내하고 있어, 휴양림 방문과 함께 주변 공간을 둘러보는 일정도 짤 수 있다. 고산문화공원 주소는 완주군 고산면 고산휴양림로 89다. 완주군...",
-   "tags": [
-    "캠핑",
-    "오토캠핑장"
-   ],
-   "metrics": {},
-   "is_new": false,
-   "streak_days": 3,
+   "streak_days": 4,
    "source_name": "Naver 뉴스"
   },
   {
@@ -198,7 +198,7 @@
    ],
    "metrics": {},
    "is_new": false,
-   "streak_days": 3,
+   "streak_days": 4,
    "source_name": "Naver 뉴스"
   },
   {
@@ -213,7 +213,7 @@
    ],
    "metrics": {},
    "is_new": false,
-   "streak_days": 3,
+   "streak_days": 4,
    "source_name": "Naver 뉴스"
   },
   {
@@ -228,7 +228,7 @@
    ],
    "metrics": {},
    "is_new": false,
-   "streak_days": 3,
+   "streak_days": 4,
    "source_name": "Naver 뉴스"
   },
   {
@@ -243,7 +243,7 @@
    ],
    "metrics": {},
    "is_new": false,
-   "streak_days": 3,
+   "streak_days": 4,
    "source_name": "Naver 뉴스"
   },
   {
@@ -258,7 +258,7 @@
    ],
    "metrics": {},
    "is_new": false,
-   "streak_days": 3,
+   "streak_days": 4,
    "source_name": "Naver 뉴스"
   },
   {
@@ -273,7 +273,7 @@
    ],
    "metrics": {},
    "is_new": false,
-   "streak_days": 3,
+   "streak_days": 4,
    "source_name": "Naver 뉴스"
   },
   {
@@ -288,7 +288,7 @@
    ],
    "metrics": {},
    "is_new": false,
-   "streak_days": 3,
+   "streak_days": 4,
    "source_name": "Naver 뉴스"
   },
   {
@@ -303,7 +303,7 @@
    ],
    "metrics": {},
    "is_new": false,
-   "streak_days": 3,
+   "streak_days": 4,
    "source_name": "Naver 뉴스"
   },
   {
@@ -318,7 +318,7 @@
    ],
    "metrics": {},
    "is_new": false,
-   "streak_days": 4,
+   "streak_days": 5,
    "source_name": "Naver 뉴스"
   },
   {
@@ -333,7 +333,7 @@
    ],
    "metrics": {},
    "is_new": false,
-   "streak_days": 4,
+   "streak_days": 5,
    "source_name": "Naver 뉴스"
   },
   {
@@ -348,7 +348,7 @@
    ],
    "metrics": {},
    "is_new": false,
-   "streak_days": 4,
+   "streak_days": 5,
    "source_name": "Naver 뉴스"
   },
   {
@@ -363,7 +363,7 @@
    ],
    "metrics": {},
    "is_new": false,
-   "streak_days": 4,
+   "streak_days": 5,
    "source_name": "Naver 뉴스"
   },
   {
@@ -378,7 +378,7 @@
    ],
    "metrics": {},
    "is_new": false,
-   "streak_days": 8,
+   "streak_days": 9,
    "source_name": "Naver 뉴스"
   },
   {
@@ -393,7 +393,7 @@
    ],
    "metrics": {},
    "is_new": false,
-   "streak_days": 10,
+   "streak_days": 11,
    "source_name": "Naver 뉴스"
   },
   {
@@ -408,7 +408,7 @@
    ],
    "metrics": {},
    "is_new": false,
-   "streak_days": 10,
+   "streak_days": 11,
    "source_name": "Naver 뉴스"
   },
   {
@@ -423,7 +423,7 @@
    ],
    "metrics": {},
    "is_new": false,
-   "streak_days": 10,
+   "streak_days": 11,
    "source_name": "Naver 뉴스"
   },
   {
@@ -438,7 +438,7 @@
    ],
    "metrics": {},
    "is_new": false,
-   "streak_days": 10,
+   "streak_days": 11,
    "source_name": "Naver 뉴스"
   },
   {
@@ -453,7 +453,7 @@
    ],
    "metrics": {},
    "is_new": false,
-   "streak_days": 10,
+   "streak_days": 11,
    "source_name": "Naver 뉴스"
   }
  ],
@@ -463,7 +463,7 @@
   "warn": [
    "고캠핑 API: 키 없음(DATA_GO_KR_KEY)",
    "링크 확인 실패 1/3",
-   "어제와 동일 90%"
+   "어제와 동일 97%"
   ],
   "error": null,
   "level": "warn",

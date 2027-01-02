@@ -1,6 +1,6 @@
 {
  "module": "fx",
- "fetched_at": "2027-01-01T10:56:22+09:00",
+ "fetched_at": "2027-01-02T11:01:17+09:00",
  "source": {
   "name": "Frankfurter (ECB 고시)",
   "url": "https://api.frankfurter.dev/v1",
@@ -12,7 +12,7 @@
    "title": "USD/KRW 1,328.35",
    "url": "https://www.google.com/finance/quote/USD-KRW",
    "published_at": "2026-12-31",
-   "summary": "전 영업일 대비 -0.38% · 30일 전 대비 +0.07% (ECB 2026-12-31 고시)",
+   "summary": "전 영업일 대비 -0.38% · 30일 전 대비 +0.52% (ECB 2026-12-31 고시)",
    "tags": [
     "환율",
     "KRW"
@@ -20,12 +20,8 @@
    "metrics": {
     "last": 1328.35,
     "chg_1d": -0.379,
-    "chg_period": 0.072,
+    "chg_period": 0.518,
     "series": [
-     [
-      "2026-12-02",
-      1327.39
-     ],
      [
       "2026-12-03",
       1321.5
@@ -109,14 +105,14 @@
     ]
    },
    "is_new": false,
-   "streak_days": 103
+   "streak_days": 104
   },
   {
    "id": "4444e6fab2b3cfce",
    "title": "USD/JPY 162.60",
    "url": "https://www.google.com/finance/quote/USD-JPY",
    "published_at": "2026-12-31",
-   "summary": "전 영업일 대비 +0.04% · 30일 전 대비 +0.77% (ECB 2026-12-31 고시)",
+   "summary": "전 영업일 대비 +0.04% · 30일 전 대비 +1.40% (ECB 2026-12-31 고시)",
    "tags": [
     "환율",
     "JPY"
@@ -124,12 +120,8 @@
    "metrics": {
     "last": 162.6,
     "chg_1d": 0.043,
-    "chg_period": 0.768,
+    "chg_period": 1.403,
     "series": [
-     [
-      "2026-12-02",
-      161.36
-     ],
      [
       "2026-12-03",
       160.35
@@ -213,14 +205,14 @@
     ]
    },
    "is_new": false,
-   "streak_days": 103
+   "streak_days": 104
   },
   {
    "id": "477047c498bfc860",
    "title": "USD/EUR 0.94",
    "url": "https://www.google.com/finance/quote/USD-EUR",
    "published_at": "2026-12-31",
-   "summary": "전 영업일 대비 +0.11% · 30일 전 대비 +2.56% (ECB 2026-12-31 고시)",
+   "summary": "전 영업일 대비 +0.11% · 30일 전 대비 +2.29% (ECB 2026-12-31 고시)",
    "tags": [
     "환율",
     "EUR"
@@ -228,12 +220,8 @@
    "metrics": {
     "last": 0.94473,
     "chg_1d": 0.113,
-    "chg_period": 2.56,
+    "chg_period": 2.286,
     "series": [
-     [
-      "2026-12-02",
-      0.92115
-     ],
      [
       "2026-12-03",
       0.92362
@@ -317,7 +305,7 @@
     ]
    },
    "is_new": false,
-   "streak_days": 103
+   "streak_days": 104
   }
  ],
  "status": {
